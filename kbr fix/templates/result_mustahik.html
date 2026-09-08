@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasil Cek Mustahik - OWL Reasoner</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: #f5f5f5;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            max-width: 900px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 40px;
+        }
+
+        h1 {
+            color: #333;
+            font-size: 24px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .source-badge {
+            display: inline-block;
+            padding: 0.35rem 0.65rem;
+            font-size: 0.75rem;
+            font-weight: 600;
+            border-radius: 0.375rem;
+            margin-bottom: 20px;
+        }
+
+        .source-owl {
+            background: #0d6efd;
+            color: white;
+        }
+
+        .info-section {
+            background: #fafafa;
+            border-radius: 4px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 1px solid #e0e0e0;
+        }
+
+        .section-title {
+            font-size: 14px;
+            font-weight: 600;
+            color: #495057;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .section-title i {
+            color: #6c757d;
+        }
+
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px solid #e8e8e8;
+        }
+
+        .info-row:last-child {
+            border-bottom: none;
+        }
+
+        .info-label {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .info-value {
+            color: #333;
+            font-size: 14px;
+            font-weight: 500;
+            text-align: right;
+        }
+
+        .info-value.yes {
+            color: #198754;
+        }
+
+        .info-value.no {
+            color: #dc3545;
+        }
+
+        /* Golongan Result */
+        .golongan-result {
+            background: linear-gradient(135deg, #198754, #20c997);
+            border-radius: 8px;
+            padding: 25px;
+            margin: 20px 0;
+            color: white;
+            text-align: center;
+        }
+
+        .golongan-result.tidak-berhak {
+            background: linear-gradient(135deg, #6c757d, #adb5bd);
+        }
+
+        .golongan-result h2 {
+            font-size: 16px;
+            font-weight: 400;
+            margin-bottom: 8px;
+            opacity: 0.9;
+        }
+
+        .golongan-result .golongan-name {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .golongan-result .golongan-desc {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        /* Landasan Section */
+        .landasan-section {
+            background: #f8f9fa;
+            border-radius: 4px;
+            padding: 20px;
+            margin: 20px 0;
+            border: 1px solid #dee2e6;
+        }
+
+        .landasan-section h4 {
+            color: #495057;
+            font-size: 15px;
+            margin-bottom: 15px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .landasan-item {
+            background: white;
+            border: 1px solid #e0e0e0;
+            border-radius: 6px;
+            padding: 15px;
+            margin-bottom: 12px;
+        }
+
+        .landasan-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .landasan-type {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+
+        .landasan-type.alquran {
+            background: #198754;
+            color: white;
+        }
+
+        .landasan-type.hadist {
+            background: #ffc107;
+            color: #000;
+        }
+
+        .landasan-type.fikih {
+            background: #6c757d;
+            color: white;
+        }
+
+        .landasan-type.peraturan {
+            background: #0d6efd;
+            color: white;
+        }
+
+        .landasan-source {
+            font-weight: 600;
+            color: #333;
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        .landasan-content {
+            font-size: 13px;
+            color: #555;
+            font-style: italic;
+            line-height: 1.5;
+            margin-bottom: 5px;
+        }
+
+        .landasan-note {
+            font-size: 12px;
+            color: #888;
+        }
+
+        /* Reasoning Notes */
+        .reasoning-section {
+            background: #e7f3ff;
+            border: 1px solid #b6d4fe;
+            border-radius: 4px;
+            padding: 15px;
+            margin: 20px 0;
+        }
+
+        .reasoning-section h4 {
+            color: #084298;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .reasoning-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .reasoning-list li {
+            padding: 6px 0;
+            font-size: 13px;
+            color: #084298;
+            border-bottom: 1px dashed #b6d4fe;
+        }
+
+        .reasoning-list li:last-child {
+            border-bottom: none;
+        }
+
+        .reasoning-list li i {
+            margin-right: 8px;
+        }
+
+        /* 8 Golongan Grid */
+        .golongan-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            margin: 20px 0;
+        }
+
+        .golongan-card {
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 6px;
+            padding: 10px;
+            text-align: center;
+            font-size: 12px;
+        }
+
+        .golongan-card.active {
+            background: #d1e7dd;
+            border-color: #badbcc;
+            color: #0f5132;
+            font-weight: 600;
+        }
+
+        .golongan-card .num {
+            font-weight: 700;
+            color: #198754;
+        }
+
+        @media (max-width: 700px) {
+            .golongan-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .class-badge {
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            padding: 6px 12px;
+            border-radius: 4px;
+            font-size: 13px;
+            color: #495057;
+            font-weight: 400;
+        }
+
+        .class-badge-active {
+            background: #d1e7dd;
+            border-color: #badbcc;
+            color: #0f5132;
+            font-weight: 600;
+        }
+
+        /* Tech Info */
+        .tech-info {
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 4px;
+            padding: 15px;
+            margin-top: 20px;
+            font-size: 12px;
+            color: #6c757d;
+        }
+
+        .tech-info h5 {
+            font-size: 13px;
+            margin-bottom: 10px;
+            color: #495057;
+        }
+
+        .tech-info ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+
+        .tech-info li {
+            margin-bottom: 5px;
+        }
+
+        .back-button {
+            display: inline-block;
+            background: #666;
+            color: white;
+            text-align: center;
+            padding: 12px 24px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            margin-top: 20px;
+            transition: background 0.2s ease;
+        }
+
+        .back-button:hover {
+            background: #555;
+            color: white;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 20px 15px;
+            }
+
+            .container {
+                padding: 25px;
+            }
+
+            h1 {
+                font-size: 20px;
+            }
+
+            .info-row {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 5px;
+            }
+
+            .info-value {
+                text-align: left;
+            }
+
+            .golongan-result .golongan-name {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1><i class="bi bi-people"></i> Hasil Cek Kelayakan Mustahik</h1>
+
+        <span class="source-badge source-owl">
+            <i class="bi bi-diagram-3"></i> Data dari OWL Reasoner
+        </span>
+
+        <!-- Data Input -->
+        <div class="info-section">
+            <div class="section-title">
+                <i class="bi bi-person-fill"></i> Data yang Diinput
+            </div>
+            <div class="info-row">
+                <span class="info-label">Nama:</span>
+                <span class="info-value">{{ result.nama }}</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Penghasilan/bulan:</span>
+                <span class="info-value">Rp {{ "{:,.0f}".format(result.penghasilan) }}</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Pengeluaran/bulan:</span>
+                <span class="info-value">Rp {{ "{:,.0f}".format(result.pengeluaran) }}</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Jumlah Tanggungan:</span>
+                <span class="info-value">{{ result.jumlah_tanggungan }} orang</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Total Hutang:</span>
+                <span class="info-value">Rp {{ "{:,.0f}".format(result.total_hutang) }}</span>
+            </div>
+        </div>
+
+        <!-- Golongan Result -->
+        {% if result.berhak_menerima %}
+        <div class="golongan-result">
+            <h2><i class="bi bi-check-circle-fill"></i> BERHAK MENERIMA ZAKAT</h2>
+            <div class="golongan-name">{{ result.golongan }}</div>
+            {% if result.prioritas %}
+            <div
+                style="background: #fff3cd; color: #856404; padding: 5px 15px; border-radius: 20px; display: inline-block; margin-bottom: 15px; font-weight: bold; font-size: 14px; border: 1px solid #ffeeba; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+                <i class="bi bi-star-fill" style="color: #ffc107; -webkit-text-stroke: 1px #d39e00;"></i> Prioritas
+                Penyaluran: {{ result.prioritas }}
+            </div>
+            {% endif %}
+            <div class="golongan-desc">{{ result.golongan_deskripsi }}</div>
+        </div>
+        {% else %}
+        <div class="golongan-result tidak-berhak">
+            <h2><i class="bi bi-x-circle"></i> TIDAK BERHAK MENERIMA ZAKAT</h2>
+            <div class="golongan-name">-</div>
+            <div class="golongan-desc">Tidak memenuhi kriteria 8 golongan penerima zakat</div>
+        </div>
+        {% endif %}
+
+        <!-- 8 Golongan Grid dengan Kriteria SWRL -->
+        <div class="info-section">
+            <div class="section-title">
+                <i class="bi bi-grid"></i> 8 Golongan Penerima Zakat (Kriteria SWRL dari Ontologi)
+            </div>
+            <table style="width: 100%; border-collapse: collapse; font-size: 13px;">
+                <thead>
+                    <tr style="background: #495057; color: white;">
+                        <th style="padding: 10px; text-align: left; width: 25%;">Golongan</th>
+                        <th style="padding: 10px; text-align: left;">Kriteria (SWRL Rule)</th>
+                        <th style="padding: 10px; text-align: center; width: 80px;">Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="background: {% if result.golongan == 'Fakir' %}#d1e7dd{% else %}#f8f9fa{% endif %};">
+                        <td style="padding: 10px; font-weight: 600;"><span style="color: #198754;">1.</span> Fakir</td>
+                        <td style="padding: 10px;"><code>penghasilanMustahik = 0</code><br><small>Tidak memiliki
+                                penghasilan sama sekali</small></td>
+                        <td style="padding: 10px; text-align: center;">{% if result.golongan == 'Fakir' %}<i
+                                class="bi bi-check-circle-fill" style="color: green;"></i>{% else %}-{% endif %}</td>
+                    </tr>
+                    <tr style="background: {% if result.golongan == 'Miskin' %}#d1e7dd{% else %}white{% endif %};">
+                        <td style="padding: 10px; font-weight: 600;"><span style="color: #198754;">2.</span> Miskin</td>
+                        <td style="padding: 10px;">
+                            <code>penghasilan < pengeluaran AND penghasilan > 0</code><br><small>Punya penghasilan tapi
+                                tidak cukup kebutuhan pokok</small>
+                        </td>
+                        <td style="padding: 10px; text-align: center;">{% if result.golongan == 'Miskin' %}<i
+                                class="bi bi-check-circle-fill" style="color: green;"></i>{% else %}-{% endif %}</td>
+                    </tr>
+                    <tr style="background: {% if result.golongan == 'Amil' %}#d1e7dd{% else %}#f8f9fa{% endif %};">
+                        <td style="padding: 10px; font-weight: 600;"><span style="color: #198754;">3.</span> Amil</td>
+                        <td style="padding: 10px;"><code>pengelolaZakat = true</code><br><small>Orang yang bertugas
+                                mengelola zakat</small></td>
+                        <td style="padding: 10px; text-align: center;">{% if result.golongan == 'Amil' %}<i
+                                class="bi bi-check-circle-fill" style="color: green;"></i>{% else %}-{% endif %}</td>
+                    </tr>
+                    <tr style="background: {% if result.golongan == 'Muallaf' %}#d1e7dd{% else %}white{% endif %};">
+                        <td style="padding: 10px; font-weight: 600;"><span style="color: #198754;">4.</span> Muallaf
+                        </td>
+                        <td style="padding: 10px;"><code>baruMasukIslam = true</code><br><small>Orang yang baru masuk
+                                Islam</small></td>
+                        <td style="padding: 10px; text-align: center;">{% if result.golongan == 'Muallaf' %}<i
+                                class="bi bi-check-circle-fill" style="color: green;"></i>{% else %}-{% endif %}</td>
+                    </tr>
+                    <tr style="background: {% if result.golongan == 'Riqab' %}#d1e7dd{% else %}#f8f9fa{% endif %};">
+                        <td style="padding: 10px; font-weight: 600;"><span style="color: #198754;">5.</span> Riqab</td>
+                        <td style="padding: 10px;"><code>budak/korbanPerdaganganManusia = true</code><br><small>Konteks
+                                modern: korban perdagangan manusia yang perlu dibebaskan</small></td>
+                        <td style="padding: 10px; text-align: center;">{% if result.golongan == 'Riqab' %}<i
+                                class="bi bi-check-circle-fill" style="color: green;"></i>{% else %}-{% endif %}</td>
+                    </tr>
+                    <tr style="background: {% if result.golongan == 'Gharimin' %}#d1e7dd{% else %}white{% endif %};">
+                        <td style="padding: 10px; font-weight: 600;"><span style="color: #198754;">6.</span> Gharimin
+                        </td>
+                        <td style="padding: 10px;"><code>totalHutang > penghasilan × 12</code><br><small>Punya hutang
+                                besar melebihi penghasilan tahunan</small></td>
+                        <td style="padding: 10px; text-align: center;">{% if result.golongan == 'Gharimin' %}<i
+                                class="bi bi-check-circle-fill" style="color: green;"></i>{% else %}-{% endif %}</td>
+                    </tr>
+                    <tr
+                        style="background: {% if result.golongan == 'Fisabilillah' %}#d1e7dd{% else %}#f8f9fa{% endif %};">
+                        <td style="padding: 10px; font-weight: 600;"><span style="color: #198754;">7.</span>
+                            Fisabilillah</td>
+                        <td style="padding: 10px;"><code>untukKepentinganAgama = true</code><br><small>Untuk kepentingan
+                                agama: dakwah, pendidikan Islam, masjid</small></td>
+                        <td style="padding: 10px; text-align: center;">{% if result.golongan == 'Fisabilillah' %}<i
+                                class="bi bi-check-circle-fill" style="color: green;"></i>{% else %}-{% endif %}</td>
+                    </tr>
+                    <tr style="background: {% if result.golongan == 'Ibnu Sabil' %}#d1e7dd{% else %}white{% endif %};">
+                        <td style="padding: 10px; font-weight: 600;"><span style="color: #198754;">8.</span> Ibnu Sabil
+                        </td>
+                        <td style="padding: 10px;"><code>musafirKehabisanBekal = true</code><br><small>Musafir yang
+                                kehabisan bekal dalam perjalanan</small></td>
+                        <td style="padding: 10px; text-align: center;">{% if result.golongan == 'Ibnu Sabil' %}<i
+                                class="bi bi-check-circle-fill" style="color: green;"></i>{% else %}-{% endif %}</td>
+                    </tr>
+                </tbody>
+            </table>
+            <small style="display: block; margin-top: 10px; color: #6c757d;">
+                <i class="bi bi-info-circle"></i> Kriteria di atas didefinisikan sebagai <strong>SWRL Rules</strong>
+                dalam ontologi OWL.
+                Pellet Reasoner mengeksekusi rules ini untuk menentukan golongan.
+            </small>
+        </div>
+
+        <!-- Reasoning Notes -->
+        {% if result.reasoning_notes %}
+        <div class="reasoning-section">
+            <h4><i class="bi bi-cpu"></i> Reasoning Steps (OWL Reasoner)</h4>
+            <ul class="reasoning-list">
+                {% for note in result.reasoning_notes %}
+                <li><i class="bi bi-arrow-right"></i> {{ note }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+        {% endif %}
+
+        <!-- Landasan Hukum -->
+        {% if result.landasan_used %}
+        <div class="landasan-section">
+            <h4><i class="bi bi-book"></i> Landasan Hukum (dari Ontologi)</h4>
+            {% for landasan in result.landasan_used %}
+            <div class="landasan-item">
+                <span class="landasan-type {{ landasan.type|lower|replace('-', '')|replace(' ', '') }}">
+                    {{ landasan.type }}
+                </span>
+                <div class="landasan-source">{{ landasan.source }}</div>
+                {% if landasan.content %}
+                <div class="landasan-content">"{{ landasan.content }}"</div>
+                {% endif %}
+                {% if landasan.note %}
+                <div class="landasan-note"><i class="bi bi-info-circle"></i> {{ landasan.note }}</div>
+                {% endif %}
+            </div>
+            {% endfor %}
+        </div>
+        {% endif %}
+
+        <!-- Class Membership -->
+        {% if result.class_names %}
+        <div class="info-section">
+            <div class="section-title">
+                <i class="bi bi-diagram-2"></i> Class Membership (Hasil OWL Reasoning)
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                {% for c in result.class_names %}
+                <span class="class-badge {% if c == result.golongan %}class-badge-active{% endif %}">
+                    {{ c }}
+                </span>
+                {% endfor %}
+            </div>
+        </div>
+        {% endif %}
+
+        <!-- Fuseki Verification -->
+        {% if result.fuseki_verification %}
+        <div class="info-section" style="background: #f0f9ff; border: 1px solid #0ea5e9;">
+            <div class="section-title">
+                <i class="bi bi-database"></i> Verifikasi Data di Fuseki:
+            </div>
+            {% if result.fuseki_verification.found %}
+            <div style="background: #d1fae5; padding: 12px; border-radius: 6px; color: #065f46; margin-bottom: 15px;">
+                <i class="bi bi-check-circle-fill"></i> <strong>Data ditemukan di Fuseki!</strong>
+            </div>
+            <div style="background: white; padding: 12px; border-radius: 6px; margin-bottom: 10px;">
+                <div style="margin-bottom: 8px;"><strong>URI:</strong> {{ result.fuseki_verification.mustahik_uri }}
+                </div>
+                <div style="margin-bottom: 8px;"><strong>Nama:</strong> {{ result.fuseki_verification.nama }}</div>
+                <div style="margin-bottom: 8px;"><strong>Penghasilan:</strong> Rp {{
+                    "{:,.2f}".format(result.fuseki_verification.penghasilan|float) }}</div>
+                <div><strong>Golongan:</strong> {{ result.fuseki_verification.golongan_fuseki }}</div>
+            </div>
+            {% else %}
+            <div style="background: #fef3c7; padding: 12px; border-radius: 6px; color: #92400e;">
+                <i class="bi bi-exclamation-triangle"></i> Data belum tersimpan di Fuseki
+            </div>
+            {% endif %}
+
+            {% if result.fuseki_verification.query %}
+            <details style="margin-top: 10px;">
+                <summary style="cursor: pointer; color: #0ea5e9;"><i class="bi bi-code-slash"></i> Lihat SPARQL Query
+                </summary>
+                <pre
+                    style="background: #1e293b; color: #e2e8f0; padding: 15px; border-radius: 6px; overflow-x: auto; margin-top: 10px; font-size: 12px;">{{ result.fuseki_verification.query }}</pre>
+            </details>
+            {% endif %}
+        </div>
+        {% endif %}
+
+        <div class="tech-info">
+            <h5><i class="bi bi-gear"></i> Informasi Teknis</h5>
+            <ul>
+                <li><strong>Ontology:</strong> SROIQ(D).owl</li>
+                <li><strong>Reasoner:</strong> {{ result.reasoner }}</li>
+                <li><strong>Inference Method:</strong> EquivalentClass + SWRL Rules</li>
+            </ul>
+        </div>
+
+        <a href="{{ url_for('index') }}" class="back-button">
+            <i class="bi bi-arrow-left"></i> Kembali ke form
+        </a>
+    </div>
+</body>
+
+</html>

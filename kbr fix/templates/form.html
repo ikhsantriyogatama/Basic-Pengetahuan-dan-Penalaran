@@ -1,0 +1,699 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sistem Zakat - OWL Reasoner</title>
+
+  <!-- Bootstrap 5 CSS + Icons (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: #f5f5f5;
+      min-height: 100vh;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .header-card {
+      background: white;
+      border-radius: 0.5rem;
+      padding: 2rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      border-left: 4px solid #495057;
+    }
+
+    .header-card h1 {
+      color: #212529;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .header-card p {
+      color: #6c757d;
+      margin: 0;
+    }
+
+    /* Custom Tabs */
+    .nav-tabs-custom {
+      border: none;
+      background: white;
+      border-radius: 0.5rem;
+      padding: 0.5rem;
+      margin-bottom: 1rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .nav-tabs-custom .nav-link {
+      border: none;
+      border-radius: 0.375rem;
+      padding: 1rem 1.5rem;
+      color: #6c757d;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .nav-tabs-custom .nav-link:hover {
+      background: #f8f9fa;
+      color: #495057;
+    }
+
+    .nav-tabs-custom .nav-link.active {
+      background: #495057;
+      color: white;
+    }
+
+    .nav-tabs-custom .nav-link i {
+      margin-right: 0.5rem;
+    }
+
+    .card {
+      border: 0;
+      border-radius: 0.5rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      background: white;
+      margin-bottom: 1rem;
+    }
+
+    .section-title {
+      font-weight: 600;
+      color: #495057;
+      font-size: 1rem;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .section-title i {
+      color: #6c757d;
+    }
+
+    .form-label {
+      font-weight: 600;
+      color: #495057;
+      margin-bottom: 0.5rem;
+    }
+
+    .input-group-text {
+      background: #495057;
+      color: white;
+      border: none;
+      font-weight: 500;
+    }
+
+    .form-control,
+    .form-select {
+      border: 1px solid #ced4da;
+      padding: 0.75rem;
+      transition: all 0.2s ease;
+    }
+
+    .form-control:focus,
+    .form-select:focus {
+      border-color: #495057;
+      box-shadow: 0 0 0 0.2rem rgba(73, 80, 87, 0.25);
+    }
+
+    .footer-text {
+      background: white;
+      color: #6c757d;
+      padding: 1rem;
+      border-radius: 0.375rem;
+      text-align: center;
+      margin-top: 1.5rem;
+      font-size: 0.9rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .reasoner-badge {
+      background: #198754;
+      color: white;
+      padding: 0.25rem 0.5rem;
+      border-radius: 0.25rem;
+      font-size: 0.75rem;
+      margin-left: 0.5rem;
+    }
+
+    hr {
+      border-color: #dee2e6;
+      margin: 1.5rem 0;
+    }
+
+    .btn-primary {
+      background: #495057;
+      border: none;
+      padding: 0.75rem 1.5rem;
+      font-weight: 600;
+      border-radius: 0.375rem;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background: #343a40;
+    }
+
+    .btn-primary:disabled {
+      background: #adb5bd;
+    }
+
+    .btn-success {
+      background: #198754;
+      border: none;
+      padding: 0.75rem 1.5rem;
+      font-weight: 600;
+      border-radius: 0.375rem;
+    }
+
+    .btn-outline-secondary {
+      border: 2px solid #6c757d;
+      color: #6c757d;
+      padding: 0.75rem 1.5rem;
+      font-weight: 600;
+      border-radius: 0.375rem;
+      transition: all 0.2s ease;
+    }
+
+    .btn-outline-secondary:hover {
+      background: #6c757d;
+      color: white;
+    }
+
+    .form-text {
+      background: #f8f9fa;
+      padding: 0.5rem 0.75rem;
+      border-radius: 0.375rem;
+      margin-top: 0.5rem;
+      font-size: 0.85rem;
+      color: #6c757d;
+    }
+
+    .alert-danger {
+      background: #f8d7da;
+      border: 1px solid #f5c2c7;
+      color: #842029;
+      border-radius: 0.375rem;
+    }
+
+    .form-check-input:checked {
+      background-color: #495057;
+      border-color: #495057;
+    }
+
+    .form-check-label {
+      font-weight: 500;
+    }
+
+    .conditional-field {
+      display: none;
+      padding-left: 1.5rem;
+      border-left: 3px solid #dee2e6;
+      margin-left: 0.5rem;
+    }
+
+    .conditional-field.show {
+      display: block;
+    }
+
+    .info-box {
+      background: #e7f3ff;
+      border: 1px solid #b6d4fe;
+      color: #084298;
+      padding: 0.75rem 1rem;
+      border-radius: 0.375rem;
+      font-size: 0.85rem;
+      margin-bottom: 1rem;
+    }
+
+    .info-box i {
+      margin-right: 0.5rem;
+    }
+
+    .golongan-info {
+      background: #f8f9fa;
+      border: 1px solid #dee2e6;
+      border-radius: 0.375rem;
+      padding: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .golongan-info h6 {
+      color: #495057;
+      margin-bottom: 0.75rem;
+    }
+
+    .golongan-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.5rem;
+    }
+
+    .golongan-item {
+      background: white;
+      padding: 0.5rem 0.75rem;
+      border-radius: 0.25rem;
+      font-size: 0.85rem;
+      border: 1px solid #e9ecef;
+    }
+
+    .golongan-item strong {
+      color: #198754;
+    }
+
+    @media (max-width: 600px) {
+      .golongan-list {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container py-5">
+    <div class="row justify-content-center">
+      <div class="col-xl-8 col-lg-9 col-md-11">
+
+        <div class="header-card">
+          <h1 class="h3">
+            🕌 Sistem Zakat
+            <span class="reasoner-badge">OWL Reasoner</span>
+          </h1>
+          <p>Hitung zakat (Muzaki) atau cek kelayakan menerima zakat (Mustahik) dengan <strong>OWL Reasoner</strong>.
+          </p>
+        </div>
+
+        <!-- TAB NAVIGATION -->
+        <ul class="nav nav-tabs-custom" id="zakatTabs" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="muzaki-tab" data-bs-toggle="tab" data-bs-target="#muzaki" type="button"
+              role="tab">
+              <i class="bi bi-cash-coin"></i> Bayar Zakat (Muzaki)
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="mustahik-tab" data-bs-toggle="tab" data-bs-target="#mustahik" type="button"
+              role="tab">
+              <i class="bi bi-people"></i> Terima Zakat (Mustahik)
+            </button>
+          </li>
+        </ul>
+
+        <!-- TAB CONTENT -->
+        <div class="tab-content" id="zakatTabsContent">
+
+          <!-- ======================= TAB 1: MUZAKI ======================= -->
+          <div class="tab-pane fade show active" id="muzaki" role="tabpanel">
+            <form id="zakatForm" action="/process" method="post" novalidate>
+
+              <!-- SECTION 1: DATA DIRI MUZAKI -->
+              <div class="card">
+                <div class="card-body p-4">
+                  <div class="section-title">
+                    <i class="bi bi-person-fill"></i> Data Diri Muzaki
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="nama" class="form-label">Nama Lengkap <span class="text-danger">*</span></label>
+                    <div class="input-group">
+                      <span class="input-group-text"><i class="bi bi-person"></i></span>
+                      <input id="nama" name="nama" type="text" class="form-control" placeholder="Contoh: Ahmad Sudirman"
+                        required>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Status Muslim <span class="text-danger">*</span></label>
+                    <div class="d-flex gap-4">
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="statusMuslim" id="muslimYa" value="true"
+                          checked>
+                        <label class="form-check-label" for="muslimYa">Ya, Muslim</label>
+                      </div>
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="statusMuslim" id="muslimTidak" value="false">
+                        <label class="form-check-label" for="muslimTidak">Tidak</label>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label for="statusPernikahan" class="form-label">Status Pernikahan</label>
+                      <select id="statusPernikahan" name="statusPernikahan" class="form-select">
+                        <option value="Lajang">Lajang</option>
+                        <option value="Menikah">Menikah</option>
+                        <option value="Duda">Duda</option>
+                        <option value="Janda">Janda</option>
+                      </select>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label for="jumlahTanggungan" class="form-label">Jumlah Tanggungan</label>
+                      <input id="jumlahTanggungan" name="jumlahTanggungan" type="number" min="0" class="form-control"
+                        value="0" placeholder="0">
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SECTION 2: DATA HARTA -->
+              <div class="card">
+                <div class="card-body p-4">
+                  <div class="section-title">
+                    <i class="bi bi-cash-stack"></i> Data Harta
+                  </div>
+
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label for="penghasilan" class="form-label">Penghasilan per Bulan</label>
+                      <div class="input-group">
+                        <span class="input-group-text">Rp</span>
+                        <input id="penghasilan" name="penghasilan" type="number" step="0.01" min="0"
+                          class="form-control currency" placeholder="0.00" value="0">
+                      </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label for="pendapatanPerTahun" class="form-label">Penghasilan per Tahun</label>
+                      <div class="input-group">
+                        <span class="input-group-text">Rp</span>
+                        <input id="pendapatanPerTahun" name="pendapatanPerTahun" type="number" step="0.01" min="0"
+                          class="form-control currency" placeholder="0.00" value="0">
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="tabungan" class="form-label">Total Tabungan / Harta</label>
+                    <div class="input-group">
+                      <span class="input-group-text">Rp</span>
+                      <input id="tabungan" name="tabungan" type="number" step="0.01" min="0"
+                        class="form-control currency" placeholder="0.00" value="0">
+                    </div>
+                    <div class="form-text">
+                      <strong>Nisab</strong> = 85 gram emas (~Rp 85 juta), <strong>Kadar</strong> = 2.5%
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Sudah Haul (1 tahun)?</label>
+                    <div class="d-flex gap-4">
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="sudahHaul" id="haulYa" value="true" checked>
+                        <label class="form-check-label" for="haulYa">Ya, sudah 1 tahun</label>
+                      </div>
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="sudahHaul" id="haulTidak" value="false">
+                        <label class="form-check-label" for="haulTidak">Belum</label>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div id="haulTahunField" class="conditional-field mb-3">
+                    <label for="haulTahun" class="form-label">Lama Kepemilikan (tahun)</label>
+                    <input id="haulTahun" name="haulTahun" type="number" min="1" class="form-control" value="1"
+                      placeholder="1">
+                  </div>
+                </div>
+              </div>
+
+              <!-- SECTION 3: KONDISI KHUSUS -->
+              <div class="card">
+                <div class="card-body p-4">
+                  <div class="section-title">
+                    <i class="bi bi-calendar-event"></i> Kondisi Khusus
+                  </div>
+
+                  <div class="form-check mb-2">
+                    <input class="form-check-input" type="checkbox" id="menjelangIdulFitri" name="menjelangIdulFitri"
+                      value="true">
+                    <label class="form-check-label" for="menjelangIdulFitri">
+                      <strong>Menjelang Idul Fitri</strong> (hitung Zakat Fitrah)
+                    </label>
+                  </div>
+
+                  <div id="fitrahInfo" class="info-box" style="display: none;">
+                    <i class="bi bi-info-circle"></i>
+                    <strong>Zakat Fitrah:</strong> Akan dihitung berdasarkan jumlah tanggungan × Rp 35.000
+                  </div>
+                </div>
+              </div>
+
+              <!-- SUBMIT BUTTONS -->
+              <div class="card">
+                <div class="card-body p-4">
+                  <div class="d-flex justify-content-between gap-3">
+                    <button id="submitBtn" type="submit" class="btn btn-primary flex-grow-1" disabled>
+                      <i class="bi bi-cpu"></i> Hitung Zakat dengan OWL Reasoner
+                    </button>
+                    <button id="resetBtn" type="button" class="btn btn-outline-secondary">
+                      Reset
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <!-- ======================= TAB 2: MUSTAHIK ======================= -->
+          <div class="tab-pane fade" id="mustahik" role="tabpanel">
+
+            <div class="golongan-info">
+              <h6><i class="bi bi-book"></i> 8 Golongan Penerima Zakat (Asnaf)</h6>
+              <div class="golongan-list">
+                <div class="golongan-item"><strong>1.</strong> Fakir</div>
+                <div class="golongan-item"><strong>2.</strong> Miskin</div>
+                <div class="golongan-item"><strong>3.</strong> Amil</div>
+                <div class="golongan-item"><strong>4.</strong> Muallaf</div>
+                <div class="golongan-item"><strong>5.</strong> Riqab</div>
+                <div class="golongan-item"><strong>6.</strong> Gharimin</div>
+                <div class="golongan-item"><strong>7.</strong> Fisabilillah</div>
+                <div class="golongan-item"><strong>8.</strong> Ibnu Sabil</div>
+              </div>
+              <small class="text-muted mt-2 d-block">Landasan: QS. At-Taubah [9]:60</small>
+            </div>
+
+            <form id="mustahikForm" action="/process-mustahik" method="post" novalidate>
+
+              <!-- SECTION 1: DATA DIRI -->
+              <div class="card">
+                <div class="card-body p-4">
+                  <div class="section-title">
+                    <i class="bi bi-person-fill"></i> Data Diri
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="namaMustahik" class="form-label">Nama Lengkap <span class="text-danger">*</span></label>
+                    <div class="input-group">
+                      <span class="input-group-text"><i class="bi bi-person"></i></span>
+                      <input id="namaMustahik" name="nama" type="text" class="form-control"
+                        placeholder="Contoh: Siti Aminah" required>
+                    </div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label for="penghasilanMustahik" class="form-label">Penghasilan per Bulan</label>
+                      <div class="input-group">
+                        <span class="input-group-text">Rp</span>
+                        <input id="penghasilanMustahik" name="penghasilan" type="number" min="0" class="form-control"
+                          placeholder="0" value="0">
+                      </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label for="pengeluaranMustahik" class="form-label">Pengeluaran per Bulan</label>
+                      <div class="input-group">
+                        <span class="input-group-text">Rp</span>
+                        <input id="pengeluaranMustahik" name="pengeluaran" type="number" min="0" class="form-control"
+                          placeholder="0" value="0">
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="tanggunganMustahik" class="form-label">Jumlah Tanggungan Keluarga</label>
+                    <input id="tanggunganMustahik" name="jumlahTanggungan" type="number" min="0" class="form-control"
+                      value="0">
+                  </div>
+                </div>
+              </div>
+
+              <!-- SECTION 2: KONDISI KHUSUS -->
+              <div class="card">
+                <div class="card-body p-4">
+                  <div class="section-title">
+                    <i class="bi bi-clipboard-check"></i> Kondisi Khusus
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="totalHutang" class="form-label">Total Hutang (untuk kebutuhan halal)</label>
+                    <div class="input-group">
+                      <span class="input-group-text">Rp</span>
+                      <input id="totalHutang" name="totalHutang" type="number" min="0" class="form-control"
+                        placeholder="0" value="0">
+                    </div>
+                    <small class="text-muted">Hutang untuk keperluan kebutuhan pokok yang halal</small>
+                  </div>
+
+                  <div class="form-check mb-3">
+                    <input class="form-check-input" type="checkbox" id="baruMasukIslam" name="baruMasukIslam"
+                      value="true">
+                    <label class="form-check-label" for="baruMasukIslam">
+                      <strong>Baru Masuk Islam</strong> (Muallaf)
+                    </label>
+                  </div>
+
+                  <div class="form-check mb-3">
+                    <input class="form-check-input" type="checkbox" id="musafirKehabisanBekal"
+                      name="musafirKehabisanBekal" value="true">
+                    <label class="form-check-label" for="musafirKehabisanBekal">
+                      <strong>Musafir yang Kehabisan Bekal</strong> (Ibnu Sabil)
+                    </label>
+                  </div>
+
+                  <div class="form-check mb-3">
+                    <input class="form-check-input" type="checkbox" id="pengelolaZakat" name="pengelolaZakat"
+                      value="true">
+                    <label class="form-check-label" for="pengelolaZakat">
+                      <strong>Pengelola/Amil Zakat</strong>
+                    </label>
+                  </div>
+
+                  <div class="form-check mb-3">
+                    <input class="form-check-input" type="checkbox" id="untukAgama" name="untukAgama" value="true">
+                    <label class="form-check-label" for="untukAgama">
+                      <strong>Untuk Kepentingan Agama</strong> (Fisabilillah - dakwah, pendidikan, dll)
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SUBMIT BUTTONS -->
+              <div class="card">
+                <div class="card-body p-4">
+                  <div class="d-flex justify-content-between gap-3">
+                    <button id="submitMustahikBtn" type="submit" class="btn btn-success flex-grow-1" disabled>
+                      <i class="bi bi-cpu"></i> Cek Kelayakan dengan OWL Reasoner
+                    </button>
+                    <button id="resetMustahikBtn" type="button" class="btn btn-outline-secondary">
+                      Reset
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </form>
+          </div>
+
+        </div>
+
+        <div class="footer-text">
+          <i class="bi bi-cpu"></i> Sistem menggunakan <strong>OWL Reasoner</strong> dan <strong>SWRL Rules</strong>
+          untuk inference.
+          Data dikirim ke <strong>Apache Jena Fuseki</strong>.
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    (function () {
+      // ==================== MUZAKI FORM ====================
+      const nama = document.getElementById('nama');
+      const submitBtn = document.getElementById('submitBtn');
+      const resetBtn = document.getElementById('resetBtn');
+      const form = document.getElementById('zakatForm');
+      const penghasilan = document.getElementById('penghasilan');
+      const pendapatanPerTahun = document.getElementById('pendapatanPerTahun');
+      const tabungan = document.getElementById('tabungan');
+
+      const haulYa = document.getElementById('haulYa');
+      const haulTidak = document.getElementById('haulTidak');
+      const haulTahunField = document.getElementById('haulTahunField');
+
+      const menjelangIdulFitri = document.getElementById('menjelangIdulFitri');
+      const fitrahInfo = document.getElementById('fitrahInfo');
+
+      function updateMuzakiFormState() {
+        const nameVal = (nama.value || '').trim();
+        submitBtn.disabled = !(nameVal.length > 0);
+      }
+
+      function toggleHaulField() {
+        haulTahunField.classList.toggle('show', haulYa.checked);
+      }
+
+      function toggleFitrahInfo() {
+        fitrahInfo.style.display = menjelangIdulFitri.checked ? 'block' : 'none';
+      }
+
+      penghasilan.addEventListener('blur', () => {
+        const monthly = parseFloat(penghasilan.value) || 0;
+        const currentYearly = parseFloat(pendapatanPerTahun.value) || 0;
+        if (monthly > 0 && currentYearly === 0) {
+          pendapatanPerTahun.value = (monthly * 12).toFixed(2);
+        }
+      });
+
+      nama.addEventListener('input', updateMuzakiFormState);
+      haulYa.addEventListener('change', toggleHaulField);
+      haulTidak.addEventListener('change', toggleHaulField);
+      menjelangIdulFitri.addEventListener('change', toggleFitrahInfo);
+
+      resetBtn.addEventListener('click', () => {
+        form.reset();
+        submitBtn.disabled = true;
+        haulTahunField.classList.add('show');
+        fitrahInfo.style.display = 'none';
+        tabungan.value = '0';
+        penghasilan.value = '0';
+        pendapatanPerTahun.value = '0';
+      });
+
+      updateMuzakiFormState();
+      toggleHaulField();
+
+      form.addEventListener('submit', (ev) => {
+        if (!nama.value.trim()) {
+          ev.preventDefault();
+          alert('Nama wajib diisi.');
+          return false;
+        }
+      });
+
+      // ==================== MUSTAHIK FORM ====================
+      const namaMustahik = document.getElementById('namaMustahik');
+      const submitMustahikBtn = document.getElementById('submitMustahikBtn');
+      const resetMustahikBtn = document.getElementById('resetMustahikBtn');
+      const mustahikForm = document.getElementById('mustahikForm');
+
+      function updateMustahikFormState() {
+        const nameVal = (namaMustahik.value || '').trim();
+        submitMustahikBtn.disabled = !(nameVal.length > 0);
+      }
+
+      namaMustahik.addEventListener('input', updateMustahikFormState);
+
+      resetMustahikBtn.addEventListener('click', () => {
+        mustahikForm.reset();
+        submitMustahikBtn.disabled = true;
+      });
+
+      updateMustahikFormState();
+
+      mustahikForm.addEventListener('submit', (ev) => {
+        if (!namaMustahik.value.trim()) {
+          ev.preventDefault();
+          alert('Nama wajib diisi.');
+          return false;
+        }
+      });
+    })();
+  </script>
+</body>
+
+</html>
