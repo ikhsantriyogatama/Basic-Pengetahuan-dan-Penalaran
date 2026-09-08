@@ -1,0 +1,452 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix zakat: <http://example.org/zakat#> .
+
+# ========== ONTOLOGY DEFINITION ==========
+zakat:Ontology rdf:type owl:Ontology ;
+    rdfs:label "Ontologi Manajemen Zakat Indonesia"@id ;
+    rdfs:comment "Ontologi berbasis UU 23/2011 dan Standar Lab Manajemen Zakat"@id .
+
+# ========== CLASSES ==========
+zakat:Zakat rdf:type owl:Class .
+zakat:ZakatFitrah rdfs:subClassOf zakat:Zakat .
+zakat:ZakatMal rdfs:subClassOf zakat:Zakat .
+
+zakat:Muzaki rdf:type owl:Class ;
+    rdfs:label "Orang yang membayar zakat"@id .
+
+zakat:Mustahik rdf:type owl:Class ;
+    rdfs:label "Orang yang berhak menerima zakat"@id .
+
+zakat:Asnaf rdf:type owl:Class ;
+    rdfs:label "8 Golongan penerima zakat"@id .
+zakat:Fakir rdfs:subClassOf zakat:Asnaf .
+zakat:Miskin rdfs:subClassOf zakat:Asnaf .
+zakat:Amil rdfs:subClassOf zakat:Asnaf .
+zakat:Mualaf rdfs:subClassOf zakat:Asnaf .
+zakat:Riqab rdfs:subClassOf zakat:Asnaf .
+zakat:Gharimin rdfs:subClassOf zakat:Asnaf .
+zakat:Fisabilillah rdfs:subClassOf zakat:Asnaf .
+zakat:IbnuSabil rdfs:subClassOf zakat:Asnaf .
+
+zakat:OPZ rdf:type owl:Class ;
+    rdfs:label "Organisasi Pengelola Zakat"@id .
+zakat:BAZNAS rdfs:subClassOf zakat:OPZ .
+zakat:LAZ rdfs:subClassOf zakat:OPZ .
+
+zakat:UnitKerja rdf:type owl:Class .
+zakat:Perencanaan rdfs:subClassOf zakat:UnitKerja .
+zakat:Pengumpulan rdfs:subClassOf zakat:UnitKerja .
+zakat:Pendistribusian rdfs:subClassOf zakat:UnitKerja .
+zakat:TataKelolaKeuangan rdfs:subClassOf zakat:UnitKerja .
+
+zakat:Program rdf:type owl:Class ;
+    rdfs:label "Program Pendistribusian Zakat"@id .
+
+zakat:DasarHukum rdf:type owl:Class .
+zakat:UU23_2011 rdf:type zakat:DasarHukum ;
+    rdfs:label "UU No. 23 Tahun 2011 tentang Pengelolaan Zakat"@id .
+
+# ========== OBJECT PROPERTIES ==========
+zakat:mengumpulkanZakatDari rdf:type owl:ObjectProperty ;
+    rdfs:domain zakat:Amil ;
+    rdfs:range zakat:Muzaki .
+
+zakat:mendistribusikanKepada rdf:type owl:ObjectProperty ;
+    rdfs:domain zakat:Amil ;
+    rdfs:range zakat:Mustahik .
+
+zakat:memilikiAsnaf rdf:type owl:ObjectProperty ;
+    rdfs:domain zakat:Mustahik ;
+    rdfs:range zakat:Asnaf .
+
+zakat:memilikiUnit rdf:type owl:ObjectProperty ;
+    rdfs:domain zakat:OPZ ;
+    rdfs:range zakat:UnitKerja .
+
+zakat:diaturOleh rdf:type owl:ObjectProperty ;
+    rdfs:domain zakat:Zakat ;
+    rdfs:range zakat:DasarHukum .
+
+zakat:dilaksanakanOleh rdf:type owl:ObjectProperty ;
+    rdfs:domain zakat:Program ;
+    rdfs:range zakat:UnitKerja .
+
+# ========== DATA PROPERTIES ==========
+zakat:jumlahZakat rdf:type owl:DatatypeProperty ;
+    rdfs:domain zakat:Zakat ;
+    rdfs:range xsd:decimal .
+
+zakat:nisab rdf:type owl:DatatypeProperty ;
+    rdfs:range xsd:decimal .
+
+zakat:nama rdf:type owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+zakat:alamat rdf:type owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+zakat:jenisHarta rdf:type owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+zakat:tanggalTransaksi rdf:type owl:DatatypeProperty ;
+    rdfs:range xsd:date .
+
+zakat:status rdf:type owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+# ========== INDIVIDUALS (Sample dari CSV) ==========
+
+zakat:MUZA001 rdf:type zakat:Muzaki ;
+    zakat:nama "Ruqayyah Rahmat" ;
+    zakat:alamat "Jl. Ahmad Yani No.123, Surabaya" ;
+    zakat:status "Terbayar" ;
+    zakat:jumlahZakat "19641319.25"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-03-07"^^xsd:date .
+
+zakat:MUZA002 rdf:type zakat:Muzaki ;
+    zakat:nama "Asma Hidayat" ;
+    zakat:alamat "Jl. Merdeka No.16, Bandung" ;
+    zakat:status "Terbayar" ;
+    zakat:jumlahZakat "36148886.88"^^xsd:decimal;
+    zakat:tanggalTransaksi "2024-05-14"^^xsd:date .
+
+zakat:MUZA003 rdf:type zakat:Muzaki ;
+    zakat:nama "Maryam Nur" ;
+    zakat:alamat "Jl. Merdeka No.104, Makassar" ;
+    zakat:status "Belum Bayar" ;
+    zakat:jumlahZakat "45091247.43"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-10-02"^^xsd:date .
+
+zakat:MUZA004 rdf:type zakat:Muzaki ;
+    zakat:nama "Ahmad Rizki" ;
+    zakat:alamat "Jl. Ahmad Yani No.113, Semarang" ;
+    zakat:status "Terbayar" ;
+    zakat:jumlahZakat "44656149.25"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-10-18"^^xsd:date .
+
+zakat:MUZA005 rdf:type zakat:Muzaki ;
+    zakat:nama "Abdullah Iman" ;
+    zakat:alamat "Jl. Sudirman No.95, Surabaya" ;
+    zakat:status "Terbayar" ;
+    zakat:jumlahZakat "33077846.94"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-10-06"^^xsd:date .
+
+zakat:MUZA006 rdf:type zakat:Muzaki ;
+    zakat:nama "Zainab Amin" ;
+    zakat:alamat "Jl. Gatot Subroto No.24, Semarang" ;
+    zakat:status "Belum Bayar" ;
+    zakat:jumlahZakat "39821733.26"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-06-07"^^xsd:date .
+
+zakat:MUZA007 rdf:type zakat:Muzaki ;
+    zakat:nama "Zainab Rizki" ;
+    zakat:alamat "Jl. Sudirman No.130, Medan" ;
+    zakat:status "Belum Bayar" ;
+    zakat:jumlahZakat "8999290.75"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-07-10"^^xsd:date .
+
+zakat:MUZA008 rdf:type zakat:Muzaki ;
+    zakat:nama "Fatimah Rizki" ;
+    zakat:alamat "Jl. Ahmad Yani No.130, Semarang" ;
+    zakat:status "Belum Bayar" ;
+    zakat:jumlahZakat "47116351.6"^^xsd:decimal;
+    zakat:tanggalTransaksi "2024-01-27"^^xsd:date .
+
+zakat:MUZA009 rdf:type zakat:Muzaki ;
+    zakat:nama "Abdullah Hidayat" ;
+    zakat:alamat "Jl. Gatot Subroto No.12, Bandung" ;
+    zakat:status "Belum Bayar" ;
+    zakat:jumlahZakat "13383389.78"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-12-19"^^xsd:date .
+
+zakat:MUZA010 rdf:type zakat:Muzaki ;
+    zakat:nama "Hasan Sholeh" ;
+    zakat:alamat "Jl. Sudirman No.175, Makassar" ;
+    zakat:status "Terbayar" ;
+    zakat:jumlahZakat "16285695.65"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-02-08"^^xsd:date .
+
+zakat:MUZA011 rdf:type zakat:Muzaki ;
+    zakat:nama "Ahmad Barokah" ;
+    zakat:alamat "Jl. Merdeka No.90, Medan" ;
+    zakat:status "Belum Bayar" ;
+    zakat:jumlahZakat "26027103.84"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-02-08"^^xsd:date .
+
+zakat:MUZA012 rdf:type zakat:Muzaki ;
+    zakat:nama "Umar Iman" ;
+    zakat:alamat "Jl. Gatot Subroto No.63, Medan" ;
+    zakat:status "Belum Bayar" ;
+    zakat:jumlahZakat "18008838.8"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-09-02"^^xsd:date .
+
+zakat:MUZA013 rdf:type zakat:Muzaki ;
+    zakat:nama "Husain Barokah" ;
+    zakat:alamat "Jl. Merdeka No.51, Bandung" ;
+    zakat:status "Belum Bayar" ;
+    zakat:jumlahZakat "716399.02"^^xsd:decimal;
+    zakat:tanggalTransaksi "2024-02-26"^^xsd:date .
+
+zakat:MUZA014 rdf:type zakat:Muzaki ;
+    zakat:nama "Ruqayyah Rahmat" ;
+    zakat:alamat "Jl. Merdeka No.145, Semarang" ;
+    zakat:status "Belum Bayar" ;
+    zakat:jumlahZakat "24690745.6"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-12-26"^^xsd:date .
+
+zakat:MUZA015 rdf:type zakat:Muzaki ;
+    zakat:nama "Maryam Hidayat" ;
+    zakat:alamat "Jl. Gatot Subroto No.17, Yogyakarta" ;
+    zakat:status "Terbayar" ;
+    zakat:jumlahZakat "43034746.73"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-04-08"^^xsd:date .
+
+zakat:MUZA016 rdf:type zakat:Muzaki ;
+    zakat:nama "Hasan Amin" ;
+    zakat:alamat "Jl. Merdeka No.155, Jakarta" ;
+    zakat:status "Belum Bayar" ;
+    zakat:jumlahZakat "48185219.76"^^xsd:decimal;
+    zakat:tanggalTransaksi "2024-05-07"^^xsd:date .
+
+zakat:MUZA017 rdf:type zakat:Muzaki ;
+    zakat:nama "Abdullah Iman" ;
+    zakat:alamat "Jl. Gatot Subroto No.40, Jakarta" ;
+    zakat:status "Belum Bayar" ;
+    zakat:jumlahZakat "23204078.19"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-09-19"^^xsd:date .
+
+zakat:MUZA018 rdf:type zakat:Muzaki ;
+    zakat:nama "Fatimah Sholeh" ;
+    zakat:alamat "Jl. Ahmad Yani No.79, Palembang" ;
+    zakat:status "Terbayar" ;
+    zakat:jumlahZakat "49055993.85"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-08-16"^^xsd:date .
+
+zakat:MUZA019 rdf:type zakat:Muzaki ;
+    zakat:nama "Bilal Nur" ;
+    zakat:alamat "Jl. Ahmad Yani No.50, Palembang" ;
+    zakat:status "Terbayar" ;
+    zakat:jumlahZakat "13761055.2"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-02-18"^^xsd:date .
+
+zakat:MUZA020 rdf:type zakat:Muzaki ;
+    zakat:nama "Khadijah Amin" ;
+    zakat:alamat "Jl. Sudirman No.30, Yogyakarta" ;
+    zakat:status "Terbayar" ;
+    zakat:jumlahZakat "27092875.09"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-12-25"^^xsd:date .
+
+zakat:MUZA021 rdf:type zakat:Muzaki ;
+    zakat:nama "Asma Hidayat" ;
+    zakat:alamat "Jl. Sudirman No.31, Medan" ;
+    zakat:status "Belum Bayar" ;
+    zakat:jumlahZakat "29278743.53"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-09-26"^^xsd:date .
+
+zakat:MUZA022 rdf:type zakat:Muzaki ;
+    zakat:nama "Bilal Barokah" ;
+    zakat:alamat "Jl. Ahmad Yani No.17, Makassar" ;
+    zakat:status "Terbayar" ;
+    zakat:jumlahZakat "34084760.13"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-11-03"^^xsd:date .
+
+zakat:MUZA023 rdf:type zakat:Muzaki ;
+    zakat:nama "Ruqayyah Rizki" ;
+    zakat:alamat "Jl. Gatot Subroto No.99, Makassar" ;
+    zakat:status "Terbayar" ;
+    zakat:jumlahZakat "6905334.57"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-03-30"^^xsd:date .
+
+zakat:MUZA024 rdf:type zakat:Muzaki ;
+    zakat:nama "Ali Nur" ;
+    zakat:alamat "Jl. Ahmad Yani No.50, Palembang" ;
+    zakat:status "Belum Bayar" ;
+    zakat:jumlahZakat "29516771.18"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-05-23"^^xsd:date .
+
+zakat:MUZA025 rdf:type zakat:Muzaki ;
+    zakat:nama "Ahmad Rizki" ;
+    zakat:alamat "Jl. Gatot Subroto No.118, Surabaya" ;
+    zakat:status "Terbayar" ;
+    zakat:jumlahZakat "25448485.64"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-12-09"^^xsd:date .
+
+zakat:MUZA026 rdf:type zakat:Muzaki ;
+    zakat:nama "Muhammad Hidayat" ;
+    zakat:alamat "Jl. Gatot Subroto No.144, Yogyakarta" ;
+    zakat:status "Belum Bayar" ;
+    zakat:jumlahZakat "19093653.18"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-11-11"^^xsd:date .
+
+zakat:MUZA027 rdf:type zakat:Muzaki ;
+    zakat:nama "Umar Rahmat" ;
+    zakat:alamat "Jl. Ahmad Yani No.49, Yogyakarta" ;
+    zakat:status "Terbayar" ;
+    zakat:jumlahZakat "45072750.89"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-12-01"^^xsd:date .
+
+zakat:MUZA028 rdf:type zakat:Muzaki ;
+    zakat:nama "Zainab Hidayat" ;
+    zakat:alamat "Jl. Ahmad Yani No.39, Medan" ;
+    zakat:status "Terbayar" ;
+    zakat:jumlahZakat "796100.92"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-07-28"^^xsd:date .
+
+zakat:MUZA029 rdf:type zakat:Muzaki ;
+    zakat:nama "Khadijah Iman" ;
+    zakat:alamat "Jl. Gatot Subroto No.30, Surabaya" ;
+    zakat:status "Belum Bayar" ;
+    zakat:jumlahZakat "31198652.39"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-09-21"^^xsd:date .
+
+zakat:MUZA030 rdf:type zakat:Muzaki ;
+    zakat:nama "Ahmad Barokah" ;
+    zakat:alamat "Jl. Merdeka No.58, Bandung" ;
+    zakat:status "Terbayar" ;
+    zakat:jumlahZakat "39618076.57"^^xsd:decimal;
+    zakat:tanggalTransaksi "2024-04-25"^^xsd:date .
+
+zakat:MUZA031 rdf:type zakat:Muzaki ;
+    zakat:nama "Abdullah Amin" ;
+    zakat:alamat "Jl. Merdeka No.114, Surabaya" ;
+    zakat:status "Belum Bayar" ;
+    zakat:jumlahZakat "49382969.67"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-05-01"^^xsd:date .
+
+zakat:MUZA032 rdf:type zakat:Muzaki ;
+    zakat:nama "Bilal Rizki" ;
+    zakat:alamat "Jl. Merdeka No.149, Medan" ;
+    zakat:status "Terbayar" ;
+    zakat:jumlahZakat "44366957.87"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-01-30"^^xsd:date .
+
+zakat:MUZA033 rdf:type zakat:Muzaki ;
+    zakat:nama "Abdullah Rahmat" ;
+    zakat:alamat "Jl. Gatot Subroto No.167, Bandung" ;
+    zakat:status "Terbayar" ;
+    zakat:jumlahZakat "37187454.71"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-01-19"^^xsd:date .
+
+zakat:MUZA034 rdf:type zakat:Muzaki ;
+    zakat:nama "Umar Taqwa" ;
+    zakat:alamat "Jl. Gatot Subroto No.56, Jakarta" ;
+    zakat:status "Terbayar" ;
+    zakat:jumlahZakat "37017774.19"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-08-20"^^xsd:date .
+
+zakat:MUZA035 rdf:type zakat:Muzaki ;
+    zakat:nama "Bilal Iman" ;
+    zakat:alamat "Jl. Merdeka No.81, Yogyakarta" ;
+    zakat:status "Terbayar" ;
+    zakat:jumlahZakat "3609480.88"^^xsd:decimal;
+    zakat:tanggalTransaksi "2024-04-11"^^xsd:date .
+
+zakat:MUZA036 rdf:type zakat:Muzaki ;
+    zakat:nama "Umar Iman" ;
+    zakat:alamat "Jl. Merdeka No.148, Makassar" ;
+    zakat:status "Terbayar" ;
+    zakat:jumlahZakat "10888785.51"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-07-16"^^xsd:date .
+
+zakat:MUZA037 rdf:type zakat:Muzaki ;
+    zakat:nama "Hasan Iman" ;
+    zakat:alamat "Jl. Merdeka No.144, Jakarta" ;
+    zakat:status "Belum Bayar" ;
+    zakat:jumlahZakat "27515824.0"^^xsd:decimal;
+    zakat:tanggalTransaksi "2024-01-08"^^xsd:date .
+
+zakat:MUZA038 rdf:type zakat:Muzaki ;
+    zakat:nama "Zainab Sholeh" ;
+    zakat:alamat "Jl. Merdeka No.85, Bandung" ;
+    zakat:status "Belum Bayar" ;
+    zakat:jumlahZakat "3086077.39"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-03-02"^^xsd:date .
+
+zakat:MUZA039 rdf:type zakat:Muzaki ;
+    zakat:nama "Muhammad Nur" ;
+    zakat:alamat "Jl. Ahmad Yani No.132, Palembang" ;
+    zakat:status "Terbayar" ;
+    zakat:jumlahZakat "7076170.64"^^xsd:decimal;
+    zakat:tanggalTransaksi "2024-01-03"^^xsd:date .
+
+zakat:MUZA040 rdf:type zakat:Muzaki ;
+    zakat:nama "Khadijah Hidayat" ;
+    zakat:alamat "Jl. Gatot Subroto No.93, Bandung" ;
+    zakat:status "Belum Bayar" ;
+    zakat:jumlahZakat "42456253.55"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-05-26"^^xsd:date .
+
+zakat:MUZA041 rdf:type zakat:Muzaki ;
+    zakat:nama "Ali Taqwa" ;
+    zakat:alamat "Jl. Gatot Subroto No.162, Medan" ;
+    zakat:status "Belum Bayar" ;
+    zakat:jumlahZakat "30050744.73"^^xsd:decimal;
+    zakat:tanggalTransaksi "2024-01-28"^^xsd:date .
+
+zakat:MUZA042 rdf:type zakat:Muzaki ;
+    zakat:nama "Ruqayyah Nur" ;
+    zakat:alamat "Jl. Merdeka No.18, Yogyakarta" ;
+    zakat:status "Belum Bayar" ;
+    zakat:jumlahZakat "38830360.14"^^xsd:decimal;
+    zakat:tanggalTransaksi "2024-04-21"^^xsd:date .
+
+zakat:MUZA043 rdf:type zakat:Muzaki ;
+    zakat:nama "Maryam Sholeh" ;
+    zakat:alamat "Jl. Merdeka No.142, Surabaya" ;
+    zakat:status "Terbayar" ;
+    zakat:jumlahZakat "11328397.78"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-05-05"^^xsd:date .
+
+zakat:MUZA044 rdf:type zakat:Muzaki ;
+    zakat:nama "Bilal Nur" ;
+    zakat:alamat "Jl. Merdeka No.117, Medan" ;
+    zakat:status "Belum Bayar" ;
+    zakat:jumlahZakat "32245155.6"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-04-18"^^xsd:date .
+
+zakat:MUZA045 rdf:type zakat:Muzaki ;
+    zakat:nama "Ali Amin" ;
+    zakat:alamat "Jl. Sudirman No.53, Semarang" ;
+    zakat:status "Belum Bayar" ;
+    zakat:jumlahZakat "32252043.24"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-05-29"^^xsd:date .
+
+zakat:MUZA046 rdf:type zakat:Muzaki ;
+    zakat:nama "Zainab Barokah" ;
+    zakat:alamat "Jl. Merdeka No.153, Palembang" ;
+    zakat:status "Terbayar" ;
+    zakat:jumlahZakat "31579212.27"^^xsd:decimal;
+    zakat:tanggalTransaksi "2024-04-11"^^xsd:date .
+
+zakat:MUZA047 rdf:type zakat:Muzaki ;
+    zakat:nama "Zainab Rahmat" ;
+    zakat:alamat "Jl. Gatot Subroto No.57, Jakarta" ;
+    zakat:status "Belum Bayar" ;
+    zakat:jumlahZakat "49366952.79"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-11-06"^^xsd:date .
+
+zakat:MUZA048 rdf:type zakat:Muzaki ;
+    zakat:nama "Aisyah Rahmat" ;
+    zakat:alamat "Jl. Sudirman No.30, Yogyakarta" ;
+    zakat:status "Terbayar" ;
+    zakat:jumlahZakat "49926298.29"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-02-25"^^xsd:date .
+
+zakat:MUZA049 rdf:type zakat:Muzaki ;
+    zakat:nama "Bilal Rahmat" ;
+    zakat:alamat "Jl. Merdeka No.141, Medan" ;
+    zakat:status "Belum Bayar" ;
+    zakat:jumlahZakat "32549113.76"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-11-30"^^xsd:date .
+
+zakat:MUZA050 rdf:type zakat:Muzaki ;
+    zakat:nama "Asma Taqwa" ;
+    zakat:alamat "Jl. Merdeka No.122, Semarang" ;
+    zakat:status "Terbayar" ;
+    zakat:jumlahZakat "19820746.1"^^xsd:decimal;
+    zakat:tanggalTransaksi "2023-10-07"^^xsd:date .
+
+# ========== END OF ONTOLOGY ==========

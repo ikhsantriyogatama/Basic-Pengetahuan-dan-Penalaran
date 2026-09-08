@@ -1,0 +1,431 @@
+@prefix : <http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/> .
+
+<http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3> rdf:type owl:Ontology .
+
+#################################################################
+#    Datatypes
+#################################################################
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/majorAge
+:majorAge rdf:type rdfs:Datatype ;
+          owl:equivalentClass [ rdf:type rdfs:Datatype ;
+                                owl:onDatatype xsd:integer ;
+                                owl:withRestrictions ( [ xsd:minInclusive 18
+                                                       ]
+                                                     )
+                              ] .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/minorAge
+:minorAge rdf:type rdfs:Datatype ;
+          owl:equivalentClass [ rdf:type rdfs:Datatype ;
+                                owl:onDatatype xsd:integer ;
+                                owl:withRestrictions ( [ xsd:minExclusive 0
+                                                       ]
+                                                       [ xsd:maxExclusive 18
+                                                       ]
+                                                     )
+                              ] .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/personAge
+:personAge rdf:type rdfs:Datatype ;
+           owl:equivalentClass [ rdf:type rdfs:Datatype ;
+                                 owl:onDatatype xsd:integer ;
+                                 owl:withRestrictions ( [ xsd:minExclusive 0
+                                                        ]
+                                                        [ xsd:maxInclusive 150
+                                                        ]
+                                                      )
+                               ] .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/toddlerAge
+:toddlerAge rdf:type rdfs:Datatype ;
+            owl:equivalentClass [ rdf:type rdfs:Datatype ;
+                                  owl:onDatatype xsd:integer ;
+                                  owl:withRestrictions ( [ xsd:minInclusive 1
+                                                         ]
+                                                         [ xsd:maxInclusive 2
+                                                         ]
+                                                       )
+                                ] .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Loves
+:Loves rdf:type owl:ObjectProperty ,
+                owl:SymmetricProperty .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/hasAncestor
+:hasAncestor rdf:type owl:ObjectProperty ,
+                      owl:TransitiveProperty .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/hasChild
+:hasChild rdf:type owl:ObjectProperty ;
+          owl:inverseOf :hasParent ;
+          rdf:type owl:AsymmetricProperty .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/hasHusband
+:hasHusband rdf:type owl:ObjectProperty ,
+                     owl:FunctionalProperty ,
+                     owl:InverseFunctionalProperty .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/hasParent
+:hasParent rdf:type owl:ObjectProperty ;
+           rdfs:subPropertyOf owl:topObjectProperty ;
+           rdf:type owl:FunctionalProperty ;
+           owl:propertyDisjointWith :hasSpouse .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/hasRelative
+:hasRelative rdf:type owl:ObjectProperty ,
+                      owl:ReflexiveProperty .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/hasSpouse
+:hasSpouse rdf:type owl:ObjectProperty ;
+           rdfs:subPropertyOf owl:topObjectProperty ;
+           rdf:type owl:SymmetricProperty .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/hasTitle
+:hasTitle rdf:type owl:ObjectProperty .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/haswife
+:haswife rdf:type owl:ObjectProperty ;
+         rdfs:subPropertyOf :hasSpouse ;
+         rdfs:domain :Man ;
+         rdfs:range :Woman .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/locatedIn
+:locatedIn rdf:type owl:ObjectProperty ,
+                    owl:FunctionalProperty .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/parentOf
+:parentOf rdf:type owl:ObjectProperty ,
+                   owl:IrreflexiveProperty .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Age
+:Age rdf:type owl:DatatypeProperty ;
+     rdfs:subPropertyOf owl:topDataProperty ;
+     rdfs:range [ rdf:type rdfs:Datatype ;
+                  owl:onDatatype xsd:nonNegativeInteger ;
+                  owl:withRestrictions ( [ xsd:maxInclusive "150"^^xsd:nonNegativeInteger
+                                         ]
+                                       )
+                ] .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/hasAge
+:hasAge rdf:type owl:DatatypeProperty ;
+        rdfs:range :personAge ;
+        rdfs:comment "30"^^xsd:nonNegativeInteger .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Aceh
+:Aceh rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/AnakAgung
+:AnakAgung rdf:type owl:Class ;
+           rdfs:subClassOf :Bali .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Bali
+:Bali rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/BandaAceh
+:BandaAceh rdf:type owl:Class ;
+           rdfs:subClassOf :Kota .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/BirthdayGuests
+:BirthdayGuests rdf:type owl:Class ;
+                owl:equivalentClass [ rdf:type owl:Class ;
+                                      owl:oneOf ( :Bill
+                                                  :John
+                                                  :Mary
+                                                )
+                                    ] .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Bugis
+:Bugis rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/ChildLessPerson
+:ChildLessPerson rdf:type owl:Class ;
+                 owl:equivalentClass [ owl:intersectionOf ( :Person
+                                                            [ rdf:type owl:Class ;
+                                                              owl:complementOf :Parent
+                                                            ]
+                                                          ) ;
+                                       rdf:type owl:Class
+                                     ] .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Cut
+:Cut rdf:type owl:Class ;
+     rdfs:subClassOf :Aceh .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Dead
+:Dead rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Denpasar
+:Denpasar rdf:type owl:Class ;
+          rdfs:subClassOf :Kota .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Father
+:Father rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Grandfather
+:Grandfather rdf:type owl:Class ;
+             rdfs:subClassOf [ owl:intersectionOf ( :Man
+                                                    :Parent
+                                                  ) ;
+                               rdf:type owl:Class
+                             ] .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Gusti
+:Gusti rdf:type owl:Class ;
+       rdfs:subClassOf :Jawa .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Human
+:Human rdf:type owl:Class ;
+       owl:equivalentClass :Person .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Jawa
+:Jawa rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/JohnsChildrens
+:JohnsChildrens rdf:type owl:Class ;
+                owl:equivalentClass [ rdf:type owl:Restriction ;
+                                      owl:onProperty :hasParent ;
+                                      owl:hasValue :John
+                                    ] .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Karaeng
+:Karaeng rdf:type owl:Class ;
+         rdfs:subClassOf :Bugis .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Kota
+:Kota rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Makasar
+:Makasar rdf:type owl:Class ;
+         rdfs:subClassOf :Kota .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Man
+:Man rdf:type owl:Class ;
+     owl:disjointWith :Person .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Mother
+:Mother rdf:type owl:Class ;
+        owl:equivalentClass [ owl:intersectionOf ( :Parent
+                                                   :Woman
+                                                 ) ;
+                              rdf:type owl:Class
+                            ] .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/NarcisticPerson
+:NarcisticPerson rdf:type owl:Class ;
+                 owl:equivalentClass [ rdf:type owl:Restriction ;
+                                       owl:onProperty :Loves ;
+                                       owl:hasSelf "true"^^xsd:boolean
+                                     ] .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Orphan
+:Orphan rdf:type owl:Class ;
+        owl:equivalentClass [ rdf:type owl:Restriction ;
+                              owl:onProperty [ owl:inverseOf :hasChild
+                                             ] ;
+                              owl:allValuesFrom :Dead
+                            ] .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Parent
+:Parent rdf:type owl:Class ;
+        owl:equivalentClass [ rdf:type owl:Class ;
+                              owl:unionOf ( :Father
+                                            :Mother
+                                          )
+                            ] ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :hasChild ;
+                              owl:someValuesFrom :Person
+                            ] .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Person
+:Person rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Raden
+:Raden rdf:type owl:Class ;
+       rdfs:subClassOf :Jawa .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Suku
+:Suku rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Teuku
+:Teuku rdf:type owl:Class ;
+       rdfs:subClassOf :Aceh .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Woman
+:Woman rdf:type owl:Class ;
+       rdfs:subClassOf :Person .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Yogyakarta
+:Yogyakarta rdf:type owl:Class ;
+            rdfs:subClassOf :Kota .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3#jkkjkjk
+:jkkjkjk rdf:type owl:NamedIndividual .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Bill
+:Bill rdf:type owl:NamedIndividual ,
+               :BandaAceh ,
+               :Cut ,
+               :Man ,
+               [ rdf:type owl:Restriction ;
+                 owl:onProperty :hasChild ;
+                 owl:maxQualifiedCardinality "2"^^xsd:nonNegativeInteger ;
+                 owl:onClass :Parent
+               ] ;
+      :haswife :Flora ;
+      :hasAge 30 .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Flora
+:Flora rdf:type owl:NamedIndividual ,
+                :AnakAgung ,
+                :Bali ,
+                :Denpasar ,
+                :Woman ;
+       :hasHusband :Bill ;
+       :hasAge 28 .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Jack
+:Jack rdf:type owl:NamedIndividual ,
+               :Gusti ,
+               :Jawa ,
+               :Man ,
+               :Yogyakarta ,
+               [ rdf:type owl:Restriction ;
+                 owl:onProperty :hasChild ;
+                 owl:maxQualifiedCardinality "3"^^xsd:nonNegativeInteger ;
+                 owl:onClass :Parent
+               ] ;
+      :haswife :Natasha .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/James
+:James rdf:type owl:NamedIndividual ,
+                :AnakAgung ,
+                :Bali ,
+                :Denpasar ,
+                :Man ;
+       owl:sameAs :Jim ;
+       :haswife :Mary .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Jim
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Jim
+:Jim rdf:type owl:NamedIndividual ,
+              :AnakAgung ,
+              :Bali ,
+              :Denpasar ,
+              :Man .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/John
+:John rdf:type owl:NamedIndividual ,
+               :Aceh ,
+               :BandaAceh ,
+               :Cut ,
+               :Man ,
+               [ rdf:type owl:Restriction ;
+                 owl:onProperty :hasChild ;
+                 owl:maxQualifiedCardinality "4"^^xsd:nonNegativeInteger ;
+                 owl:onClass :Parent
+               ] .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Mary
+:Mary rdf:type owl:NamedIndividual ,
+               :Bugis ,
+               :Karaeng ,
+               :Makasar ,
+               :Woman ,
+               [ rdf:type owl:Restriction ;
+                 owl:onProperty :hasChild ;
+                 owl:cardinality "5"^^xsd:nonNegativeInteger
+               ] ;
+      :hasHusband :Jack .
+
+
+###  http://www.semanticweb.org/lenovo/ontologies/2025/8/untitled-ontology-3/Natasha
+:Natasha rdf:type owl:NamedIndividual ,
+                  :Bugis ,
+                  :Karaeng ,
+                  :Makasar ,
+                  :Woman ;
+         :hasHusband :Jack ;
+         :hasAge 25 .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi

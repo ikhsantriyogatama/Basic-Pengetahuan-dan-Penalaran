@@ -1,0 +1,691 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hasil Zakat - OWL Reasoner</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      background: #f5f5f5;
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+
+    .container {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      max-width: 900px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 40px;
+    }
+
+    h1 {
+      color: #333;
+      font-size: 24px;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    .source-badge {
+      display: inline-block;
+      padding: 0.35rem 0.65rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      border-radius: 0.375rem;
+      margin-bottom: 20px;
+    }
+
+    .source-fuseki {
+      background: #198754;
+      color: white;
+    }
+
+    .source-owl {
+      background: #0d6efd;
+      color: white;
+    }
+
+    .source-local {
+      background: #6c757d;
+      color: white;
+    }
+
+    .source-warning {
+      background: #ffc107;
+      color: #000;
+    }
+
+    .info-section {
+      background: #fafafa;
+      border-radius: 4px;
+      padding: 20px;
+      margin-bottom: 20px;
+      border: 1px solid #e0e0e0;
+    }
+
+    .section-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: #495057;
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-title i {
+      color: #6c757d;
+    }
+
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 0;
+      border-bottom: 1px solid #e8e8e8;
+    }
+
+    .info-row:last-child {
+      border-bottom: none;
+    }
+
+    .info-label {
+      color: #666;
+      font-size: 14px;
+    }
+
+    .info-value {
+      color: #333;
+      font-size: 14px;
+      font-weight: 500;
+      text-align: right;
+    }
+
+    .info-value.yes {
+      color: #198754;
+    }
+
+    .info-value.no {
+      color: #dc3545;
+    }
+
+    .status-section {
+      background: #fafafa;
+      border-radius: 4px;
+      padding: 20px;
+      margin: 20px 0;
+      border: 1px solid #e0e0e0;
+    }
+
+    .status-section h3 {
+      color: #666;
+      font-size: 14px;
+      margin-bottom: 12px;
+      font-weight: 500;
+    }
+
+    .status-text {
+      font-size: 18px;
+      font-weight: 600;
+      margin: 8px 0;
+    }
+
+    .status-yes {
+      color: #2e7d32;
+    }
+
+    .status-no {
+      color: #757575;
+    }
+
+    .status-note {
+      color: #999;
+      font-size: 13px;
+      margin-top: 5px;
+    }
+
+    .reasoning-note {
+      background: #e7f3ff;
+      border: 1px solid #b6d4fe;
+      color: #084298;
+      padding: 10px 15px;
+      border-radius: 4px;
+      font-size: 13px;
+      margin-top: 10px;
+    }
+
+    .reasoning-note i {
+      margin-right: 5px;
+    }
+
+    .reasoning-list {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0;
+    }
+
+    .reasoning-list li {
+      padding: 8px 0;
+      border-bottom: 1px dashed #b6d4fe;
+      font-size: 13px;
+    }
+
+    .reasoning-list li:last-child {
+      border-bottom: none;
+    }
+
+    .reasoning-list li i {
+      margin-right: 8px;
+    }
+
+    .zakat-amount {
+      background: #fafafa;
+      border-radius: 4px;
+      padding: 20px;
+      margin: 20px 0;
+      border: 1px solid #e0e0e0;
+    }
+
+    .zakat-amount .label {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 8px;
+    }
+
+    .zakat-amount .amount {
+      font-size: 28px;
+      font-weight: 600;
+      color: #333;
+    }
+
+    .zakat-amount .amount.wajib {
+      color: #198754;
+    }
+
+    .zakat-amount .calculation {
+      font-size: 12px;
+      color: #999;
+      margin-top: 8px;
+    }
+
+    .fitrah-alert {
+      background: #fff3cd;
+      border: 1px solid #ffecb5;
+      color: #664d03;
+      padding: 15px;
+      border-radius: 4px;
+      margin: 20px 0;
+    }
+
+    .fitrah-alert i {
+      margin-right: 8px;
+    }
+
+    /* LANDASAN SECTION */
+    .landasan-section {
+      background: #f8f9fa;
+      border-radius: 4px;
+      padding: 20px;
+      margin: 20px 0;
+      border: 1px solid #dee2e6;
+    }
+
+    .landasan-section h4 {
+      color: #495057;
+      font-size: 15px;
+      margin-bottom: 15px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .landasan-item {
+      background: white;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+      padding: 15px;
+      margin-bottom: 12px;
+    }
+
+    .landasan-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .landasan-type {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .landasan-type.alquran {
+      background: #198754;
+      color: white;
+    }
+
+    .landasan-type.hadist {
+      background: #ffc107;
+      color: #000;
+    }
+
+    .landasan-type.fikih {
+      background: #6c757d;
+      color: white;
+    }
+
+    .landasan-type.peraturan {
+      background: #0d6efd;
+      color: white;
+    }
+
+    .landasan-source {
+      font-weight: 600;
+      color: #333;
+      font-size: 14px;
+      margin-bottom: 5px;
+    }
+
+    .landasan-content {
+      font-size: 13px;
+      color: #555;
+      font-style: italic;
+      line-height: 1.5;
+      margin-bottom: 5px;
+    }
+
+    .landasan-note {
+      font-size: 12px;
+      color: #888;
+    }
+
+    .class-section {
+      background: #fafafa;
+      border-radius: 4px;
+      padding: 20px;
+      margin: 20px 0;
+      border: 1px solid #e0e0e0;
+    }
+
+    .class-section h4 {
+      color: #666;
+      font-size: 14px;
+      margin-bottom: 12px;
+      font-weight: 500;
+    }
+
+    .class-list {
+      list-style: none;
+    }
+
+    .class-list li {
+      background: white;
+      padding: 10px 15px;
+      margin: 8px 0;
+      border-radius: 4px;
+      border: 1px solid #e0e0e0;
+      color: #333;
+      font-size: 14px;
+    }
+
+    .class-list li.wajib-zakat {
+      background: #d1e7dd;
+      border-color: #badbcc;
+      color: #0f5132;
+      font-weight: 600;
+    }
+
+    .class-list li.empty {
+      color: #999;
+    }
+
+    .back-button {
+      display: inline-block;
+      background: #666;
+      color: white;
+      text-align: center;
+      padding: 12px 24px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      margin-top: 20px;
+      transition: background 0.2s ease;
+    }
+
+    .back-button:hover {
+      background: #555;
+      color: white;
+    }
+
+    .tech-info {
+      background: #f8f9fa;
+      border: 1px solid #dee2e6;
+      border-radius: 4px;
+      padding: 15px;
+      margin-top: 20px;
+      font-size: 12px;
+      color: #6c757d;
+    }
+
+    .tech-info h5 {
+      font-size: 13px;
+      margin-bottom: 10px;
+      color: #495057;
+    }
+
+    .tech-info ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    .tech-info li {
+      margin-bottom: 5px;
+    }
+
+    .two-columns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    @media (max-width: 700px) {
+      .two-columns {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 20px 15px;
+      }
+
+      .container {
+        padding: 25px;
+      }
+
+      h1 {
+        font-size: 20px;
+      }
+
+      .info-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+      }
+
+      .info-value {
+        text-align: left;
+      }
+
+      .zakat-amount .amount {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1><i class="bi bi-cpu"></i> Hasil Perhitungan Zakat</h1>
+
+    <!-- Data Source Badge -->
+    {% if 'business_rule' in result.data_source %}
+    <span class="source-badge source-warning">
+      <i class="bi bi-exclamation-triangle"></i> Business Logic Check
+    </span>
+    {% elif result.data_source == 'fuseki_sparql' %}
+    <span class="source-badge source-fuseki">
+      <i class="bi bi-database"></i> Data dari SPARQL Query (Fuseki)
+    </span>
+    {% elif 'pellet' in result.data_source or 'owl' in result.data_source %}
+    <span class="source-badge source-owl">
+      <i class="bi bi-diagram-3"></i> Data dari OWL Reasoner
+    </span>
+    {% else %}
+    <span class="source-badge source-local">
+      <i class="bi bi-pc"></i> Data Lokal
+    </span>
+    {% endif %}
+
+    <div class="two-columns">
+      <!-- DATA DIRI MUZAKI -->
+      <div class="info-section">
+        <div class="section-title">
+          <i class="bi bi-person-fill"></i> Data Diri Muzaki
+        </div>
+        <div class="info-row">
+          <span class="info-label">Nama:</span>
+          <span class="info-value">{{ result.nama }}</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Status Muslim:</span>
+          <span class="info-value {{ 'yes' if result.status_muslim else 'no' }}">
+            {{ 'Ya' if result.status_muslim else 'Tidak' }}
+          </span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Status Pernikahan:</span>
+          <span class="info-value">{{ result.status_pernikahan }}</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Jumlah Tanggungan:</span>
+          <span class="info-value">{{ result.jumlah_tanggungan }} orang</span>
+        </div>
+      </div>
+
+      <!-- DATA HARTA -->
+      <div class="info-section">
+        <div class="section-title">
+          <i class="bi bi-cash-stack"></i> Data Harta
+        </div>
+        <div class="info-row">
+          <span class="info-label">Penghasilan/bulan:</span>
+          <span class="info-value">Rp {{ "{:,.2f}".format(result.penghasilan) }}</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Penghasilan/tahun:</span>
+          <span class="info-value">Rp {{ "{:,.2f}".format(result.pendapatan_per_tahun) }}</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Total Tabungan:</span>
+          <span class="info-value">Rp {{ "{:,.2f}".format(result.tabungan) }}</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Sudah Haul:</span>
+          <span class="info-value {{ 'yes' if result.sudah_haul else 'no' }}">
+            {{ 'Ya (' ~ result.haul_tahun ~ ' tahun)' if result.sudah_haul else 'Belum' }}
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ZAKAT FITRAH ALERT -->
+    {% if result.menjelang_idul_fitri %}
+    <div class="fitrah-alert">
+      <i class="bi bi-calendar-event"></i>
+      <strong>Zakat Fitrah (SWRL Rule Result):</strong>
+      <br><br>
+      <div style="background: white; padding: 15px; border-radius: 6px; margin-top: 10px;">
+        <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+          <span>Total Jiwa:</span>
+          <strong>{{ result.total_jiwa_fitrah }} orang</strong>
+        </div>
+        <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+          <span>Tarif per Jiwa:</span>
+          <span>Rp 35,000.00</span>
+        </div>
+        <hr style="border-color: #ccc; margin: 10px 0;">
+        <div style="display: flex; justify-content: space-between; font-size: 18px;">
+          <span><strong>Total Zakat Fitrah:</strong></span>
+          <strong style="color: #198754;">Rp {{ "{:,.2f}".format(result.jumlah_zakat_fitrah) }}</strong>
+        </div>
+      </div>
+      <small style="display: block; margin-top: 10px;">
+        <i class="bi bi-info-circle"></i> Dihitung oleh SWRL Rule: Muzaki(?m) ∧ jumlahTanggungan(?m, ?t) ∧
+        menjelangIdulFitri(?m, true) → jumlahZakatFitrah = (1 + ?t) × 35000
+      </small>
+    </div>
+    {% endif %}
+
+    <!-- STATUS WAJIB ZAKAT -->
+    <div class="status-section">
+      <h3><i class="bi bi-patch-check"></i> Status Wajib Zakat (Hasil Inference):</h3>
+      {% if result.is_wajib_zakat %}
+      <p class="status-text status-yes"><i class="bi bi-check-circle-fill"></i> YA - WAJIB ZAKAT</p>
+      {% else %}
+      <p class="status-text status-no"><i class="bi bi-x-circle"></i> TIDAK WAJIB ZAKAT</p>
+      {% endif %}
+
+      {% if result.reasoning_notes %}
+      <div class="reasoning-note">
+        <i class="bi bi-info-circle"></i> <strong>Reasoning Steps:</strong>
+        <ul class="reasoning-list">
+          {% for note in result.reasoning_notes %}
+          <li><i class="bi bi-arrow-right"></i> {{ note }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endif %}
+    </div>
+
+    <!-- JUMLAH ZAKAT -->
+    <div class="zakat-amount">
+      <div class="label"><i class="bi bi-calculator"></i> Jumlah Zakat yang Harus Dibayar:</div>
+      <div class="amount {{ 'wajib' if (result.is_wajib_zakat or result.jumlah_zakat_fitrah > 0) else '' }}">
+        Rp {{ "{:,.2f}".format(result.jumlah_zakat + result.jumlah_zakat_fitrah) }}
+      </div>
+      {% if result.is_wajib_zakat %}
+      <div class="calculation">
+        <em>Zakat Maal: Rp {{ "{:,.2f}".format(result.jumlah_zakat) }}</em>
+      </div>
+      {% endif %}
+      {% if result.jumlah_zakat_fitrah > 0 %}
+      <div class="calculation">
+        <em>Zakat Fitrah: Rp {{ "{:,.2f}".format(result.jumlah_zakat_fitrah) }}</em>
+      </div>
+      {% endif %}
+    </div>
+
+    <!-- LANDASAN HUKUM -->
+    {% if result.landasan_used %}
+    <div class="landasan-section">
+      <h4><i class="bi bi-book"></i> Landasan Hukum (dari Ontologi)</h4>
+      {% for landasan in result.landasan_used %}
+      <div class="landasan-item">
+        <span class="landasan-type {{ landasan.type|lower|replace('-', '')|replace(' ', '') }}">
+          {{ landasan.type }}
+        </span>
+        <div class="landasan-source">{{ landasan.source }}</div>
+        {% if landasan.content %}
+        <div class="landasan-content">"{{ landasan.content }}"</div>
+        {% endif %}
+        {% if landasan.note %}
+        <div class="landasan-note"><i class="bi bi-info-circle"></i> {{ landasan.note }}</div>
+        {% endif %}
+      </div>
+      {% endfor %}
+    </div>
+    {% endif %}
+
+    <!-- CLASS MEMBERSHIP -->
+    {% if result.class_names %}
+    <div class="class-section">
+      <h4><i class="bi bi-diagram-2"></i> Class Membership (Hasil OWL Reasoning):</h4>
+      <ul class="class-list">
+        {% for c in result.class_names %}
+        {% if c == 'MuzakiWajibZakat' %}
+        <li class="wajib-zakat"><i class="bi bi-star-fill"></i> {{ c }}</li>
+        {% else %}
+        <li>{{ c }}</li>
+        {% endif %}
+        {% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+
+    <!-- Fuseki Verification Section -->
+    {% if result.fuseki_verification %}
+    <div class="class-section">
+      <h4><i class="bi bi-database-check"></i> Verifikasi Data di Fuseki:</h4>
+      {% if result.fuseki_verification.found %}
+      <div style="background: #d1e7dd; padding: 10px; border-radius: 4px; margin-bottom: 10px;">
+        <i class="bi bi-check-circle-fill" style="color: #0f5132;"></i>
+        <strong style="color: #0f5132;">Data ditemukan di Fuseki!</strong>
+      </div>
+      <ul class="class-list">
+        <li><strong>URI:</strong> {{ result.fuseki_verification.muzaki_uri }}</li>
+        <li><strong>Nama:</strong> {{ result.fuseki_verification.nama }}</li>
+        <li><strong>Harta:</strong> Rp {{ "{:,.2f}".format(result.fuseki_verification.harta|float) }}</li>
+      </ul>
+      {% else %}
+      <div style="background: #f8d7da; padding: 10px; border-radius: 4px; margin-bottom: 10px;">
+        <i class="bi bi-x-circle-fill" style="color: #842029;"></i>
+        <strong style="color: #842029;">Data tidak ditemukan di Fuseki</strong>
+        {% if result.fuseki_verification.error %}
+        <br><small>Error: {{ result.fuseki_verification.error }}</small>
+        {% endif %}
+      </div>
+      {% endif %}
+
+      {% if result.fuseki_verification.query %}
+      <details style="margin-top: 10px;">
+        <summary style="cursor: pointer; font-size: 13px; color: #666;">
+          <i class="bi bi-code-slash"></i> Lihat SPARQL Query
+        </summary>
+        <pre
+          style="background: #f8f9fa; padding: 10px; border-radius: 4px; font-size: 12px; overflow-x: auto; margin-top: 10px;">{{ result.fuseki_verification.query }}</pre>
+      </details>
+      {% endif %}
+    </div>
+    {% endif %}
+
+    <!-- Institution Recommendation -->
+    {% if result.lembaga_zakat %}
+    <div class="landasan-section" style="background: #e0f2fe; border-color: #bae6fd;">
+      <h4 style="color: #0369a1;"><i class="bi bi-building"></i> Rekomendasi Lembaga Penyalur (Ontologi)</h4>
+      <p style="font-size: 13px; margin-bottom: 10px; color: #555;">Berdasarkan ontologi, zakat dapat disalurkan melalui
+        lembaga:</p>
+      <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+        {% for lem in result.lembaga_zakat %}
+        <div
+          style="background: white; padding: 10px 15px; border-radius: 6px; border: 1px solid #bae6fd; flex: 1; min-width: 150px;">
+          <div style="font-weight: bold; color: #0284c7; margin-bottom: 5px;">{{ lem.name }}</div>
+          <div style="font-size: 12px; color: #64748b;">{{ lem.comment | default("Lembaga Zakat Resmi") }}</div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+    {% endif %}
+
+    <div class="tech-info">
+      <h5><i class="bi bi-gear"></i> Informasi Teknis</h5>
+      <ul>
+        <li><strong>Ontology:</strong> SROIQ(D).owl</li>
+        <li><strong>Reasoner:</strong> {{ result.reasoner }}</li>
+        <li><strong>Inference Method:</strong> EquivalentClass + SWRL Rules + Business Logic</li>
+        <li><strong>Sumber Data:</strong> {{ result.data_source }}</li>
+      </ul>
+    </div>
+
+    <a href="{{ url_for('index') }}" class="back-button">
+      <i class="bi bi-arrow-left"></i> Kembali ke form
+    </a>
+  </div>
+</body>
+
+</html>

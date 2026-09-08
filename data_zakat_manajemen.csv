@@ -1,0 +1,501 @@
+id,tipe_entitas,nama,alamat,jenis_harta,asnaf,unit_kerja,jumlah_zakat,nisab,tanggal_transaksi,program_terkait,status,id_amil_penerima,id_mustahik_penerima
+MUZA_001,Muzaki,Ruqayyah Rahmat,"Jl. Ahmad Yani No.123, Surabaya",Perdagangan,,,19641319.25,76500000,3/7/2023,,Terbayar,AMIL_212,
+MUZA_002,Muzaki,Asma Hidayat,"Jl. Merdeka No.16, Bandung",Perak,,,36148886.88,76500000,5/14/2024,,Terbayar,AMIL_222,
+MUZA_003,Muzaki,Maryam Nur,"Jl. Merdeka No.104, Makassar",Emas,,,45091247.43,76500000,10/2/2023,,Belum Bayar,AMIL_214,
+MUZA_004,Muzaki,Ahmad Rizki,"Jl. Ahmad Yani No.113, Semarang",Pendapatan,,,44656149.25,76500000,10/18/2023,,Terbayar,AMIL_221,
+MUZA_005,Muzaki,Abdullah Iman,"Jl. Sudirman No.95, Surabaya",Pertanian,,,33077846.94,76500000,10/6/2023,,Terbayar,AMIL_210,
+MUZA_006,Muzaki,Zainab Amin,"Jl. Gatot Subroto No.24, Semarang",Perdagangan,,,39821733.26,76500000,6/7/2023,,Belum Bayar,AMIL_250,
+MUZA_007,Muzaki,Zainab Rizki,"Jl. Sudirman No.130, Medan",Perdagangan,,,8999290.75,76500000,7/10/2023,,Belum Bayar,AMIL_212,
+MUZA_008,Muzaki,Fatimah Rizki,"Jl. Ahmad Yani No.130, Semarang",Emas,,,47116351.6,76500000,1/27/2024,,Belum Bayar,AMIL_238,
+MUZA_009,Muzaki,Abdullah Hidayat,"Jl. Gatot Subroto No.12, Bandung",Perusahaan,,,13383389.78,76500000,12/19/2023,,Belum Bayar,AMIL_249,
+MUZA_010,Muzaki,Hasan Sholeh,"Jl. Sudirman No.175, Makassar",Perusahaan,,,16285695.65,76500000,2/8/2023,,Terbayar,AMIL_210,
+MUZA_011,Muzaki,Ahmad Barokah,"Jl. Merdeka No.90, Medan",Pendapatan,,,26027103.84,76500000,2/8/2023,,Belum Bayar,AMIL_241,
+MUZA_012,Muzaki,Umar Iman,"Jl. Gatot Subroto No.63, Medan",Peternakan,,,18008838.8,76500000,9/2/2023,,Belum Bayar,AMIL_233,
+MUZA_013,Muzaki,Husain Barokah,"Jl. Merdeka No.51, Bandung",Peternakan,,,716399.02,76500000,2/26/2024,,Belum Bayar,AMIL_245,
+MUZA_014,Muzaki,Ruqayyah Rahmat,"Jl. Merdeka No.145, Semarang",Perak,,,24690745.6,76500000,12/26/2023,,Belum Bayar,AMIL_217,
+MUZA_015,Muzaki,Maryam Hidayat,"Jl. Gatot Subroto No.17, Yogyakarta",Perdagangan,,,43034746.73,76500000,4/8/2023,,Terbayar,AMIL_212,
+MUZA_016,Muzaki,Hasan Amin,"Jl. Merdeka No.155, Jakarta",Pertanian,,,48185219.76,76500000,5/7/2024,,Belum Bayar,AMIL_222,
+MUZA_017,Muzaki,Abdullah Iman,"Jl. Gatot Subroto No.40, Jakarta",Perusahaan,,,23204078.19,76500000,9/19/2023,,Belum Bayar,AMIL_222,
+MUZA_018,Muzaki,Fatimah Sholeh,"Jl. Ahmad Yani No.79, Palembang",Peternakan,,,49055993.85,76500000,8/16/2023,,Terbayar,AMIL_207,
+MUZA_019,Muzaki,Bilal Nur,"Jl. Ahmad Yani No.50, Palembang",Perdagangan,,,13761055.2,76500000,2/18/2023,,Terbayar,AMIL_244,
+MUZA_020,Muzaki,Khadijah Amin,"Jl. Sudirman No.30, Yogyakarta",Perusahaan,,,27092875.09,76500000,12/25/2023,,Terbayar,AMIL_228,
+MUZA_021,Muzaki,Asma Hidayat,"Jl. Sudirman No.31, Medan",Perdagangan,,,29278743.53,76500000,9/26/2023,,Belum Bayar,AMIL_241,
+MUZA_022,Muzaki,Bilal Barokah,"Jl. Ahmad Yani No.17, Makassar",Peternakan,,,34084760.13,76500000,11/3/2023,,Terbayar,AMIL_231,
+MUZA_023,Muzaki,Ruqayyah Rizki,"Jl. Gatot Subroto No.99, Makassar",Emas,,,6905334.57,76500000,3/30/2023,,Terbayar,AMIL_216,
+MUZA_024,Muzaki,Ali Nur,"Jl. Ahmad Yani No.50, Palembang",Pendapatan,,,29516771.18,76500000,5/23/2023,,Belum Bayar,AMIL_201,
+MUZA_025,Muzaki,Ahmad Rizki,"Jl. Gatot Subroto No.118, Surabaya",Saham,,,25448485.64,76500000,12/9/2023,,Terbayar,AMIL_241,
+MUZA_026,Muzaki,Muhammad Hidayat,"Jl. Gatot Subroto No.144, Yogyakarta",Saham,,,19093653.18,76500000,11/11/2023,,Belum Bayar,AMIL_236,
+MUZA_027,Muzaki,Umar Rahmat,"Jl. Ahmad Yani No.49, Yogyakarta",Perak,,,45072750.89,76500000,12/1/2023,,Terbayar,AMIL_218,
+MUZA_028,Muzaki,Zainab Hidayat,"Jl. Ahmad Yani No.39, Medan",Pendapatan,,,796100.92,76500000,7/28/2023,,Terbayar,AMIL_221,
+MUZA_029,Muzaki,Khadijah Iman,"Jl. Gatot Subroto No.30, Surabaya",Perdagangan,,,31198652.39,76500000,9/21/2023,,Belum Bayar,AMIL_250,
+MUZA_030,Muzaki,Ahmad Barokah,"Jl. Merdeka No.58, Bandung",Saham,,,39618076.57,76500000,4/25/2024,,Terbayar,AMIL_244,
+MUZA_031,Muzaki,Abdullah Amin,"Jl. Merdeka No.114, Surabaya",Pendapatan,,,49382969.67,76500000,5/1/2023,,Belum Bayar,AMIL_236,
+MUZA_032,Muzaki,Bilal Rizki,"Jl. Merdeka No.149, Medan",Saham,,,44366957.87,76500000,1/30/2023,,Terbayar,AMIL_241,
+MUZA_033,Muzaki,Abdullah Rahmat,"Jl. Gatot Subroto No.167, Bandung",Pertanian,,,37187454.71,76500000,1/19/2023,,Terbayar,AMIL_220,
+MUZA_034,Muzaki,Umar Taqwa,"Jl. Gatot Subroto No.56, Jakarta",Peternakan,,,37017774.19,76500000,8/20/2023,,Terbayar,AMIL_205,
+MUZA_035,Muzaki,Bilal Iman,"Jl. Merdeka No.81, Yogyakarta",Perusahaan,,,3609480.88,76500000,4/11/2024,,Terbayar,AMIL_241,
+MUZA_036,Muzaki,Umar Iman,"Jl. Merdeka No.148, Makassar",Perdagangan,,,10888785.51,76500000,7/16/2023,,Terbayar,AMIL_228,
+MUZA_037,Muzaki,Hasan Iman,"Jl. Merdeka No.144, Jakarta",Pertanian,,,27515824,76500000,1/8/2024,,Belum Bayar,AMIL_216,
+MUZA_038,Muzaki,Zainab Sholeh,"Jl. Merdeka No.85, Bandung",Perusahaan,,,3086077.39,76500000,3/2/2023,,Belum Bayar,AMIL_235,
+MUZA_039,Muzaki,Muhammad Nur,"Jl. Ahmad Yani No.132, Palembang",Peternakan,,,7076170.64,76500000,1/3/2024,,Terbayar,AMIL_207,
+MUZA_040,Muzaki,Khadijah Hidayat,"Jl. Gatot Subroto No.93, Bandung",Saham,,,42456253.55,76500000,5/26/2023,,Belum Bayar,AMIL_228,
+MUZA_041,Muzaki,Ali Taqwa,"Jl. Gatot Subroto No.162, Medan",Pendapatan,,,30050744.73,76500000,1/28/2024,,Belum Bayar,AMIL_243,
+MUZA_042,Muzaki,Ruqayyah Nur,"Jl. Merdeka No.18, Yogyakarta",Emas,,,38830360.14,76500000,4/21/2024,,Belum Bayar,AMIL_236,
+MUZA_043,Muzaki,Maryam Sholeh,"Jl. Merdeka No.142, Surabaya",Emas,,,11328397.78,76500000,5/5/2023,,Terbayar,AMIL_240,
+MUZA_044,Muzaki,Bilal Nur,"Jl. Merdeka No.117, Medan",Pertanian,,,32245155.6,76500000,4/18/2023,,Belum Bayar,AMIL_230,
+MUZA_045,Muzaki,Ali Amin,"Jl. Sudirman No.53, Semarang",Peternakan,,,32252043.24,76500000,5/29/2023,,Belum Bayar,AMIL_247,
+MUZA_046,Muzaki,Zainab Barokah,"Jl. Merdeka No.153, Palembang",Perusahaan,,,31579212.27,76500000,4/11/2024,,Terbayar,AMIL_238,
+MUZA_047,Muzaki,Zainab Rahmat,"Jl. Gatot Subroto No.57, Jakarta",Pertanian,,,49366952.79,76500000,11/6/2023,,Belum Bayar,AMIL_233,
+MUZA_048,Muzaki,Aisyah Rahmat,"Jl. Sudirman No.30, Yogyakarta",Perdagangan,,,49926298.29,76500000,2/25/2023,,Terbayar,AMIL_222,
+MUZA_049,Muzaki,Bilal Rahmat,"Jl. Merdeka No.141, Medan",Pertanian,,,32549113.76,76500000,11/30/2023,,Belum Bayar,AMIL_220,
+MUZA_050,Muzaki,Asma Taqwa,"Jl. Merdeka No.122, Semarang",Pertanian,,,19820746.1,76500000,10/7/2023,,Terbayar,AMIL_222,
+MUZA_051,Muzaki,Ali Sholeh,"Jl. Sudirman No.5, Surabaya",Emas,,,23328578.24,76500000,5/6/2023,,Terbayar,AMIL_217,
+MUZA_052,Muzaki,Bilal Barokah,"Jl. Gatot Subroto No.175, Makassar",Peternakan,,,41324535.4,76500000,1/13/2023,,Belum Bayar,AMIL_202,
+MUZA_053,Muzaki,Ruqayyah Rizki,"Jl. Merdeka No.99, Medan",Perusahaan,,,24631936.6,76500000,5/24/2023,,Terbayar,AMIL_240,
+MUZA_054,Muzaki,Umar Iman,"Jl. Sudirman No.32, Semarang",Perdagangan,,,23073035.62,76500000,4/5/2023,,Terbayar,AMIL_224,
+MUZA_055,Muzaki,Bilal Hidayat,"Jl. Sudirman No.169, Palembang",Pertanian,,,11189492.21,76500000,4/6/2024,,Belum Bayar,AMIL_227,
+MUZA_056,Muzaki,Asma Sholeh,"Jl. Ahmad Yani No.15, Jakarta",Pertanian,,,22133023.09,76500000,5/10/2024,,Terbayar,AMIL_201,
+MUZA_057,Muzaki,Khadijah Iman,"Jl. Merdeka No.147, Palembang",Pertanian,,,48488361.32,76500000,6/2/2023,,Belum Bayar,AMIL_241,
+MUZA_058,Muzaki,Hasan Barokah,"Jl. Ahmad Yani No.163, Palembang",Peternakan,,,18021655.48,76500000,2/6/2024,,Terbayar,AMIL_249,
+MUZA_059,Muzaki,Muhammad Iman,"Jl. Merdeka No.144, Surabaya",Perak,,,12767748.36,76500000,2/4/2023,,Terbayar,AMIL_225,
+MUZA_060,Muzaki,Fatimah Rahmat,"Jl. Ahmad Yani No.71, Bandung",Perusahaan,,,45654422.81,76500000,9/7/2023,,Belum Bayar,AMIL_204,
+MUZA_061,Muzaki,Aisyah Barokah,"Jl. Sudirman No.159, Yogyakarta",Perdagangan,,,33864590.81,76500000,6/17/2023,,Terbayar,AMIL_201,
+MUZA_062,Muzaki,Maryam Taqwa,"Jl. Ahmad Yani No.142, Yogyakarta",Perdagangan,,,13317295.89,76500000,4/10/2023,,Terbayar,AMIL_210,
+MUZA_063,Muzaki,Khadijah Barokah,"Jl. Gatot Subroto No.111, Yogyakarta",Peternakan,,,10779693.01,76500000,12/23/2023,,Belum Bayar,AMIL_236,
+MUZA_064,Muzaki,Zainab Barokah,"Jl. Ahmad Yani No.188, Yogyakarta",Pendapatan,,,32726787.86,76500000,2/26/2023,,Belum Bayar,AMIL_214,
+MUZA_065,Muzaki,Ahmad Barokah,"Jl. Sudirman No.91, Palembang",Pendapatan,,,38575484.32,76500000,3/21/2023,,Terbayar,AMIL_237,
+MUZA_066,Muzaki,Fatimah Taqwa,"Jl. Ahmad Yani No.52, Bandung",Pendapatan,,,27462822.98,76500000,1/17/2024,,Belum Bayar,AMIL_239,
+MUZA_067,Muzaki,Khadijah Rahmat,"Jl. Merdeka No.104, Palembang",Pertanian,,,24484633.82,76500000,3/5/2024,,Belum Bayar,AMIL_236,
+MUZA_068,Muzaki,Husain Nur,"Jl. Gatot Subroto No.143, Medan",Pendapatan,,,47260419.86,76500000,11/9/2023,,Terbayar,AMIL_235,
+MUZA_069,Muzaki,Husain Nur,"Jl. Sudirman No.131, Palembang",Pendapatan,,,8942776.04,76500000,9/26/2023,,Terbayar,AMIL_230,
+MUZA_070,Muzaki,Zainab Iman,"Jl. Ahmad Yani No.181, Palembang",Perak,,,45061983.61,76500000,2/27/2023,,Terbayar,AMIL_220,
+MUZA_071,Muzaki,Abdullah Sholeh,"Jl. Ahmad Yani No.166, Palembang",Emas,,,29637181.92,76500000,1/17/2023,,Terbayar,AMIL_205,
+MUZA_072,Muzaki,Ali Amin,"Jl. Sudirman No.20, Surabaya",Saham,,,40978857.78,76500000,4/15/2023,,Belum Bayar,AMIL_246,
+MUZA_073,Muzaki,Maryam Hidayat,"Jl. Merdeka No.36, Semarang",Peternakan,,,39082280.32,76500000,2/3/2023,,Terbayar,AMIL_219,
+MUZA_074,Muzaki,Hasan Barokah,"Jl. Gatot Subroto No.44, Surabaya",Perdagangan,,,27823362.77,76500000,5/26/2023,,Belum Bayar,AMIL_209,
+MUZA_075,Muzaki,Khadijah Barokah,"Jl. Gatot Subroto No.57, Palembang",Saham,,,20174776.33,76500000,10/20/2023,,Terbayar,AMIL_243,
+MUZA_076,Muzaki,Khadijah Taqwa,"Jl. Gatot Subroto No.200, Palembang",Perdagangan,,,35823946.4,76500000,5/12/2024,,Belum Bayar,AMIL_246,
+MUZA_077,Muzaki,Umar Rizki,"Jl. Merdeka No.68, Yogyakarta",Perdagangan,,,17163384.58,76500000,5/1/2024,,Terbayar,AMIL_212,
+MUZA_078,Muzaki,Umar Rizki,"Jl. Merdeka No.120, Bandung",Perusahaan,,,34198722.95,76500000,4/19/2023,,Terbayar,AMIL_213,
+MUZA_079,Muzaki,Asma Rizki,"Jl. Gatot Subroto No.85, Semarang",Pertanian,,,9284876.47,76500000,2/21/2023,,Terbayar,AMIL_222,
+MUZA_080,Muzaki,Ali Hidayat,"Jl. Sudirman No.137, Medan",Perak,,,30021365.4,76500000,5/8/2023,,Terbayar,AMIL_208,
+MUZA_081,Muzaki,Ruqayyah Nur,"Jl. Ahmad Yani No.86, Palembang",Saham,,,25464993.75,76500000,1/20/2024,,Belum Bayar,AMIL_217,
+MUZA_082,Muzaki,Asma Barokah,"Jl. Merdeka No.141, Yogyakarta",Pendapatan,,,36820483.2,76500000,3/26/2024,,Terbayar,AMIL_212,
+MUZA_083,Muzaki,Zainab Nur,"Jl. Gatot Subroto No.7, Bandung",Perusahaan,,,32992218.64,76500000,6/30/2023,,Belum Bayar,AMIL_214,
+MUZA_084,Muzaki,Husain Barokah,"Jl. Ahmad Yani No.188, Surabaya",Emas,,,47156750.32,76500000,10/22/2023,,Terbayar,AMIL_235,
+MUZA_085,Muzaki,Ruqayyah Hidayat,"Jl. Gatot Subroto No.165, Semarang",Perusahaan,,,48416686.93,76500000,5/9/2024,,Belum Bayar,AMIL_217,
+MUZA_086,Muzaki,Asma Rahmat,"Jl. Sudirman No.5, Medan",Pertanian,,,8263335.32,76500000,9/24/2023,,Terbayar,AMIL_249,
+MUZA_087,Muzaki,Khadijah Rahmat,"Jl. Merdeka No.90, Medan",Pertanian,,,48416701.41,76500000,2/15/2024,,Terbayar,AMIL_206,
+MUZA_088,Muzaki,Asma Rahmat,"Jl. Gatot Subroto No.195, Palembang",Saham,,,25554827.98,76500000,6/15/2023,,Belum Bayar,AMIL_242,
+MUZA_089,Muzaki,Khadijah Hidayat,"Jl. Sudirman No.77, Semarang",Perdagangan,,,11426093.24,76500000,7/11/2023,,Terbayar,AMIL_204,
+MUZA_090,Muzaki,Abdullah Rahmat,"Jl. Gatot Subroto No.51, Yogyakarta",Perusahaan,,,10540637.43,76500000,1/27/2024,,Terbayar,AMIL_218,
+MUZA_091,Muzaki,Zainab Hidayat,"Jl. Merdeka No.61, Surabaya",Perak,,,6822124.33,76500000,3/8/2023,,Belum Bayar,AMIL_215,
+MUZA_092,Muzaki,Ahmad Taqwa,"Jl. Sudirman No.161, Medan",Pendapatan,,,4257638.36,76500000,4/26/2024,,Terbayar,AMIL_234,
+MUZA_093,Muzaki,Ahmad Amin,"Jl. Gatot Subroto No.50, Surabaya",Pertanian,,,23635741.92,76500000,3/7/2024,,Belum Bayar,AMIL_231,
+MUZA_094,Muzaki,Umar Rahmat,"Jl. Merdeka No.151, Surabaya",Perak,,,34363172.19,76500000,3/26/2023,,Belum Bayar,AMIL_228,
+MUZA_095,Muzaki,Ruqayyah Rahmat,"Jl. Ahmad Yani No.181, Jakarta",Perusahaan,,,33688360.98,76500000,12/24/2023,,Belum Bayar,AMIL_219,
+MUZA_096,Muzaki,Zainab Nur,"Jl. Sudirman No.14, Yogyakarta",Perusahaan,,,16352414.72,76500000,11/19/2023,,Terbayar,AMIL_249,
+MUZA_097,Muzaki,Ruqayyah Rahmat,"Jl. Sudirman No.192, Surabaya",Peternakan,,,48031145.65,76500000,4/12/2024,,Terbayar,AMIL_243,
+MUZA_098,Muzaki,Husain Amin,"Jl. Ahmad Yani No.90, Semarang",Peternakan,,,30656395.45,76500000,8/11/2023,,Belum Bayar,AMIL_212,
+MUZA_099,Muzaki,Muhammad Rizki,"Jl. Sudirman No.2, Surabaya",Perdagangan,,,34686932.15,76500000,11/3/2023,,Terbayar,AMIL_217,
+MUZA_100,Muzaki,Ruqayyah Hidayat,"Jl. Ahmad Yani No.81, Makassar",Perak,,,29972662.4,76500000,3/11/2024,,Terbayar,AMIL_231,
+MUZA_101,Muzaki,Umar Nur,"Jl. Sudirman No.59, Palembang",Pertanian,,,9819960.89,76500000,8/3/2023,,Terbayar,AMIL_227,
+MUZA_102,Muzaki,Maryam Sholeh,"Jl. Merdeka No.1, Palembang",Perdagangan,,,1413951.24,76500000,3/30/2024,,Belum Bayar,AMIL_203,
+MUZA_103,Muzaki,Hasan Sholeh,"Jl. Gatot Subroto No.73, Palembang",Pertanian,,,20138809.79,76500000,10/17/2023,,Belum Bayar,AMIL_204,
+MUZA_104,Muzaki,Aisyah Taqwa,"Jl. Sudirman No.106, Yogyakarta",Perusahaan,,,7436567.97,76500000,3/13/2024,,Belum Bayar,AMIL_225,
+MUZA_105,Muzaki,Hasan Sholeh,"Jl. Merdeka No.12, Medan",Peternakan,,,3145283.69,76500000,8/25/2023,,Terbayar,AMIL_217,
+MUZA_106,Muzaki,Muhammad Amin,"Jl. Sudirman No.14, Palembang",Perusahaan,,,4282602.43,76500000,7/29/2023,,Terbayar,AMIL_221,
+MUZA_107,Muzaki,Zainab Iman,"Jl. Merdeka No.188, Palembang",Perak,,,37158939.01,76500000,7/9/2023,,Terbayar,AMIL_223,
+MUZA_108,Muzaki,Bilal Nur,"Jl. Gatot Subroto No.189, Medan",Perak,,,16050543.14,76500000,1/26/2024,,Terbayar,AMIL_211,
+MUZA_109,Muzaki,Khadijah Rahmat,"Jl. Gatot Subroto No.168, Semarang",Perak,,,21827996.09,76500000,1/23/2024,,Belum Bayar,AMIL_230,
+MUZA_110,Muzaki,Bilal Iman,"Jl. Gatot Subroto No.73, Yogyakarta",Perdagangan,,,33876974.24,76500000,2/11/2024,,Belum Bayar,AMIL_245,
+MUZA_111,Muzaki,Hasan Rahmat,"Jl. Ahmad Yani No.97, Jakarta",Pendapatan,,,31286827.57,76500000,11/4/2023,,Terbayar,AMIL_219,
+MUZA_112,Muzaki,Umar Amin,"Jl. Merdeka No.29, Medan",Saham,,,5145911.05,76500000,3/23/2023,,Belum Bayar,AMIL_202,
+MUZA_113,Muzaki,Khadijah Taqwa,"Jl. Gatot Subroto No.148, Medan",Emas,,,2173456.65,76500000,7/20/2023,,Belum Bayar,AMIL_238,
+MUZA_114,Muzaki,Muhammad Taqwa,"Jl. Sudirman No.118, Jakarta",Pendapatan,,,23995161.14,76500000,11/5/2023,,Terbayar,AMIL_220,
+MUZA_115,Muzaki,Ali Rizki,"Jl. Gatot Subroto No.90, Jakarta",Perusahaan,,,45961817.41,76500000,9/26/2023,,Belum Bayar,AMIL_240,
+MUZA_116,Muzaki,Ali Barokah,"Jl. Merdeka No.153, Palembang",Emas,,,38499253.3,76500000,6/4/2023,,Belum Bayar,AMIL_239,
+MUZA_117,Muzaki,Khadijah Barokah,"Jl. Ahmad Yani No.67, Surabaya",Perusahaan,,,45862809.35,76500000,10/8/2023,,Belum Bayar,AMIL_227,
+MUZA_118,Muzaki,Aisyah Amin,"Jl. Gatot Subroto No.2, Medan",Perak,,,2840605.42,76500000,2/22/2023,,Belum Bayar,AMIL_237,
+MUZA_119,Muzaki,Khadijah Rizki,"Jl. Gatot Subroto No.123, Semarang",Perdagangan,,,23798397.11,76500000,1/28/2023,,Terbayar,AMIL_242,
+MUZA_120,Muzaki,Ruqayyah Rahmat,"Jl. Merdeka No.182, Yogyakarta",Perusahaan,,,9663760.02,76500000,2/15/2024,,Belum Bayar,AMIL_230,
+MUZA_121,Muzaki,Maryam Amin,"Jl. Gatot Subroto No.15, Bandung",Pendapatan,,,9132441.96,76500000,3/18/2023,,Terbayar,AMIL_222,
+MUZA_122,Muzaki,Hasan Nur,"Jl. Gatot Subroto No.35, Makassar",Pertanian,,,39547739.08,76500000,5/1/2024,,Belum Bayar,AMIL_249,
+MUZA_123,Muzaki,Ruqayyah Nur,"Jl. Merdeka No.183, Palembang",Emas,,,7049536.4,76500000,2/2/2023,,Terbayar,AMIL_241,
+MUZA_124,Muzaki,Bilal Iman,"Jl. Sudirman No.35, Jakarta",Pendapatan,,,23728729.85,76500000,2/20/2023,,Terbayar,AMIL_204,
+MUZA_125,Muzaki,Muhammad Rizki,"Jl. Gatot Subroto No.113, Bandung",Peternakan,,,31171878.55,76500000,8/15/2023,,Belum Bayar,AMIL_247,
+MUZA_126,Muzaki,Ahmad Amin,"Jl. Sudirman No.64, Yogyakarta",Pendapatan,,,30748171.54,76500000,5/5/2024,,Terbayar,AMIL_215,
+MUZA_127,Muzaki,Asma Rahmat,"Jl. Merdeka No.138, Medan",Peternakan,,,14953334.75,76500000,8/6/2023,,Terbayar,AMIL_206,
+MUZA_128,Muzaki,Hasan Nur,"Jl. Sudirman No.44, Semarang",Peternakan,,,16334021.4,76500000,1/5/2024,,Terbayar,AMIL_211,
+MUZA_129,Muzaki,Ali Iman,"Jl. Sudirman No.113, Makassar",Pertanian,,,1350691.19,76500000,1/2/2023,,Terbayar,AMIL_213,
+MUZA_130,Muzaki,Zainab Iman,"Jl. Sudirman No.175, Jakarta",Perdagangan,,,42502322.54,76500000,7/31/2023,,Belum Bayar,AMIL_221,
+MUZA_131,Muzaki,Aisyah Hidayat,"Jl. Sudirman No.74, Makassar",Perdagangan,,,45297537.2,76500000,3/13/2024,,Belum Bayar,AMIL_221,
+MUZA_132,Muzaki,Maryam Barokah,"Jl. Merdeka No.182, Palembang",Perak,,,32866023.87,76500000,5/31/2023,,Belum Bayar,AMIL_239,
+MUZA_133,Muzaki,Asma Nur,"Jl. Merdeka No.125, Makassar",Perusahaan,,,9106410.77,76500000,10/7/2023,,Belum Bayar,AMIL_245,
+MUZA_134,Muzaki,Muhammad Sholeh,"Jl. Sudirman No.155, Surabaya",Pendapatan,,,37469984.1,76500000,1/5/2023,,Terbayar,AMIL_227,
+MUZA_135,Muzaki,Maryam Rahmat,"Jl. Merdeka No.89, Jakarta",Perdagangan,,,41995461.61,76500000,2/17/2023,,Terbayar,AMIL_201,
+MUZA_136,Muzaki,Husain Barokah,"Jl. Merdeka No.116, Palembang",Perdagangan,,,44788546.38,76500000,4/15/2023,,Terbayar,AMIL_242,
+MUZA_137,Muzaki,Ahmad Barokah,"Jl. Gatot Subroto No.132, Palembang",Perdagangan,,,48429808.27,76500000,7/24/2023,,Belum Bayar,AMIL_204,
+MUZA_138,Muzaki,Ruqayyah Nur,"Jl. Merdeka No.173, Jakarta",Saham,,,30158535.74,76500000,5/12/2023,,Terbayar,AMIL_222,
+MUZA_139,Muzaki,Ruqayyah Sholeh,"Jl. Ahmad Yani No.54, Makassar",Pendapatan,,,2991143.24,76500000,2/28/2023,,Terbayar,AMIL_211,
+MUZA_140,Muzaki,Aisyah Rizki,"Jl. Sudirman No.35, Yogyakarta",Emas,,,12268947.15,76500000,4/29/2024,,Belum Bayar,AMIL_214,
+MUZA_141,Muzaki,Asma Hidayat,"Jl. Ahmad Yani No.176, Surabaya",Pertanian,,,5342809.15,76500000,2/6/2024,,Terbayar,AMIL_229,
+MUZA_142,Muzaki,Fatimah Barokah,"Jl. Gatot Subroto No.29, Makassar",Pertanian,,,11492815.31,76500000,4/12/2024,,Belum Bayar,AMIL_227,
+MUZA_143,Muzaki,Maryam Iman,"Jl. Gatot Subroto No.94, Bandung",Saham,,,35748372.38,76500000,4/27/2024,,Terbayar,AMIL_230,
+MUZA_144,Muzaki,Maryam Rahmat,"Jl. Ahmad Yani No.109, Surabaya",Perdagangan,,,16107394.16,76500000,7/5/2023,,Terbayar,AMIL_203,
+MUZA_145,Muzaki,Muhammad Rizki,"Jl. Sudirman No.55, Yogyakarta",Perak,,,6214031.78,76500000,11/3/2023,,Belum Bayar,AMIL_229,
+MUZA_146,Muzaki,Ruqayyah Hidayat,"Jl. Gatot Subroto No.49, Bandung",Saham,,,39530659.08,76500000,2/24/2024,,Belum Bayar,AMIL_229,
+MUZA_147,Muzaki,Hasan Rahmat,"Jl. Merdeka No.179, Medan",Saham,,,19914183.57,76500000,10/6/2023,,Terbayar,AMIL_214,
+MUZA_148,Muzaki,Abdullah Iman,"Jl. Sudirman No.84, Palembang",Pendapatan,,,10590654.76,76500000,7/24/2023,,Belum Bayar,AMIL_217,
+MUZA_149,Muzaki,Muhammad Amin,"Jl. Merdeka No.3, Medan",Emas,,,30380810.57,76500000,7/29/2023,,Belum Bayar,AMIL_239,
+MUZA_150,Muzaki,Muhammad Barokah,"Jl. Sudirman No.172, Palembang",Emas,,,47897883.42,76500000,6/15/2023,,Belum Bayar,AMIL_234,
+MUZA_151,Muzaki,Ruqayyah Iman,"Jl. Sudirman No.118, Jakarta",Pendapatan,,,35304972.98,76500000,5/9/2024,,Terbayar,AMIL_224,
+MUZA_152,Muzaki,Ali Rahmat,"Jl. Ahmad Yani No.183, Makassar",Perusahaan,,,25078487.76,76500000,12/13/2023,,Belum Bayar,AMIL_215,
+MUZA_153,Muzaki,Umar Nur,"Jl. Sudirman No.182, Palembang",Emas,,,32469067.6,76500000,3/26/2024,,Belum Bayar,AMIL_230,
+MUZA_154,Muzaki,Zainab Barokah,"Jl. Merdeka No.108, Makassar",Peternakan,,,4729059.6,76500000,7/7/2023,,Terbayar,AMIL_236,
+MUZA_155,Muzaki,Aisyah Amin,"Jl. Sudirman No.58, Medan",Emas,,,30610414.02,76500000,7/13/2023,,Belum Bayar,AMIL_236,
+MUZA_156,Muzaki,Muhammad Rizki,"Jl. Sudirman No.158, Medan",Pendapatan,,,24021176.14,76500000,10/19/2023,,Terbayar,AMIL_207,
+MUZA_157,Muzaki,Khadijah Amin,"Jl. Gatot Subroto No.74, Semarang",Pertanian,,,45256757.19,76500000,10/14/2023,,Belum Bayar,AMIL_212,
+MUZA_158,Muzaki,Umar Iman,"Jl. Gatot Subroto No.33, Semarang",Perdagangan,,,40016565.56,76500000,4/15/2024,,Terbayar,AMIL_241,
+MUZA_159,Muzaki,Abdullah Rizki,"Jl. Gatot Subroto No.13, Surabaya",Pertanian,,,1137747.44,76500000,11/25/2023,,Terbayar,AMIL_214,
+MUZA_160,Muzaki,Muhammad Nur,"Jl. Ahmad Yani No.92, Yogyakarta",Pendapatan,,,29641077.05,76500000,11/8/2023,,Belum Bayar,AMIL_227,
+MUZA_161,Muzaki,Asma Rahmat,"Jl. Merdeka No.164, Jakarta",Perdagangan,,,5253743.68,76500000,6/11/2023,,Belum Bayar,AMIL_231,
+MUZA_162,Muzaki,Fatimah Barokah,"Jl. Sudirman No.30, Medan",Peternakan,,,28086273.76,76500000,3/9/2024,,Belum Bayar,AMIL_245,
+MUZA_163,Muzaki,Ali Barokah,"Jl. Ahmad Yani No.133, Semarang",Perusahaan,,,11444846.4,76500000,4/5/2023,,Terbayar,AMIL_221,
+MUZA_164,Muzaki,Khadijah Nur,"Jl. Gatot Subroto No.104, Palembang",Pendapatan,,,48993488.49,76500000,6/14/2023,,Terbayar,AMIL_223,
+MUZA_165,Muzaki,Husain Sholeh,"Jl. Merdeka No.21, Semarang",Peternakan,,,15637291.36,76500000,10/21/2023,,Terbayar,AMIL_221,
+MUZA_166,Muzaki,Muhammad Sholeh,"Jl. Sudirman No.187, Palembang",Saham,,,16379843.05,76500000,9/17/2023,,Terbayar,AMIL_211,
+MUZA_167,Muzaki,Muhammad Iman,"Jl. Sudirman No.146, Medan",Saham,,,45498940.2,76500000,1/17/2024,,Belum Bayar,AMIL_244,
+MUZA_168,Muzaki,Ahmad Sholeh,"Jl. Gatot Subroto No.13, Makassar",Emas,,,13807504.83,76500000,7/5/2023,,Belum Bayar,AMIL_203,
+MUZA_169,Muzaki,Zainab Amin,"Jl. Gatot Subroto No.134, Medan",Perusahaan,,,5655451.97,76500000,9/2/2023,,Terbayar,AMIL_250,
+MUZA_170,Muzaki,Khadijah Iman,"Jl. Ahmad Yani No.83, Yogyakarta",Perusahaan,,,2433057.24,76500000,5/22/2023,,Belum Bayar,AMIL_205,
+MUZA_171,Muzaki,Bilal Nur,"Jl. Merdeka No.128, Bandung",Pendapatan,,,20645874.23,76500000,9/26/2023,,Terbayar,AMIL_242,
+MUZA_172,Muzaki,Umar Sholeh,"Jl. Merdeka No.79, Yogyakarta",Pertanian,,,27394664.55,76500000,10/8/2023,,Belum Bayar,AMIL_236,
+MUZA_173,Muzaki,Hasan Amin,"Jl. Sudirman No.101, Medan",Perusahaan,,,10864285.83,76500000,1/15/2023,,Terbayar,AMIL_237,
+MUZA_174,Muzaki,Bilal Barokah,"Jl. Merdeka No.120, Makassar",Peternakan,,,28947026.7,76500000,12/3/2023,,Terbayar,AMIL_231,
+MUZA_175,Muzaki,Ahmad Nur,"Jl. Gatot Subroto No.189, Palembang",Pendapatan,,,37642702.92,76500000,7/11/2023,,Belum Bayar,AMIL_242,
+MUZA_176,Muzaki,Ali Rizki,"Jl. Gatot Subroto No.36, Makassar",Saham,,,25613612.51,76500000,7/14/2023,,Terbayar,AMIL_225,
+MUZA_177,Muzaki,Ahmad Rizki,"Jl. Sudirman No.198, Jakarta",Perak,,,35887583.57,76500000,11/1/2023,,Belum Bayar,AMIL_221,
+MUZA_178,Muzaki,Ali Sholeh,"Jl. Sudirman No.87, Yogyakarta",Perdagangan,,,11899797.59,76500000,5/22/2023,,Belum Bayar,AMIL_207,
+MUZA_179,Muzaki,Zainab Barokah,"Jl. Sudirman No.97, Jakarta",Perusahaan,,,26693990.42,76500000,1/4/2023,,Belum Bayar,AMIL_237,
+MUZA_180,Muzaki,Zainab Sholeh,"Jl. Ahmad Yani No.128, Surabaya",Emas,,,4473703.8,76500000,8/22/2023,,Belum Bayar,AMIL_227,
+MUZA_181,Muzaki,Fatimah Sholeh,"Jl. Gatot Subroto No.149, Palembang",Perdagangan,,,5303611.77,76500000,1/20/2024,,Terbayar,AMIL_224,
+MUZA_182,Muzaki,Fatimah Rizki,"Jl. Sudirman No.152, Yogyakarta",Perusahaan,,,30595708.46,76500000,4/21/2024,,Belum Bayar,AMIL_210,
+MUZA_183,Muzaki,Fatimah Amin,"Jl. Ahmad Yani No.161, Medan",Pendapatan,,,19106050.48,76500000,6/3/2023,,Terbayar,AMIL_234,
+MUZA_184,Muzaki,Fatimah Nur,"Jl. Merdeka No.4, Bandung",Perdagangan,,,9126938.27,76500000,9/9/2023,,Terbayar,AMIL_217,
+MUZA_185,Muzaki,Fatimah Nur,"Jl. Gatot Subroto No.124, Medan",Pertanian,,,14691350.58,76500000,4/12/2023,,Belum Bayar,AMIL_223,
+MUZA_186,Muzaki,Asma Iman,"Jl. Ahmad Yani No.59, Yogyakarta",Pertanian,,,36917820.74,76500000,3/15/2024,,Terbayar,AMIL_237,
+MUZA_187,Muzaki,Husain Rahmat,"Jl. Sudirman No.110, Jakarta",Pertanian,,,17601771.78,76500000,4/5/2024,,Terbayar,AMIL_225,
+MUZA_188,Muzaki,Maryam Rizki,"Jl. Merdeka No.131, Bandung",Pertanian,,,14244118.71,76500000,7/20/2023,,Terbayar,AMIL_205,
+MUZA_189,Muzaki,Husain Amin,"Jl. Ahmad Yani No.102, Medan",Emas,,,46911750.85,76500000,6/22/2023,,Belum Bayar,AMIL_208,
+MUZA_190,Muzaki,Asma Rizki,"Jl. Ahmad Yani No.140, Semarang",Pertanian,,,45855897.85,76500000,4/15/2024,,Belum Bayar,AMIL_233,
+MUZA_191,Muzaki,Husain Iman,"Jl. Gatot Subroto No.108, Palembang",Perusahaan,,,28368436.59,76500000,4/28/2024,,Belum Bayar,AMIL_233,
+MUZA_192,Muzaki,Umar Barokah,"Jl. Merdeka No.51, Palembang",Perak,,,29038823.73,76500000,7/31/2023,,Terbayar,AMIL_207,
+MUZA_193,Muzaki,Bilal Rizki,"Jl. Merdeka No.20, Makassar",Saham,,,48344389.16,76500000,3/11/2024,,Terbayar,AMIL_203,
+MUZA_194,Muzaki,Husain Barokah,"Jl. Gatot Subroto No.36, Surabaya",Emas,,,47494279.57,76500000,2/4/2023,,Terbayar,AMIL_225,
+MUZA_195,Muzaki,Abdullah Barokah,"Jl. Ahmad Yani No.42, Medan",Emas,,,20669556.32,76500000,5/3/2024,,Terbayar,AMIL_205,
+MUZA_196,Muzaki,Zainab Nur,"Jl. Merdeka No.163, Palembang",Emas,,,10972224.33,76500000,1/4/2023,,Terbayar,AMIL_235,
+MUZA_197,Muzaki,Asma Rahmat,"Jl. Ahmad Yani No.129, Jakarta",Perusahaan,,,44078952.07,76500000,5/22/2023,,Belum Bayar,AMIL_220,
+MUZA_198,Muzaki,Ali Nur,"Jl. Merdeka No.187, Yogyakarta",Peternakan,,,42874718.76,76500000,7/21/2023,,Belum Bayar,AMIL_236,
+MUZA_199,Muzaki,Hasan Sholeh,"Jl. Gatot Subroto No.30, Makassar",Peternakan,,,7096847.64,76500000,1/20/2024,,Terbayar,AMIL_223,
+MUZA_200,Muzaki,Ahmad Rizki,"Jl. Sudirman No.194, Makassar",Saham,,,18990682.32,76500000,1/3/2023,,Belum Bayar,AMIL_226,
+MUST_201,Mustahik,Husain Taqwa,"Jl. Merdeka No.33, Yogyakarta",,Mualaf,,15311610.68,,2/22/2024,Pemberdayaan Ekonomi,Selesai,AMIL_220,
+MUST_202,Mustahik,Husain Amin,"Jl. Merdeka No.68, Surabaya",,Fisabilillah|Mualaf,,17029726.65,,12/5/2023,Pendidikan,Selesai,AMIL_234,
+MUST_203,Mustahik,Aisyah Nur,"Jl. Ahmad Yani No.8, Yogyakarta",,Amil|Miskin|IbnuSabil,,15812729.8,,6/19/2023,Pendidikan,Selesai,AMIL_239,
+MUST_204,Mustahik,Ahmad Hidayat,"Jl. Sudirman No.138, Palembang",,Mualaf|IbnuSabil|Miskin,,8470226.005,,3/1/2023,Pendidikan,Selesai,AMIL_212,
+MUST_205,Mustahik,Hasan Nur,"Jl. Sudirman No.176, Surabaya",,Amil,,9297595.96,,3/18/2024,Dakwah,Aktif,AMIL_206,
+MUST_206,Mustahik,Bilal Iman,"Jl. Sudirman No.168, Palembang",,Mualaf|Gharimin,,1831320.02,,7/9/2023,Kemanusiaan,Aktif,AMIL_222,
+MUST_207,Mustahik,Hasan Nur,"Jl. Gatot Subroto No.125, Medan",,IbnuSabil|Fisabilillah,,1606772.47,,4/1/2023,Kemanusiaan,Selesai,AMIL_249,
+MUST_208,Mustahik,Muhammad Hidayat,"Jl. Gatot Subroto No.142, Surabaya",,Riqab,,11235162.95,,12/8/2023,Dakwah,Aktif,AMIL_240,
+MUST_209,Mustahik,Asma Amin,"Jl. Ahmad Yani No.146, Surabaya",,Miskin,,1006775.615,,3/6/2023,Kesehatan,Aktif,AMIL_202,
+MUST_210,Mustahik,Umar Barokah,"Jl. Merdeka No.137, Jakarta",,Riqab,,18256376.36,,9/13/2023,Dakwah,Selesai,AMIL_244,
+MUST_211,Mustahik,Fatimah Iman,"Jl. Sudirman No.77, Makassar",,Fakir|Amil,,16468526.21,,9/19/2023,Kesehatan,Selesai,AMIL_218,
+MUST_212,Mustahik,Maryam Sholeh,"Jl. Ahmad Yani No.74, Palembang",,Gharimin|Riqab|Fisabilillah,,19899067.55,,11/20/2023,Kesehatan,Selesai,AMIL_239,
+MUST_213,Mustahik,Abdullah Rahmat,"Jl. Gatot Subroto No.31, Bandung",,Fakir|Miskin|Fisabilillah,,1858536.56,,1/11/2024,Dakwah,Selesai,AMIL_233,
+MUST_214,Mustahik,Maryam Iman,"Jl. Gatot Subroto No.41, Yogyakarta",,Miskin|Mualaf,,14007252.51,,2/11/2024,Kesehatan,Aktif,AMIL_236,
+MUST_215,Mustahik,Ruqayyah Nur,"Jl. Ahmad Yani No.22, Medan",,Mualaf,,6534601.365,,5/7/2024,Pendidikan,Selesai,AMIL_219,
+MUST_216,Mustahik,Bilal Nur,"Jl. Gatot Subroto No.115, Semarang",,Mualaf|IbnuSabil|Riqab,,21142595.9,,12/26/2023,Kemanusiaan,Selesai,AMIL_227,
+MUST_217,Mustahik,Ruqayyah Hidayat,"Jl. Ahmad Yani No.170, Bandung",,Fisabilillah|IbnuSabil|Mualaf,,23386603.41,,7/1/2023,Kemanusiaan,Aktif,AMIL_244,
+MUST_218,Mustahik,Maryam Taqwa,"Jl. Gatot Subroto No.69, Yogyakarta",,IbnuSabil|Riqab,,15345061.08,,4/13/2024,Pendidikan,Selesai,AMIL_213,
+MUST_219,Mustahik,Khadijah Taqwa,"Jl. Ahmad Yani No.86, Jakarta",,Fisabilillah,,12056548.53,,8/31/2023,Kesehatan,Selesai,AMIL_244,
+MUST_220,Mustahik,Maryam Amin,"Jl. Ahmad Yani No.72, Semarang",,Riqab|Gharimin,,12770646.5,,3/13/2024,Kesehatan,Selesai,AMIL_229,
+MUST_221,Mustahik,Maryam Rizki,"Jl. Sudirman No.196, Makassar",,Mualaf|IbnuSabil,,7671447.845,,1/9/2023,Dakwah,Selesai,AMIL_225,
+MUST_222,Mustahik,Asma Rizki,"Jl. Gatot Subroto No.45, Palembang",,Riqab|Miskin|Gharimin,,5756012.485,,2/11/2023,Kesehatan,Aktif,AMIL_246,
+MUST_223,Mustahik,Bilal Sholeh,"Jl. Ahmad Yani No.57, Surabaya",,Mualaf|Amil|Riqab,,8932825.895,,3/17/2024,Pendidikan,Selesai,AMIL_222,
+MUST_224,Mustahik,Bilal Barokah,"Jl. Ahmad Yani No.150, Medan",,IbnuSabil,,18304547.87,,4/18/2023,Kesehatan,Selesai,AMIL_219,
+MUST_225,Mustahik,Aisyah Rizki,"Jl. Merdeka No.9, Surabaya",,Fakir|Amil|Gharimin,,10483321.78,,11/19/2023,Pemberdayaan Ekonomi,Aktif,AMIL_221,
+MUST_226,Mustahik,Umar Taqwa,"Jl. Gatot Subroto No.141, Medan",,Fakir|Amil,,24775675.73,,12/29/2023,Pemberdayaan Ekonomi,Aktif,AMIL_241,
+MUST_227,Mustahik,Umar Iman,"Jl. Merdeka No.36, Makassar",,Fisabilillah|IbnuSabil,,6846596.065,,3/13/2024,Dakwah,Selesai,AMIL_203,
+MUST_228,Mustahik,Fatimah Barokah,"Jl. Ahmad Yani No.74, Jakarta",,Amil,,3469628.615,,7/1/2023,Kemanusiaan,Selesai,AMIL_236,
+MUST_229,Mustahik,Ahmad Nur,"Jl. Ahmad Yani No.126, Makassar",,Miskin|IbnuSabil,,9695298,,10/16/2023,Pemberdayaan Ekonomi,Selesai,AMIL_249,
+MUST_230,Mustahik,Maryam Rahmat,"Jl. Merdeka No.76, Palembang",,Riqab|Amil|Gharimin,,7519157.655,,11/22/2023,Pemberdayaan Ekonomi,Selesai,AMIL_242,
+MUST_231,Mustahik,Khadijah Iman,"Jl. Sudirman No.134, Palembang",,Fakir|Miskin|IbnuSabil,,23256605.04,,4/8/2024,Pendidikan,Selesai,AMIL_250,
+MUST_232,Mustahik,Bilal Rahmat,"Jl. Sudirman No.134, Surabaya",,Fakir,,17497878.82,,2/28/2024,Dakwah,Selesai,AMIL_224,
+MUST_233,Mustahik,Abdullah Sholeh,"Jl. Ahmad Yani No.83, Jakarta",,Mualaf,,24541520.17,,6/10/2023,Dakwah,Aktif,AMIL_209,
+MUST_234,Mustahik,Husain Amin,"Jl. Merdeka No.44, Makassar",,Miskin|Gharimin,,17239154.01,,6/23/2023,Kesehatan,Selesai,AMIL_206,
+MUST_235,Mustahik,Zainab Rahmat,"Jl. Ahmad Yani No.162, Surabaya",,IbnuSabil|Gharimin,,23945638.74,,4/21/2024,Pemberdayaan Ekonomi,Aktif,AMIL_214,
+MUST_236,Mustahik,Zainab Taqwa,"Jl. Ahmad Yani No.64, Palembang",,Riqab|IbnuSabil,,16118869.62,,4/1/2024,Kesehatan,Aktif,AMIL_230,
+MUST_237,Mustahik,Muhammad Sholeh,"Jl. Gatot Subroto No.122, Semarang",,Mualaf|Amil|Miskin,,3510977.615,,1/13/2024,Pendidikan,Aktif,AMIL_240,
+MUST_238,Mustahik,Zainab Nur,"Jl. Sudirman No.95, Medan",,Fakir,,8284585.91,,4/30/2024,Kesehatan,Selesai,AMIL_242,
+MUST_239,Mustahik,Ruqayyah Hidayat,"Jl. Merdeka No.69, Yogyakarta",,Riqab|Amil|Miskin,,6295913.12,,3/2/2023,Pemberdayaan Ekonomi,Selesai,AMIL_248,
+MUST_240,Mustahik,Ruqayyah Iman,"Jl. Sudirman No.40, Semarang",,Gharimin,,10990930.48,,3/8/2023,Pemberdayaan Ekonomi,Aktif,AMIL_220,
+MUST_241,Mustahik,Asma Sholeh,"Jl. Ahmad Yani No.112, Yogyakarta",,Fakir|Riqab|Miskin,,20056641.35,,1/30/2024,Kemanusiaan,Selesai,AMIL_250,
+MUST_242,Mustahik,Aisyah Iman,"Jl. Merdeka No.180, Bandung",,Gharimin|Riqab|Amil,,2942986.66,,11/16/2023,Kesehatan,Selesai,AMIL_238,
+MUST_243,Mustahik,Abdullah Rizki,"Jl. Ahmad Yani No.128, Palembang",,Fisabilillah|IbnuSabil,,4138543.355,,7/24/2023,Kesehatan,Selesai,AMIL_219,
+MUST_244,Mustahik,Zainab Taqwa,"Jl. Ahmad Yani No.176, Palembang",,Gharimin|IbnuSabil,,9876549.665,,9/23/2023,Pemberdayaan Ekonomi,Selesai,AMIL_245,
+MUST_245,Mustahik,Zainab Nur,"Jl. Merdeka No.85, Bandung",,Amil,,14818569.08,,4/28/2023,Pendidikan,Aktif,AMIL_209,
+MUST_246,Mustahik,Hasan Rahmat,"Jl. Gatot Subroto No.185, Jakarta",,IbnuSabil,,13534898.61,,8/3/2023,Kemanusiaan,Selesai,AMIL_205,
+MUST_247,Mustahik,Ali Iman,"Jl. Gatot Subroto No.87, Medan",,Riqab|Amil,,11777916.18,,10/6/2023,Pemberdayaan Ekonomi,Aktif,AMIL_216,
+MUST_248,Mustahik,Ahmad Hidayat,"Jl. Gatot Subroto No.174, Makassar",,Riqab|Fakir,,17044897.47,,7/16/2023,Pemberdayaan Ekonomi,Aktif,AMIL_201,
+MUST_249,Mustahik,Ruqayyah Sholeh,"Jl. Gatot Subroto No.70, Yogyakarta",,Miskin|Fisabilillah,,8940246.225,,1/13/2023,Dakwah,Selesai,AMIL_211,
+MUST_250,Mustahik,Hasan Barokah,"Jl. Gatot Subroto No.99, Yogyakarta",,Gharimin,,5620421.395,,1/17/2024,Dakwah,Aktif,AMIL_239,
+MUST_251,Mustahik,Umar Amin,"Jl. Ahmad Yani No.108, Bandung",,Amil,,11206714.46,,1/9/2024,Kemanusiaan,Aktif,AMIL_206,
+MUST_252,Mustahik,Umar Iman,"Jl. Ahmad Yani No.178, Medan",,Amil,,5990693.31,,11/20/2023,Kemanusiaan,Aktif,AMIL_247,
+MUST_253,Mustahik,Umar Amin,"Jl. Merdeka No.134, Medan",,Fakir,,10679129.81,,12/16/2023,Pendidikan,Aktif,AMIL_214,
+MUST_254,Mustahik,Fatimah Hidayat,"Jl. Sudirman No.42, Jakarta",,Gharimin|Mualaf|Fisabilillah,,9058285.73,,8/4/2023,Kemanusiaan,Aktif,AMIL_245,
+MUST_255,Mustahik,Khadijah Sholeh,"Jl. Sudirman No.85, Palembang",,Mualaf|Fakir|IbnuSabil,,13576546.39,,11/23/2023,Dakwah,Selesai,AMIL_208,
+MUST_256,Mustahik,Aisyah Rizki,"Jl. Gatot Subroto No.22, Palembang",,Fisabilillah,,21868065.91,,3/29/2023,Pendidikan,Aktif,AMIL_205,
+MUST_257,Mustahik,Ali Taqwa,"Jl. Gatot Subroto No.158, Medan",,Fisabilillah|Gharimin|Riqab,,10782146.78,,3/6/2024,Pemberdayaan Ekonomi,Aktif,AMIL_248,
+MUST_258,Mustahik,Ahmad Taqwa,"Jl. Ahmad Yani No.130, Surabaya",,Miskin|Mualaf|Fakir,,2375540.57,,1/13/2023,Pendidikan,Selesai,AMIL_228,
+MUST_259,Mustahik,Ali Sholeh,"Jl. Ahmad Yani No.33, Medan",,Mualaf|Fisabilillah|Gharimin,,5276413.255,,9/27/2023,Pemberdayaan Ekonomi,Aktif,AMIL_245,
+MUST_260,Mustahik,Asma Amin,"Jl. Gatot Subroto No.107, Bandung",,Fakir|Riqab,,17089222.01,,1/29/2024,Kesehatan,Aktif,AMIL_205,
+MUST_261,Mustahik,Aisyah Barokah,"Jl. Ahmad Yani No.3, Surabaya",,Gharimin|IbnuSabil|Miskin,,23554200.24,,2/27/2024,Kesehatan,Aktif,AMIL_248,
+MUST_262,Mustahik,Husain Sholeh,"Jl. Sudirman No.143, Palembang",,Amil,,17054101.99,,3/20/2024,Dakwah,Aktif,AMIL_250,
+MUST_263,Mustahik,Ali Nur,"Jl. Ahmad Yani No.9, Makassar",,IbnuSabil,,20212606.93,,3/4/2024,Pemberdayaan Ekonomi,Aktif,AMIL_223,
+MUST_264,Mustahik,Khadijah Iman,"Jl. Ahmad Yani No.127, Palembang",,Fakir,,15671624.5,,2/13/2024,Kesehatan,Selesai,AMIL_220,
+MUST_265,Mustahik,Maryam Amin,"Jl. Merdeka No.110, Makassar",,IbnuSabil|Gharimin|Fakir,,22581841.68,,4/27/2023,Pemberdayaan Ekonomi,Aktif,AMIL_214,
+MUST_266,Mustahik,Maryam Rizki,"Jl. Gatot Subroto No.61, Palembang",,Fakir|Miskin|Mualaf,,14863863.83,,3/8/2023,Kesehatan,Selesai,AMIL_246,
+MUST_267,Mustahik,Ahmad Rahmat,"Jl. Sudirman No.6, Bandung",,Riqab|Mualaf,,4706354.77,,4/19/2024,Pemberdayaan Ekonomi,Selesai,AMIL_246,
+MUST_268,Mustahik,Umar Nur,"Jl. Gatot Subroto No.11, Palembang",,Mualaf|Amil|IbnuSabil,,5147792.84,,4/15/2023,Pemberdayaan Ekonomi,Aktif,AMIL_207,
+MUST_269,Mustahik,Umar Nur,"Jl. Gatot Subroto No.53, Yogyakarta",,Amil|Mualaf,,7108914.915,,3/5/2023,Kemanusiaan,Selesai,AMIL_231,
+MUST_270,Mustahik,Ahmad Nur,"Jl. Ahmad Yani No.74, Semarang",,Fisabilillah,,12040645.16,,8/18/2023,Kesehatan,Aktif,AMIL_241,
+MUST_271,Mustahik,Ahmad Nur,"Jl. Gatot Subroto No.55, Bandung",,IbnuSabil|Riqab|Gharimin,,6171685.235,,7/13/2023,Kesehatan,Selesai,AMIL_220,
+MUST_272,Mustahik,Maryam Rizki,"Jl. Gatot Subroto No.171, Makassar",,Riqab|Fakir,,20101418.57,,4/7/2023,Pendidikan,Selesai,AMIL_207,
+MUST_273,Mustahik,Zainab Nur,"Jl. Sudirman No.92, Makassar",,Miskin|Riqab,,9789371.46,,1/1/2023,Pemberdayaan Ekonomi,Aktif,AMIL_229,
+MUST_274,Mustahik,Fatimah Sholeh,"Jl. Merdeka No.6, Semarang",,Miskin|Mualaf,,7573806.105,,4/5/2023,Kesehatan,Selesai,AMIL_202,
+MUST_275,Mustahik,Asma Amin,"Jl. Gatot Subroto No.88, Palembang",,Miskin|Fisabilillah|Fakir,,18057119.98,,5/1/2024,Pendidikan,Selesai,AMIL_219,
+MUST_276,Mustahik,Khadijah Iman,"Jl. Merdeka No.175, Yogyakarta",,Gharimin|Fisabilillah|Mualaf,,22373299,,4/8/2023,Dakwah,Aktif,AMIL_208,
+MUST_277,Mustahik,Zainab Rahmat,"Jl. Ahmad Yani No.1, Yogyakarta",,Amil|Mualaf|Fisabilillah,,17590777.65,,9/17/2023,Pendidikan,Selesai,AMIL_227,
+MUST_278,Mustahik,Ruqayyah Sholeh,"Jl. Ahmad Yani No.174, Semarang",,Riqab|Fisabilillah,,14337326.18,,10/13/2023,Pendidikan,Selesai,AMIL_202,
+MUST_279,Mustahik,Umar Rizki,"Jl. Ahmad Yani No.25, Makassar",,Amil|IbnuSabil|Fakir,,7536993.515,,2/19/2024,Dakwah,Selesai,AMIL_232,
+MUST_280,Mustahik,Ali Amin,"Jl. Sudirman No.44, Bandung",,Amil|IbnuSabil|Riqab,,13743499.21,,1/20/2023,Kesehatan,Aktif,AMIL_236,
+MUST_281,Mustahik,Ali Hidayat,"Jl. Ahmad Yani No.110, Palembang",,Fisabilillah,,11056944.22,,5/6/2023,Pendidikan,Selesai,AMIL_228,
+MUST_282,Mustahik,Zainab Amin,"Jl. Merdeka No.136, Semarang",,IbnuSabil,,17051564.61,,1/31/2024,Kesehatan,Aktif,AMIL_236,
+MUST_283,Mustahik,Khadijah Rizki,"Jl. Gatot Subroto No.149, Jakarta",,Fisabilillah,,4218865.18,,9/26/2023,Pendidikan,Selesai,AMIL_241,
+MUST_284,Mustahik,Hasan Nur,"Jl. Merdeka No.25, Yogyakarta",,Riqab,,7590482,,5/6/2023,Kesehatan,Selesai,AMIL_222,
+MUST_285,Mustahik,Husain Barokah,"Jl. Sudirman No.163, Surabaya",,Gharimin,,6058793.28,,3/11/2024,Kemanusiaan,Selesai,AMIL_236,
+MUST_286,Mustahik,Hasan Taqwa,"Jl. Ahmad Yani No.193, Palembang",,Fisabilillah|Gharimin,,1397830.69,,4/8/2024,Kemanusiaan,Aktif,AMIL_240,
+MUST_287,Mustahik,Abdullah Barokah,"Jl. Ahmad Yani No.153, Jakarta",,Fisabilillah,,14188405.43,,10/6/2023,Pemberdayaan Ekonomi,Selesai,AMIL_234,
+MUST_288,Mustahik,Umar Hidayat,"Jl. Sudirman No.68, Jakarta",,Amil|Miskin,,998679.405,,3/2/2024,Dakwah,Aktif,AMIL_236,
+MUST_289,Mustahik,Abdullah Taqwa,"Jl. Gatot Subroto No.57, Jakarta",,Fisabilillah|IbnuSabil|Amil,,10389626.02,,11/19/2023,Pemberdayaan Ekonomi,Selesai,AMIL_243,
+MUST_290,Mustahik,Abdullah Nur,"Jl. Sudirman No.122, Yogyakarta",,Mualaf|IbnuSabil|Gharimin,,1292031.19,,12/12/2023,Pemberdayaan Ekonomi,Selesai,AMIL_234,
+MUST_291,Mustahik,Fatimah Hidayat,"Jl. Gatot Subroto No.187, Bandung",,Mualaf|Riqab,,1642135,,3/20/2024,Dakwah,Aktif,AMIL_206,
+MUST_292,Mustahik,Ali Barokah,"Jl. Merdeka No.145, Yogyakarta",,Fakir|IbnuSabil,,13550763.68,,2/13/2023,Kesehatan,Selesai,AMIL_227,
+MUST_293,Mustahik,Aisyah Sholeh,"Jl. Merdeka No.119, Semarang",,Fisabilillah|Miskin|Riqab,,21637518.81,,5/10/2023,Kesehatan,Aktif,AMIL_240,
+MUST_294,Mustahik,Umar Iman,"Jl. Sudirman No.34, Jakarta",,Amil|Riqab,,5517205.755,,12/15/2023,Pendidikan,Aktif,AMIL_247,
+MUST_295,Mustahik,Umar Taqwa,"Jl. Sudirman No.81, Jakarta",,Amil|Gharimin|IbnuSabil,,13347888.24,,2/7/2024,Dakwah,Aktif,AMIL_226,
+MUST_296,Mustahik,Asma Amin,"Jl. Ahmad Yani No.141, Semarang",,Riqab|Gharimin|Miskin,,4832497.165,,4/6/2023,Pemberdayaan Ekonomi,Selesai,AMIL_218,
+MUST_297,Mustahik,Aisyah Nur,"Jl. Sudirman No.49, Makassar",,Mualaf|Fisabilillah,,22237377.39,,7/8/2023,Kesehatan,Selesai,AMIL_233,
+MUST_298,Mustahik,Abdullah Nur,"Jl. Ahmad Yani No.112, Semarang",,Fakir|IbnuSabil|Gharimin,,24160213.88,,2/13/2024,Dakwah,Aktif,AMIL_239,
+MUST_299,Mustahik,Bilal Iman,"Jl. Sudirman No.15, Bandung",,Fakir|Fisabilillah,,19320739.08,,5/8/2024,Pemberdayaan Ekonomi,Selesai,AMIL_201,
+MUST_300,Mustahik,Aisyah Nur,"Jl. Gatot Subroto No.130, Yogyakarta",,Gharimin,,10740756.42,,11/8/2023,Dakwah,Selesai,AMIL_224,
+MUST_301,Mustahik,Bilal Amin,"Jl. Merdeka No.101, Surabaya",,Amil|Miskin,,24327393.11,,3/21/2024,Kemanusiaan,Selesai,AMIL_250,
+MUST_302,Mustahik,Husain Taqwa,"Jl. Ahmad Yani No.54, Surabaya",,IbnuSabil|Gharimin|Miskin,,24657613.93,,1/17/2024,Kesehatan,Selesai,AMIL_250,
+MUST_303,Mustahik,Hasan Sholeh,"Jl. Merdeka No.158, Makassar",,Mualaf|Riqab,,8253982.76,,11/21/2023,Dakwah,Aktif,AMIL_216,
+MUST_304,Mustahik,Khadijah Rizki,"Jl. Merdeka No.132, Yogyakarta",,Miskin,,12399067.77,,2/28/2023,Pendidikan,Aktif,AMIL_249,
+MUST_305,Mustahik,Aisyah Iman,"Jl. Ahmad Yani No.40, Palembang",,Riqab|Mualaf,,8049960.04,,5/12/2024,Kemanusiaan,Selesai,AMIL_221,
+MUST_306,Mustahik,Asma Amin,"Jl. Merdeka No.122, Jakarta",,Mualaf|Gharimin|Riqab,,18918445.19,,6/18/2023,Pemberdayaan Ekonomi,Aktif,AMIL_242,
+MUST_307,Mustahik,Ruqayyah Nur,"Jl. Gatot Subroto No.106, Palembang",,Fakir,,16797041.32,,7/21/2023,Kemanusiaan,Aktif,AMIL_241,
+MUST_308,Mustahik,Muhammad Rizki,"Jl. Sudirman No.198, Surabaya",,Riqab|Fisabilillah|IbnuSabil,,9577970.995,,8/4/2023,Pendidikan,Selesai,AMIL_218,
+MUST_309,Mustahik,Ali Taqwa,"Jl. Merdeka No.199, Medan",,Miskin|Amil,,22363289.84,,6/14/2023,Dakwah,Aktif,AMIL_211,
+MUST_310,Mustahik,Fatimah Barokah,"Jl. Sudirman No.94, Medan",,Gharimin|Mualaf,,20431318.49,,7/20/2023,Kemanusiaan,Selesai,AMIL_221,
+MUST_311,Mustahik,Bilal Hidayat,"Jl. Merdeka No.45, Makassar",,Miskin,,7089547.615,,4/5/2024,Kemanusiaan,Selesai,AMIL_203,
+MUST_312,Mustahik,Maryam Amin,"Jl. Ahmad Yani No.152, Palembang",,Gharimin|Miskin|Riqab,,7310423.33,,2/1/2024,Kesehatan,Aktif,AMIL_208,
+MUST_313,Mustahik,Aisyah Rahmat,"Jl. Gatot Subroto No.43, Medan",,Mualaf|Fisabilillah,,3056846.31,,7/5/2023,Pemberdayaan Ekonomi,Selesai,AMIL_218,
+MUST_314,Mustahik,Husain Hidayat,"Jl. Sudirman No.134, Makassar",,Riqab|Mualaf|IbnuSabil,,10670072.36,,7/10/2023,Dakwah,Aktif,AMIL_248,
+MUST_315,Mustahik,Bilal Iman,"Jl. Ahmad Yani No.109, Makassar",,Riqab|Fakir,,4151265.335,,7/12/2023,Pemberdayaan Ekonomi,Selesai,AMIL_238,
+MUST_316,Mustahik,Hasan Rizki,"Jl. Ahmad Yani No.198, Yogyakarta",,Amil|Gharimin,,16458831.91,,4/2/2024,Kemanusiaan,Selesai,AMIL_212,
+MUST_317,Mustahik,Bilal Rahmat,"Jl. Sudirman No.106, Palembang",,Mualaf|Fisabilillah|Miskin,,22726929.75,,3/9/2023,Dakwah,Selesai,AMIL_215,
+MUST_318,Mustahik,Hasan Nur,"Jl. Merdeka No.66, Semarang",,Mualaf,,9863793.405,,4/4/2024,Pemberdayaan Ekonomi,Aktif,AMIL_205,
+MUST_319,Mustahik,Umar Sholeh,"Jl. Gatot Subroto No.156, Surabaya",,Gharimin|Miskin|Fakir,,8052194.805,,5/19/2023,Kesehatan,Aktif,AMIL_231,
+MUST_320,Mustahik,Khadijah Nur,"Jl. Merdeka No.92, Jakarta",,Amil|Gharimin,,3171380.89,,2/20/2023,Kesehatan,Selesai,AMIL_250,
+MUST_321,Mustahik,Aisyah Sholeh,"Jl. Merdeka No.91, Yogyakarta",,Miskin|Mualaf,,6434381.28,,4/2/2024,Pendidikan,Selesai,AMIL_230,
+MUST_322,Mustahik,Aisyah Rizki,"Jl. Sudirman No.131, Semarang",,IbnuSabil|Mualaf|Fisabilillah,,12807672.36,,1/9/2024,Kemanusiaan,Selesai,AMIL_227,
+MUST_323,Mustahik,Husain Sholeh,"Jl. Merdeka No.74, Palembang",,Gharimin,,24938192.61,,4/23/2023,Dakwah,Selesai,AMIL_237,
+MUST_324,Mustahik,Muhammad Taqwa,"Jl. Ahmad Yani No.178, Bandung",,Amil|Miskin|Riqab,,11898593.46,,2/1/2023,Pendidikan,Selesai,AMIL_208,
+MUST_325,Mustahik,Ruqayyah Nur,"Jl. Merdeka No.14, Palembang",,IbnuSabil|Gharimin|Amil,,21999411.52,,6/14/2023,Dakwah,Aktif,AMIL_235,
+MUST_326,Mustahik,Asma Rizki,"Jl. Sudirman No.18, Bandung",,IbnuSabil|Riqab|Gharimin,,4064836.815,,7/9/2023,Pendidikan,Selesai,AMIL_229,
+MUST_327,Mustahik,Asma Hidayat,"Jl. Ahmad Yani No.124, Surabaya",,IbnuSabil|Miskin|Gharimin,,7389852.815,,5/8/2024,Pendidikan,Aktif,AMIL_233,
+MUST_328,Mustahik,Zainab Taqwa,"Jl. Ahmad Yani No.64, Surabaya",,Fakir,,4312655.32,,1/6/2024,Pendidikan,Selesai,AMIL_231,
+MUST_329,Mustahik,Fatimah Rahmat,"Jl. Ahmad Yani No.115, Palembang",,Mualaf|Fakir,,18330530.17,,1/18/2024,Kemanusiaan,Aktif,AMIL_245,
+MUST_330,Mustahik,Bilal Barokah,"Jl. Gatot Subroto No.127, Semarang",,Mualaf,,13101430.28,,7/29/2023,Pemberdayaan Ekonomi,Aktif,AMIL_211,
+MUST_331,Mustahik,Zainab Iman,"Jl. Sudirman No.166, Semarang",,Gharimin,,24882728.51,,1/2/2024,Pendidikan,Selesai,AMIL_244,
+MUST_332,Mustahik,Husain Nur,"Jl. Ahmad Yani No.52, Makassar",,Miskin|Fisabilillah|Riqab,,13190555.15,,6/13/2023,Kemanusiaan,Selesai,AMIL_208,
+MUST_333,Mustahik,Umar Nur,"Jl. Sudirman No.56, Makassar",,Amil,,12110559.22,,5/21/2023,Dakwah,Aktif,AMIL_231,
+MUST_334,Mustahik,Hasan Hidayat,"Jl. Merdeka No.169, Surabaya",,Amil|Fakir|Mualaf,,13329892.55,,2/6/2023,Dakwah,Selesai,AMIL_239,
+MUST_335,Mustahik,Khadijah Taqwa,"Jl. Sudirman No.99, Semarang",,Fakir|Miskin|Amil,,3853575.99,,7/15/2023,Pendidikan,Selesai,AMIL_240,
+MUST_336,Mustahik,Aisyah Amin,"Jl. Sudirman No.117, Yogyakarta",,Mualaf|Fakir|Fisabilillah,,1444664.995,,7/31/2023,Pemberdayaan Ekonomi,Selesai,AMIL_230,
+MUST_337,Mustahik,Khadijah Rahmat,"Jl. Ahmad Yani No.65, Makassar",,Fakir,,20726889.04,,6/15/2023,Dakwah,Selesai,AMIL_231,
+MUST_338,Mustahik,Hasan Rahmat,"Jl. Merdeka No.116, Surabaya",,Mualaf|Fisabilillah|Miskin,,697089.745,,1/22/2023,Kemanusiaan,Selesai,AMIL_212,
+MUST_339,Mustahik,Ali Taqwa,"Jl. Ahmad Yani No.100, Medan",,IbnuSabil|Miskin,,19554339.71,,1/7/2024,Kemanusiaan,Aktif,AMIL_216,
+MUST_340,Mustahik,Khadijah Sholeh,"Jl. Sudirman No.102, Bandung",,Mualaf|Miskin|Fisabilillah,,16590183.57,,2/5/2023,Pendidikan,Selesai,AMIL_234,
+MUST_341,Mustahik,Umar Rizki,"Jl. Ahmad Yani No.24, Jakarta",,Fisabilillah,,12540271.86,,4/11/2024,Dakwah,Aktif,AMIL_241,
+MUST_342,Mustahik,Ahmad Sholeh,"Jl. Merdeka No.111, Surabaya",,Mualaf,,2759063.465,,5/6/2023,Dakwah,Selesai,AMIL_227,
+MUST_343,Mustahik,Ruqayyah Sholeh,"Jl. Gatot Subroto No.109, Makassar",,Riqab|Fakir,,22338588.76,,5/22/2023,Kemanusiaan,Selesai,AMIL_250,
+MUST_344,Mustahik,Asma Iman,"Jl. Ahmad Yani No.180, Palembang",,Mualaf,,20763137.93,,4/14/2024,Kesehatan,Selesai,AMIL_226,
+MUST_345,Mustahik,Umar Sholeh,"Jl. Gatot Subroto No.85, Palembang",,Mualaf|Miskin|Amil,,10058153.65,,4/13/2023,Kesehatan,Selesai,AMIL_231,
+MUST_346,Mustahik,Aisyah Nur,"Jl. Merdeka No.169, Palembang",,Fakir,,21213023.3,,2/7/2023,Dakwah,Selesai,AMIL_250,
+MUST_347,Mustahik,Abdullah Rizki,"Jl. Ahmad Yani No.92, Yogyakarta",,Fakir,,12483150.26,,5/19/2023,Kesehatan,Selesai,AMIL_241,
+MUST_348,Mustahik,Husain Sholeh,"Jl. Gatot Subroto No.146, Makassar",,Gharimin|Fisabilillah|Mualaf,,14570135.86,,3/5/2023,Pemberdayaan Ekonomi,Selesai,AMIL_223,
+MUST_349,Mustahik,Bilal Rahmat,"Jl. Merdeka No.25, Surabaya",,IbnuSabil,,10854082,,8/31/2023,Kesehatan,Aktif,AMIL_226,
+MUST_350,Mustahik,Umar Sholeh,"Jl. Sudirman No.105, Makassar",,Amil,,16137195.51,,2/26/2024,Pemberdayaan Ekonomi,Aktif,AMIL_218,
+AMIL_351,Amil,Umar Nur,"Jl. Merdeka No.174, Makassar",,Amil,Pengumpulan,,,3/27/2023,,Aktif,,
+AMIL_352,Amil,Husain Amin,"Jl. Ahmad Yani No.193, Medan",,Amil,Pengumpulan,,,2/15/2023,,Aktif,,
+AMIL_353,Amil,Fatimah Taqwa,"Jl. Sudirman No.171, Makassar",,Amil,Perencanaan,,,12/13/2023,,Aktif,,
+AMIL_354,Amil,Khadijah Iman,"Jl. Ahmad Yani No.179, Semarang",,Amil,Perencanaan,,,7/2/2023,,Aktif,,
+AMIL_355,Amil,Asma Barokah,"Jl. Sudirman No.57, Jakarta",,Amil,Perencanaan,,,7/24/2023,,Aktif,,
+AMIL_356,Amil,Ahmad Barokah,"Jl. Gatot Subroto No.71, Makassar",,Amil,Pendistribusian,,,8/24/2023,,Aktif,,
+AMIL_357,Amil,Asma Rahmat,"Jl. Sudirman No.7, Yogyakarta",,Amil,TataKelolaKeuangan,,,1/26/2024,,Aktif,,
+AMIL_358,Amil,Maryam Hidayat,"Jl. Sudirman No.140, Makassar",,Amil,Pengumpulan,,,4/4/2023,,Aktif,,
+AMIL_359,Amil,Ali Iman,"Jl. Sudirman No.65, Yogyakarta",,Amil,TataKelolaKeuangan,,,1/17/2023,,Aktif,,
+AMIL_360,Amil,Husain Barokah,"Jl. Ahmad Yani No.36, Medan",,Amil,TataKelolaKeuangan,,,1/13/2024,,Aktif,,
+AMIL_361,Amil,Bilal Amin,"Jl. Merdeka No.49, Makassar",,Amil,Pengumpulan,,,8/27/2023,,Aktif,,
+AMIL_362,Amil,Umar Sholeh,"Jl. Gatot Subroto No.2, Medan",,Amil,Perencanaan,,,4/1/2023,,Aktif,,
+AMIL_363,Amil,Abdullah Taqwa,"Jl. Ahmad Yani No.177, Yogyakarta",,Amil,Pendistribusian,,,11/29/2023,,Aktif,,
+AMIL_364,Amil,Ruqayyah Hidayat,"Jl. Merdeka No.46, Surabaya",,Amil,TataKelolaKeuangan,,,2/29/2024,,Aktif,,
+AMIL_365,Amil,Ahmad Barokah,"Jl. Ahmad Yani No.109, Surabaya",,Amil,Pengumpulan,,,7/31/2023,,Aktif,,
+AMIL_366,Amil,Abdullah Rizki,"Jl. Merdeka No.109, Yogyakarta",,Amil,Pendistribusian,,,8/4/2023,,Aktif,,
+AMIL_367,Amil,Asma Nur,"Jl. Ahmad Yani No.59, Medan",,Amil,TataKelolaKeuangan,,,10/6/2023,,Aktif,,
+AMIL_368,Amil,Muhammad Barokah,"Jl. Gatot Subroto No.148, Jakarta",,Amil,Perencanaan,,,7/21/2023,,Aktif,,
+AMIL_369,Amil,Hasan Amin,"Jl. Merdeka No.48, Bandung",,Amil,Pengumpulan,,,2/1/2024,,Aktif,,
+AMIL_370,Amil,Zainab Taqwa,"Jl. Merdeka No.149, Medan",,Amil,TataKelolaKeuangan,,,3/17/2023,,Aktif,,
+AMIL_371,Amil,Muhammad Hidayat,"Jl. Sudirman No.112, Yogyakarta",,Amil,Pengumpulan,,,9/1/2023,,Aktif,,
+AMIL_372,Amil,Zainab Hidayat,"Jl. Gatot Subroto No.68, Semarang",,Amil,Pendistribusian,,,2/25/2024,,Aktif,,
+AMIL_373,Amil,Maryam Nur,"Jl. Sudirman No.115, Palembang",,Amil,Pendistribusian,,,3/6/2023,,Aktif,,
+AMIL_374,Amil,Ahmad Rahmat,"Jl. Sudirman No.84, Bandung",,Amil,Perencanaan,,,2/11/2023,,Aktif,,
+AMIL_375,Amil,Hasan Amin,"Jl. Merdeka No.42, Palembang",,Amil,Pendistribusian,,,4/14/2023,,Aktif,,
+AMIL_376,Amil,Ruqayyah Iman,"Jl. Ahmad Yani No.107, Surabaya",,Amil,Pendistribusian,,,7/19/2023,,Aktif,,
+AMIL_377,Amil,Khadijah Rahmat,"Jl. Merdeka No.138, Medan",,Amil,Pendistribusian,,,6/6/2023,,Aktif,,
+AMIL_378,Amil,Umar Amin,"Jl. Merdeka No.200, Bandung",,Amil,TataKelolaKeuangan,,,5/12/2023,,Aktif,,
+AMIL_379,Amil,Husain Nur,"Jl. Merdeka No.109, Palembang",,Amil,TataKelolaKeuangan,,,9/20/2023,,Aktif,,
+AMIL_380,Amil,Fatimah Amin,"Jl. Gatot Subroto No.94, Jakarta",,Amil,Pengumpulan,,,4/30/2023,,Aktif,,
+AMIL_381,Amil,Ahmad Barokah,"Jl. Gatot Subroto No.168, Makassar",,Amil,Pengumpulan,,,12/30/2023,,Aktif,,
+AMIL_382,Amil,Khadijah Barokah,"Jl. Gatot Subroto No.184, Makassar",,Amil,Pengumpulan,,,2/11/2023,,Aktif,,
+AMIL_383,Amil,Ali Taqwa,"Jl. Ahmad Yani No.39, Surabaya",,Amil,Perencanaan,,,10/9/2023,,Aktif,,
+AMIL_384,Amil,Asma Rahmat,"Jl. Gatot Subroto No.19, Semarang",,Amil,TataKelolaKeuangan,,,12/4/2023,,Aktif,,
+AMIL_385,Amil,Muhammad Barokah,"Jl. Sudirman No.146, Yogyakarta",,Amil,Pendistribusian,,,11/30/2023,,Aktif,,
+AMIL_386,Amil,Aisyah Amin,"Jl. Sudirman No.112, Yogyakarta",,Amil,Perencanaan,,,11/17/2023,,Aktif,,
+AMIL_387,Amil,Maryam Taqwa,"Jl. Sudirman No.23, Palembang",,Amil,TataKelolaKeuangan,,,10/31/2023,,Aktif,,
+AMIL_388,Amil,Muhammad Taqwa,"Jl. Ahmad Yani No.66, Palembang",,Amil,Pendistribusian,,,10/27/2023,,Aktif,,
+AMIL_389,Amil,Ali Hidayat,"Jl. Gatot Subroto No.50, Palembang",,Amil,Pendistribusian,,,4/9/2024,,Aktif,,
+AMIL_390,Amil,Fatimah Barokah,"Jl. Ahmad Yani No.141, Bandung",,Amil,Pendistribusian,,,3/21/2024,,Aktif,,
+AMIL_391,Amil,Zainab Iman,"Jl. Merdeka No.182, Bandung",,Amil,Perencanaan,,,1/25/2024,,Aktif,,
+AMIL_392,Amil,Ruqayyah Iman,"Jl. Gatot Subroto No.74, Jakarta",,Amil,TataKelolaKeuangan,,,8/16/2023,,Aktif,,
+AMIL_393,Amil,Ahmad Sholeh,"Jl. Ahmad Yani No.16, Surabaya",,Amil,Pendistribusian,,,7/14/2023,,Aktif,,
+AMIL_394,Amil,Umar Rizki,"Jl. Ahmad Yani No.84, Bandung",,Amil,Perencanaan,,,9/7/2023,,Aktif,,
+AMIL_395,Amil,Aisyah Taqwa,"Jl. Ahmad Yani No.178, Bandung",,Amil,Pengumpulan,,,1/6/2023,,Aktif,,
+AMIL_396,Amil,Bilal Barokah,"Jl. Sudirman No.44, Medan",,Amil,Pengumpulan,,,1/4/2023,,Aktif,,
+AMIL_397,Amil,Abdullah Barokah,"Jl. Ahmad Yani No.146, Medan",,Amil,Perencanaan,,,4/20/2024,,Aktif,,
+AMIL_398,Amil,Zainab Barokah,"Jl. Gatot Subroto No.50, Medan",,Amil,TataKelolaKeuangan,,,4/6/2023,,Aktif,,
+AMIL_399,Amil,Asma Hidayat,"Jl. Ahmad Yani No.11, Semarang",,Amil,TataKelolaKeuangan,,,4/22/2024,,Aktif,,
+AMIL_400,Amil,Asma Rizki,"Jl. Gatot Subroto No.153, Surabaya",,Amil,Pendistribusian,,,1/4/2023,,Aktif,,
+PROG_401,Program,Pendidikan,,,,Pendistribusian,274396704.3,,5/18/2023,,Selesai,AMIL_240,MUST_251|MUST_285|MUST_264|MUST_227|MUST_216|MUST_325
+PROG_402,Program,Kesehatan,,,,Pendistribusian,201046792.1,,11/3/2023,,Selesai,AMIL_238,MUST_313|MUST_212|MUST_204|MUST_222|MUST_211|MUST_226
+PROG_403,Program,Kemanusiaan,,,,Pendistribusian,360478357.7,,6/16/2023,,Aktif,AMIL_212,MUST_296|MUST_310|MUST_323|MUST_294|MUST_254|MUST_268|MUST_343|MUST_290
+PROG_404,Program,Kemanusiaan,,,,Pendistribusian,333543417.5,,2/8/2024,,Proses,AMIL_227,MUST_279|MUST_304|MUST_222|MUST_267|MUST_340|MUST_300|MUST_255|MUST_223|MUST_291|MUST_233|MUST_288|MUST_292|MUST_229|MUST_218|MUST_217|MUST_234|MUST_249|MUST_262|MUST_257|MUST_322
+PROG_405,Program,Pendidikan,,,,Pendistribusian,262319027.9,,4/25/2023,,Tertunda,AMIL_239,MUST_269|MUST_226|MUST_221|MUST_273|MUST_302|MUST_221|MUST_338|MUST_207|MUST_207|MUST_291|MUST_337|MUST_295|MUST_289|MUST_279|MUST_242|MUST_314
+PROG_406,Program,Kesehatan,,,,Pendistribusian,91351452,,11/12/2023,,Selesai,AMIL_226,MUST_288|MUST_238|MUST_229|MUST_303|MUST_257|MUST_233|MUST_348|MUST_297|MUST_205|MUST_334|MUST_239|MUST_228|MUST_290|MUST_205|MUST_349|MUST_255|MUST_300|MUST_345
+PROG_407,Program,Kesehatan,,,,Pendistribusian,313136373.5,,6/29/2023,,Tertunda,AMIL_219,MUST_303|MUST_325|MUST_269|MUST_284|MUST_260|MUST_238|MUST_284|MUST_204|MUST_300|MUST_220|MUST_349|MUST_229|MUST_279|MUST_299|MUST_231|MUST_226|MUST_267
+PROG_408,Program,Kesehatan,,,,Pendistribusian,188614261.1,,2/15/2024,,Proses,AMIL_250,MUST_345|MUST_214|MUST_249|MUST_275|MUST_330|MUST_298|MUST_273|MUST_232|MUST_229|MUST_205|MUST_212|MUST_321|MUST_266
+PROG_409,Program,Dakwah,,,,Pendistribusian,148405303.2,,12/21/2023,,Selesai,AMIL_213,MUST_270|MUST_275|MUST_348|MUST_323|MUST_202|MUST_223|MUST_302|MUST_263|MUST_318|MUST_304
+PROG_410,Program,Kemanusiaan,,,,Pendistribusian,126889296.5,,3/28/2023,,Aktif,AMIL_223,MUST_276|MUST_299|MUST_339|MUST_337|MUST_303|MUST_248|MUST_290|MUST_263
+PROG_411,Program,Pendidikan,,,,Pendistribusian,466971453.1,,6/21/2023,,Proses,AMIL_227,MUST_276|MUST_324|MUST_346|MUST_203|MUST_296|MUST_243|MUST_211|MUST_319|MUST_227|MUST_244|MUST_347|MUST_293|MUST_217|MUST_236|MUST_212|MUST_314|MUST_276|MUST_220|MUST_326|MUST_233
+PROG_412,Program,Kesehatan,,,,Pendistribusian,435250867.5,,8/23/2023,,Proses,AMIL_245,MUST_263|MUST_250|MUST_267|MUST_340|MUST_242|MUST_244
+PROG_413,Program,Pemberdayaan Ekonomi,,,,Pendistribusian,218829964.5,,5/31/2023,,Tertunda,AMIL_203,MUST_349|MUST_348|MUST_265|MUST_259|MUST_319|MUST_319|MUST_202|MUST_299|MUST_331|MUST_220|MUST_205
+PROG_414,Program,Kemanusiaan,,,,Pendistribusian,249479858.7,,1/2/2024,,Selesai,AMIL_250,MUST_293|MUST_348|MUST_250|MUST_296|MUST_343|MUST_344|MUST_302|MUST_329|MUST_320|MUST_346|MUST_251|MUST_260|MUST_206|MUST_223|MUST_291|MUST_271|MUST_207|MUST_247|MUST_345
+PROG_415,Program,Dakwah,,,,Pendistribusian,381569992.6,,2/20/2023,,Proses,AMIL_209,MUST_278|MUST_318|MUST_231|MUST_245|MUST_278|MUST_238|MUST_242|MUST_294|MUST_250|MUST_340|MUST_205|MUST_276|MUST_205|MUST_217|MUST_233|MUST_286|MUST_314
+PROG_416,Program,Kemanusiaan,,,,Pendistribusian,404154185.2,,4/22/2024,,Selesai,AMIL_241,MUST_317|MUST_248|MUST_308|MUST_215|MUST_234|MUST_258|MUST_209|MUST_264|MUST_236|MUST_346|MUST_325|MUST_294|MUST_334|MUST_227|MUST_325
+PROG_417,Program,Kesehatan,,,,Pendistribusian,156426399,,6/15/2023,,Aktif,AMIL_204,MUST_314|MUST_291|MUST_234|MUST_216|MUST_308|MUST_235|MUST_234
+PROG_418,Program,Pendidikan,,,,Pendistribusian,298521504.2,,2/20/2023,,Selesai,AMIL_239,MUST_235|MUST_339|MUST_261|MUST_253|MUST_280|MUST_268|MUST_205|MUST_205|MUST_208
+PROG_419,Program,Pendidikan,,,,Pendistribusian,118606032.4,,11/18/2023,,Proses,AMIL_205,MUST_304|MUST_216|MUST_329|MUST_283|MUST_337|MUST_267|MUST_337|MUST_212|MUST_308|MUST_255
+PROG_420,Program,Kesehatan,,,,Pendistribusian,488338809.6,,11/27/2023,,Proses,AMIL_214,MUST_227|MUST_246|MUST_305|MUST_326|MUST_270|MUST_214|MUST_323|MUST_295|MUST_310|MUST_246|MUST_259|MUST_250|MUST_208
+PROG_421,Program,Dakwah,,,,Pendistribusian,257278890.1,,5/27/2023,,Selesai,AMIL_218,MUST_204|MUST_275|MUST_308|MUST_322|MUST_261|MUST_210|MUST_230|MUST_316|MUST_289|MUST_319|MUST_349
+PROG_422,Program,Pemberdayaan Ekonomi,,,,Pendistribusian,399693748.4,,12/3/2023,,Tertunda,AMIL_247,MUST_274|MUST_202|MUST_259|MUST_243|MUST_275|MUST_209|MUST_304|MUST_346|MUST_235|MUST_222|MUST_217|MUST_271
+PROG_423,Program,Kemanusiaan,,,,Pendistribusian,439745786.7,,8/9/2023,,Aktif,AMIL_238,MUST_334|MUST_240|MUST_202|MUST_227|MUST_237|MUST_248|MUST_288|MUST_242|MUST_292|MUST_209|MUST_283|MUST_250
+PROG_424,Program,Dakwah,,,,Pendistribusian,19049581.6,,10/17/2023,,Proses,AMIL_220,MUST_266|MUST_265|MUST_251|MUST_301|MUST_270|MUST_242|MUST_256|MUST_317|MUST_207
+PROG_425,Program,Pemberdayaan Ekonomi,,,,Pendistribusian,213575927.9,,8/11/2023,,Selesai,AMIL_245,MUST_348|MUST_222|MUST_337|MUST_303|MUST_204|MUST_264|MUST_235|MUST_238|MUST_343|MUST_301|MUST_337|MUST_324|MUST_248|MUST_345|MUST_340
+PROG_426,Program,Kemanusiaan,,,,Pendistribusian,158906102.7,,6/24/2023,,Proses,AMIL_244,MUST_218|MUST_322|MUST_225|MUST_226|MUST_229|MUST_244|MUST_230
+PROG_427,Program,Dakwah,,,,Pendistribusian,459276632.5,,7/2/2023,,Selesai,AMIL_237,MUST_349|MUST_256|MUST_210|MUST_221|MUST_227|MUST_337|MUST_270|MUST_274|MUST_313|MUST_245|MUST_324|MUST_317|MUST_332|MUST_265|MUST_242|MUST_344|MUST_261|MUST_345|MUST_201
+PROG_428,Program,Kesehatan,,,,Pendistribusian,147580466.7,,8/19/2023,,Aktif,AMIL_223,MUST_252|MUST_239|MUST_226|MUST_336|MUST_234|MUST_230|MUST_280|MUST_202|MUST_202|MUST_315|MUST_213
+PROG_429,Program,Kemanusiaan,,,,Pendistribusian,379537681.5,,9/29/2023,,Selesai,AMIL_234,MUST_270|MUST_332|MUST_280|MUST_334|MUST_241|MUST_216|MUST_224|MUST_312|MUST_212|MUST_212|MUST_309|MUST_202
+PROG_430,Program,Pemberdayaan Ekonomi,,,,Pendistribusian,288409400.6,,5/14/2023,,Tertunda,AMIL_211,MUST_248|MUST_225|MUST_341|MUST_204|MUST_222|MUST_332|MUST_293
+PROG_431,Program,Kesehatan,,,,Pendistribusian,277311715,,4/19/2023,,Selesai,AMIL_227,MUST_314|MUST_235|MUST_318|MUST_284|MUST_211|MUST_347|MUST_346|MUST_214|MUST_303|MUST_296|MUST_323
+PROG_432,Program,Pemberdayaan Ekonomi,,,,Pendistribusian,165621820.9,,9/19/2023,,Tertunda,AMIL_213,MUST_307|MUST_239|MUST_331|MUST_228|MUST_242|MUST_295|MUST_296|MUST_286|MUST_308|MUST_236|MUST_268
+PROG_433,Program,Kemanusiaan,,,,Pendistribusian,18469542.6,,5/14/2024,,Proses,AMIL_210,MUST_265|MUST_201|MUST_265|MUST_333|MUST_348|MUST_349
+PROG_434,Program,Kesehatan,,,,Pendistribusian,459352638.5,,2/19/2023,,Aktif,AMIL_226,MUST_285|MUST_336|MUST_339|MUST_302|MUST_286|MUST_350|MUST_321|MUST_341
+PROG_435,Program,Pendidikan,,,,Pendistribusian,150491411.1,,2/19/2023,,Tertunda,AMIL_220,MUST_247|MUST_220|MUST_285|MUST_321|MUST_304|MUST_272|MUST_289|MUST_252|MUST_324|MUST_238|MUST_337|MUST_210|MUST_284|MUST_343
+PROG_436,Program,Pemberdayaan Ekonomi,,,,Pendistribusian,119359588.5,,11/16/2023,,Aktif,AMIL_248,MUST_237|MUST_219|MUST_326|MUST_325|MUST_208|MUST_313|MUST_261|MUST_267|MUST_314|MUST_307|MUST_316|MUST_306|MUST_325|MUST_291|MUST_319|MUST_317|MUST_277|MUST_294|MUST_258|MUST_302
+PROG_437,Program,Dakwah,,,,Pendistribusian,205720977,,3/12/2023,,Aktif,AMIL_223,MUST_211|MUST_203|MUST_308|MUST_293|MUST_324|MUST_274|MUST_349|MUST_254
+PROG_438,Program,Pendidikan,,,,Pendistribusian,351685176.3,,7/16/2023,,Tertunda,AMIL_219,MUST_279|MUST_301|MUST_282|MUST_328|MUST_275|MUST_244
+PROG_439,Program,Pendidikan,,,,Pendistribusian,146292438.4,,11/16/2023,,Aktif,AMIL_202,MUST_215|MUST_265|MUST_204|MUST_253|MUST_240|MUST_333|MUST_270|MUST_296|MUST_306|MUST_326|MUST_241|MUST_231|MUST_307|MUST_248|MUST_250|MUST_235|MUST_281|MUST_219|MUST_214
+PROG_440,Program,Pemberdayaan Ekonomi,,,,Pendistribusian,144744813.1,,7/1/2023,,Tertunda,AMIL_204,MUST_305|MUST_224|MUST_349|MUST_338|MUST_333|MUST_249|MUST_253|MUST_302|MUST_301|MUST_243|MUST_255|MUST_282|MUST_305|MUST_232|MUST_260
+PROG_441,Program,Pendidikan,,,,Pendistribusian,471850979,,6/18/2023,,Selesai,AMIL_231,MUST_259|MUST_267|MUST_279|MUST_334|MUST_283|MUST_259|MUST_274|MUST_273|MUST_217|MUST_270|MUST_274|MUST_234|MUST_288
+PROG_442,Program,Pendidikan,,,,Pendistribusian,85940667,,3/9/2023,,Proses,AMIL_205,MUST_350|MUST_213|MUST_202|MUST_327|MUST_273|MUST_256|MUST_201|MUST_262|MUST_266|MUST_316|MUST_326|MUST_228
+PROG_443,Program,Pemberdayaan Ekonomi,,,,Pendistribusian,489384630.1,,3/29/2023,,Aktif,AMIL_209,MUST_257|MUST_343|MUST_270|MUST_276|MUST_219|MUST_247|MUST_270|MUST_221|MUST_203
+PROG_444,Program,Pemberdayaan Ekonomi,,,,Pendistribusian,333132133.6,,8/14/2023,,Aktif,AMIL_207,MUST_300|MUST_293|MUST_294|MUST_326|MUST_220|MUST_273|MUST_292|MUST_318|MUST_336|MUST_306|MUST_315|MUST_321|MUST_255|MUST_289|MUST_325|MUST_295|MUST_342|MUST_309|MUST_252
+PROG_445,Program,Kemanusiaan,,,,Pendistribusian,24680635.7,,3/19/2024,,Aktif,AMIL_221,MUST_255|MUST_266|MUST_330|MUST_291|MUST_228|MUST_264|MUST_300|MUST_335|MUST_311|MUST_307|MUST_311|MUST_220|MUST_298|MUST_216|MUST_326|MUST_254|MUST_287|MUST_325
+PROG_446,Program,Kemanusiaan,,,,Pendistribusian,176234940.2,,5/21/2023,,Proses,AMIL_211,MUST_317|MUST_334|MUST_311|MUST_292|MUST_275|MUST_276|MUST_210|MUST_331|MUST_290|MUST_241|MUST_233|MUST_304|MUST_267|MUST_261|MUST_311|MUST_267|MUST_220|MUST_307|MUST_245|MUST_293
+PROG_447,Program,Kemanusiaan,,,,Pendistribusian,294439264.3,,2/5/2024,,Proses,AMIL_213,MUST_334|MUST_283|MUST_307|MUST_230|MUST_264
+PROG_448,Program,Pendidikan,,,,Pendistribusian,414999835.1,,6/12/2023,,Proses,AMIL_226,MUST_338|MUST_241|MUST_290|MUST_288|MUST_229|MUST_309|MUST_310|MUST_255|MUST_247|MUST_265|MUST_275|MUST_316|MUST_235|MUST_279|MUST_276|MUST_214|MUST_306|MUST_201
+PROG_449,Program,Kesehatan,,,,Pendistribusian,380465242.2,,9/23/2023,,Tertunda,AMIL_228,MUST_276|MUST_299|MUST_208|MUST_246|MUST_318|MUST_326|MUST_237|MUST_217|MUST_340|MUST_326|MUST_350|MUST_243|MUST_308
+PROG_450,Program,Pendidikan,,,,Pendistribusian,295060064.9,,9/9/2023,,Proses,AMIL_226,MUST_288|MUST_332|MUST_241|MUST_259|MUST_226|MUST_232|MUST_289|MUST_237|MUST_296|MUST_270|MUST_266|MUST_248|MUST_313|MUST_206|MUST_310|MUST_219|MUST_326|MUST_228|MUST_311
+PROG_451,Program,Pemberdayaan Ekonomi,,,,Pendistribusian,165335400.7,,11/3/2023,,Proses,AMIL_247,MUST_246|MUST_349|MUST_208|MUST_208|MUST_271|MUST_283|MUST_319|MUST_325|MUST_342|MUST_241|MUST_327|MUST_215|MUST_275|MUST_239|MUST_229|MUST_329|MUST_247|MUST_292|MUST_288
+PROG_452,Program,Dakwah,,,,Pendistribusian,265418124.6,,2/17/2023,,Tertunda,AMIL_240,MUST_317|MUST_331|MUST_253|MUST_322|MUST_344
+PROG_453,Program,Dakwah,,,,Pendistribusian,162066609.8,,4/17/2024,,Proses,AMIL_202,MUST_258|MUST_230|MUST_263|MUST_331|MUST_313|MUST_325|MUST_261|MUST_249|MUST_269|MUST_321|MUST_265|MUST_253|MUST_241|MUST_292|MUST_314
+PROG_454,Program,Kesehatan,,,,Pendistribusian,54139786.7,,4/23/2024,,Selesai,AMIL_231,MUST_347|MUST_251|MUST_333|MUST_344|MUST_288|MUST_320|MUST_303|MUST_208
+PROG_455,Program,Kemanusiaan,,,,Pendistribusian,479569211.1,,12/18/2023,,Proses,AMIL_224,MUST_281|MUST_332|MUST_250|MUST_268|MUST_248|MUST_345|MUST_289|MUST_295|MUST_224
+PROG_456,Program,Pendidikan,,,,Pendistribusian,390882646,,3/17/2023,,Selesai,AMIL_204,MUST_267|MUST_314|MUST_330|MUST_251|MUST_287|MUST_307|MUST_279|MUST_342|MUST_348|MUST_205|MUST_301|MUST_245|MUST_312
+PROG_457,Program,Kemanusiaan,,,,Pendistribusian,114940926.5,,3/5/2023,,Selesai,AMIL_207,MUST_285|MUST_334|MUST_301|MUST_290|MUST_288|MUST_247|MUST_238|MUST_328|MUST_296|MUST_283|MUST_215|MUST_308|MUST_328
+PROG_458,Program,Pemberdayaan Ekonomi,,,,Pendistribusian,259053444.5,,4/15/2023,,Aktif,AMIL_211,MUST_279|MUST_243|MUST_303|MUST_234|MUST_349|MUST_249
+PROG_459,Program,Pendidikan,,,,Pendistribusian,398079660.1,,3/22/2023,,Proses,AMIL_211,MUST_334|MUST_332|MUST_313|MUST_226|MUST_212|MUST_226|MUST_319|MUST_248|MUST_213
+PROG_460,Program,Pendidikan,,,,Pendistribusian,198003326.8,,10/15/2023,,Proses,AMIL_240,MUST_238|MUST_232|MUST_263|MUST_275|MUST_240|MUST_244|MUST_260|MUST_280|MUST_229|MUST_246|MUST_210|MUST_318|MUST_292|MUST_302|MUST_285|MUST_214|MUST_290|MUST_318|MUST_239|MUST_281
+PROG_461,Program,Pendidikan,,,,Pendistribusian,11857755.3,,3/12/2023,,Selesai,AMIL_215,MUST_347|MUST_344|MUST_235|MUST_318|MUST_298|MUST_308|MUST_238|MUST_320|MUST_314|MUST_213|MUST_293|MUST_324|MUST_323|MUST_272|MUST_208|MUST_322|MUST_296|MUST_234|MUST_295
+PROG_462,Program,Dakwah,,,,Pendistribusian,301612405.2,,4/20/2023,,Selesai,AMIL_205,MUST_214|MUST_203|MUST_272|MUST_261|MUST_295|MUST_224|MUST_232|MUST_310|MUST_214|MUST_207|MUST_243|MUST_261|MUST_210|MUST_337
+PROG_463,Program,Kemanusiaan,,,,Pendistribusian,468255647.5,,5/6/2023,,Selesai,AMIL_239,MUST_285|MUST_292|MUST_243|MUST_240|MUST_289|MUST_347|MUST_260|MUST_347|MUST_253|MUST_205|MUST_215|MUST_322|MUST_201|MUST_212|MUST_341|MUST_245|MUST_259|MUST_202|MUST_264
+PROG_464,Program,Pemberdayaan Ekonomi,,,,Pendistribusian,390687597.8,,2/25/2023,,Selesai,AMIL_215,MUST_308|MUST_208|MUST_211|MUST_311|MUST_287|MUST_244|MUST_285|MUST_225|MUST_213|MUST_272|MUST_208|MUST_310|MUST_325|MUST_268|MUST_299|MUST_273|MUST_217|MUST_336
+PROG_465,Program,Kemanusiaan,,,,Pendistribusian,318362965.6,,1/25/2024,,Proses,AMIL_247,MUST_267|MUST_208|MUST_275|MUST_292|MUST_272|MUST_304|MUST_204|MUST_269
+PROG_466,Program,Pemberdayaan Ekonomi,,,,Pendistribusian,168925579.8,,2/1/2024,,Selesai,AMIL_241,MUST_318|MUST_285|MUST_293|MUST_304|MUST_276|MUST_221|MUST_249|MUST_260|MUST_279|MUST_270|MUST_301|MUST_339|MUST_221|MUST_210
+PROG_467,Program,Dakwah,,,,Pendistribusian,210238001.6,,2/22/2024,,Selesai,AMIL_207,MUST_206|MUST_305|MUST_319|MUST_313|MUST_218|MUST_321|MUST_294
+PROG_468,Program,Kemanusiaan,,,,Pendistribusian,294225344.9,,4/3/2023,,Selesai,AMIL_205,MUST_205|MUST_292|MUST_322|MUST_217|MUST_342|MUST_222|MUST_293|MUST_243|MUST_296|MUST_332|MUST_270|MUST_339|MUST_310|MUST_251|MUST_347|MUST_294|MUST_337|MUST_308|MUST_309|MUST_333
+PROG_469,Program,Kesehatan,,,,Pendistribusian,134600867.2,,1/11/2024,,Selesai,AMIL_222,MUST_264|MUST_229|MUST_303|MUST_311|MUST_275|MUST_245|MUST_218|MUST_275|MUST_253|MUST_303|MUST_243
+PROG_470,Program,Pemberdayaan Ekonomi,,,,Pendistribusian,133775640.8,,5/25/2023,,Aktif,AMIL_227,MUST_296|MUST_308|MUST_330|MUST_266|MUST_347|MUST_318
+PROG_471,Program,Pemberdayaan Ekonomi,,,,Pendistribusian,315496942.9,,3/7/2024,,Aktif,AMIL_218,MUST_328|MUST_222|MUST_325|MUST_283|MUST_335|MUST_226|MUST_201|MUST_259|MUST_222|MUST_212|MUST_346
+PROG_472,Program,Dakwah,,,,Pendistribusian,271445703.8,,8/4/2023,,Selesai,AMIL_229,MUST_233|MUST_284|MUST_267|MUST_324|MUST_346|MUST_246|MUST_312
+PROG_473,Program,Kemanusiaan,,,,Pendistribusian,46761660.8,,2/28/2023,,Tertunda,AMIL_231,MUST_327|MUST_259|MUST_336|MUST_262|MUST_265
+PROG_474,Program,Dakwah,,,,Pendistribusian,389994992.6,,5/6/2023,,Proses,AMIL_234,MUST_203|MUST_245|MUST_219|MUST_246|MUST_204|MUST_315|MUST_260|MUST_331|MUST_276|MUST_291|MUST_323|MUST_260|MUST_331|MUST_302|MUST_339
+PROG_475,Program,Kesehatan,,,,Pendistribusian,444904659.7,,7/30/2023,,Selesai,AMIL_217,MUST_268|MUST_348|MUST_286|MUST_296|MUST_332|MUST_269|MUST_276|MUST_345|MUST_253|MUST_270|MUST_209|MUST_236
+PROG_476,Program,Pendidikan,,,,Pendistribusian,101981541.4,,1/6/2023,,Tertunda,AMIL_206,MUST_299|MUST_210|MUST_221|MUST_232|MUST_273|MUST_266|MUST_286|MUST_284|MUST_334|MUST_213|MUST_254|MUST_344|MUST_315|MUST_326|MUST_266|MUST_317|MUST_317|MUST_345
+PROG_477,Program,Dakwah,,,,Pendistribusian,41249691.5,,4/19/2023,,Aktif,AMIL_227,MUST_213|MUST_292|MUST_299|MUST_259|MUST_207|MUST_290|MUST_209|MUST_236|MUST_258|MUST_213|MUST_280|MUST_300|MUST_273|MUST_314|MUST_292|MUST_321
+PROG_478,Program,Kesehatan,,,,Pendistribusian,240048580.3,,10/19/2023,,Proses,AMIL_208,MUST_252|MUST_272|MUST_339|MUST_288|MUST_303|MUST_302|MUST_233
+PROG_479,Program,Pendidikan,,,,Pendistribusian,158358755.5,,7/14/2023,,Selesai,AMIL_247,MUST_305|MUST_324|MUST_240|MUST_247|MUST_330|MUST_218|MUST_349|MUST_280|MUST_250
+PROG_480,Program,Pemberdayaan Ekonomi,,,,Pendistribusian,212679155,,1/15/2023,,Selesai,AMIL_213,MUST_325|MUST_202|MUST_225|MUST_283|MUST_228|MUST_217|MUST_261|MUST_277|MUST_337|MUST_269|MUST_255|MUST_226|MUST_226
+PROG_481,Program,Pemberdayaan Ekonomi,,,,Pendistribusian,390756017.9,,4/2/2023,,Proses,AMIL_211,MUST_349|MUST_205|MUST_336|MUST_301|MUST_314|MUST_283|MUST_313|MUST_338|MUST_245|MUST_344|MUST_276|MUST_330|MUST_256|MUST_320|MUST_256|MUST_345|MUST_258
+PROG_482,Program,Pemberdayaan Ekonomi,,,,Pendistribusian,465295423.5,,11/6/2023,,Tertunda,AMIL_233,MUST_268|MUST_332|MUST_326|MUST_303|MUST_264|MUST_321|MUST_217|MUST_285|MUST_271|MUST_349
+PROG_483,Program,Kemanusiaan,,,,Pendistribusian,398112229.9,,4/25/2024,,Tertunda,AMIL_249,MUST_336|MUST_275|MUST_261|MUST_269|MUST_342|MUST_298|MUST_219|MUST_321|MUST_252|MUST_272|MUST_326|MUST_305|MUST_315|MUST_278|MUST_300|MUST_334|MUST_272
+PROG_484,Program,Pendidikan,,,,Pendistribusian,120115184.7,,7/18/2023,,Proses,AMIL_208,MUST_292|MUST_316|MUST_250|MUST_342|MUST_245|MUST_305|MUST_242|MUST_257|MUST_342|MUST_283|MUST_307|MUST_312|MUST_303|MUST_346|MUST_245|MUST_313|MUST_300|MUST_312|MUST_250|MUST_349
+PROG_485,Program,Pendidikan,,,,Pendistribusian,497836606.8,,2/11/2023,,Selesai,AMIL_216,MUST_219|MUST_333|MUST_287|MUST_266|MUST_225|MUST_244|MUST_298
+PROG_486,Program,Pemberdayaan Ekonomi,,,,Pendistribusian,162212526.9,,4/27/2024,,Aktif,AMIL_211,MUST_318|MUST_245|MUST_283|MUST_206|MUST_292|MUST_202|MUST_280
+PROG_487,Program,Dakwah,,,,Pendistribusian,135506621.2,,2/27/2023,,Tertunda,AMIL_210,MUST_263|MUST_341|MUST_332|MUST_300|MUST_207|MUST_250|MUST_242|MUST_225|MUST_224
+PROG_488,Program,Pemberdayaan Ekonomi,,,,Pendistribusian,106170912.6,,7/30/2023,,Proses,AMIL_210,MUST_335|MUST_232|MUST_244|MUST_303|MUST_337|MUST_242|MUST_210|MUST_322|MUST_329|MUST_221|MUST_258|MUST_249|MUST_344|MUST_269|MUST_314|MUST_236
+PROG_489,Program,Pemberdayaan Ekonomi,,,,Pendistribusian,364115670.2,,3/8/2023,,Proses,AMIL_217,MUST_291|MUST_275|MUST_292|MUST_327|MUST_337|MUST_283|MUST_283|MUST_203|MUST_219|MUST_310|MUST_337|MUST_326|MUST_273|MUST_234|MUST_254|MUST_233|MUST_327|MUST_225|MUST_305
+PROG_490,Program,Kemanusiaan,,,,Pendistribusian,316882858.6,,4/27/2024,,Tertunda,AMIL_206,MUST_224|MUST_227|MUST_279|MUST_317|MUST_234|MUST_301|MUST_282|MUST_264|MUST_229
+PROG_491,Program,Pemberdayaan Ekonomi,,,,Pendistribusian,460381389.7,,10/4/2023,,Tertunda,AMIL_245,MUST_328|MUST_341|MUST_233|MUST_270|MUST_244|MUST_329|MUST_227|MUST_299|MUST_222|MUST_290|MUST_292|MUST_312|MUST_298|MUST_307|MUST_240
+PROG_492,Program,Kemanusiaan,,,,Pendistribusian,238279039.7,,2/20/2023,,Proses,AMIL_233,MUST_284|MUST_205|MUST_311|MUST_295|MUST_230|MUST_263|MUST_273|MUST_333|MUST_335|MUST_263|MUST_213|MUST_258|MUST_216|MUST_253|MUST_233
+PROG_493,Program,Pendidikan,,,,Pendistribusian,143108131.7,,5/9/2023,,Proses,AMIL_226,MUST_224|MUST_290|MUST_203|MUST_301|MUST_341|MUST_317|MUST_295|MUST_238|MUST_246|MUST_301|MUST_201|MUST_339
+PROG_494,Program,Pemberdayaan Ekonomi,,,,Pendistribusian,151462339.7,,1/25/2024,,Aktif,AMIL_225,MUST_249|MUST_279|MUST_250|MUST_252|MUST_324|MUST_212|MUST_259|MUST_273|MUST_229|MUST_327|MUST_267|MUST_317|MUST_349|MUST_247|MUST_221|MUST_234|MUST_237|MUST_233|MUST_244|MUST_329
+PROG_495,Program,Pemberdayaan Ekonomi,,,,Pendistribusian,312229269.2,,3/31/2023,,Aktif,AMIL_231,MUST_319|MUST_259|MUST_211|MUST_297|MUST_350|MUST_209|MUST_274|MUST_285|MUST_212|MUST_312|MUST_329|MUST_334|MUST_261|MUST_347|MUST_283
+PROG_496,Program,Dakwah,,,,Pendistribusian,230900632.8,,11/23/2023,,Tertunda,AMIL_236,MUST_242|MUST_240|MUST_251|MUST_229|MUST_308|MUST_337
+PROG_497,Program,Pemberdayaan Ekonomi,,,,Pendistribusian,470443644.7,,3/23/2024,,Tertunda,AMIL_227,MUST_349|MUST_316|MUST_208|MUST_213|MUST_235
+PROG_498,Program,Kesehatan,,,,Pendistribusian,360406094.6,,8/6/2023,,Proses,AMIL_243,MUST_236|MUST_298|MUST_202|MUST_202|MUST_221|MUST_307|MUST_336|MUST_350|MUST_323|MUST_303|MUST_231|MUST_322
+PROG_499,Program,Pendidikan,,,,Pendistribusian,471764545.6,,8/24/2023,,Aktif,AMIL_241,MUST_231|MUST_337|MUST_290|MUST_320|MUST_246|MUST_302|MUST_293|MUST_221|MUST_320|MUST_207|MUST_326|MUST_346|MUST_203|MUST_280|MUST_242|MUST_274
+PROG_500,Program,Pendidikan,,,,Pendistribusian,248658606.2,,2/12/2024,,Tertunda,AMIL_214,MUST_324|MUST_203|MUST_340|MUST_209|MUST_299|MUST_348|MUST_208|MUST_280|MUST_296|MUST_291|MUST_343|MUST_318|MUST_347|MUST_261
